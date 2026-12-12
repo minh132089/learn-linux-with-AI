@@ -9,7 +9,7 @@
 - Chỉ làm bài này **sau khi đã xong cả 6 bài** của Course 2.
 - Thời gian gợi ý: **60–90 phút**.
 - Lần đầu: **không mở lại bài học**, chỉ được tra `man` và `--help`.
-- Đạt từ **80%** (tức ≥ 12/14 câu) là qua Course 2.
+- Đạt từ **80%** số câu là qua Course 2 (dòng cuối của `bash lab.sh check` sẽ báo).
 - Mỗi mục ✗ có ghi **mã bài cần ôn** — sai câu nào thì biết đọc lại bài nào.
 - Mỗi câu chỉ có **một gợi ý**. Mở gợi ý thì khi ghi Excel tự trừ bớt một chút điểm "tự tin".
 

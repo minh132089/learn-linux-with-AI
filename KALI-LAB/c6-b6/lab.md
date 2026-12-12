@@ -231,3 +231,5 @@ kiem_tra_cron() {
 ```
 
 </details>
+
+🎉 Đây là bài học cuối của Course 6. Tiếp theo, làm [🧪 bài kiểm tra tổng hợp Course 6](../c6-kt/lab.md) (đạt từ 80% là qua), ghi điểm vào Excel, rồi mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 6`.

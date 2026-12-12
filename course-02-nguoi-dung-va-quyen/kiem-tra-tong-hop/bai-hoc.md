@@ -92,15 +92,17 @@ Trang này giúp bạn **ôn nhanh** toàn bộ Course 2 (người dùng, quyề
    <details><summary>Đáp án</summary>PATH hijacking: ai cũng đặt được file <code>/opt/chung/tar</code>, lần sau root chạy file đó.</details>
 9. Làm sao biến một biến shell thành biến mà tiến trình con nhìn thấy?
    <details><summary>Đáp án</summary><code>export</code> nó; tiến trình con chỉ nhận <b>biến môi trường</b>.</details>
-10. Vì sao salt khiến rainbow table kém hiệu quả? *(Phần B)*
+<!-- PHAN-B:BAT-DAU -->
+10. Vì sao salt khiến rainbow table kém hiệu quả?
     <details><summary>Đáp án</summary>Mỗi mật khẩu băm kèm salt riêng, nên bảng tra tính sẵn cho mật khẩu không salt không dùng được.</details>
-11. Trường hash là `!` trong `/etc/shadow` nghĩa là gì? *(Phần B)*
+11. Trường hash là `!` trong `/etc/shadow` nghĩa là gì?
     <details><summary>Đáp án</summary>Tài khoản <b>bị khoá</b> — không đăng nhập bằng mật khẩu được.</details>
+<!-- PHAN-B:KET-THUC -->
 
 ## 🧪 Bài lab kiểm tra
 
 Sẵn sàng rồi thì vào làm: [KALI-LAB/c2-kt/lab.md](../../KALI-LAB/c2-kt/lab.md).
 
-- 14 câu, một tình huống xuyên suốt (tiếp nhận máy chủ của nhóm `devteam`).
-- Đạt từ **80%** (≥ 12/14) là qua Course 2.
+- Một tình huống xuyên suốt (tiếp nhận máy chủ của nhóm `devteam`).
+- Đạt từ **80%** số câu là qua Course 2.
 - Lần đầu đừng mở lại bài học; kẹt thì dùng gợi ý trong lab và mã bài ở mục ✗ để biết ôn lại bài nào.
