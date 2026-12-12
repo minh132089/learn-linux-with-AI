@@ -8,7 +8,18 @@ Bộ giáo trình tự học: **7 course · 40 bài · 40 lab tự chấm điể
 
 ## 🐧 Chỉ muốn học Linux, không học cybersecurity?
 
-Bạn **không cần học cả 40 bài**. Học 28 bài dưới đây là đủ (khoảng 50 giờ):
+Repo có hai nhánh:
+
+| Nhánh | Nội dung |
+|---|---|
+| [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main) (đang xem) | Linux **kèm** cybersecurity: 40 bài |
+| [`linux-only`](https://github.com/minh132089/learn-linux-with-AI/tree/linux-only) | **Chỉ học Linux**: 28 bài |
+
+```bash
+git clone -b linux-only https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
+```
+
+Nhánh `linux-only` đã bỏ sẵn các bài không cần. Danh sách 28 bài đó (khoảng 50 giờ):
 
 | Course | Nên học | Bỏ qua |
 |---|---|---|
