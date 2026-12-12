@@ -1,0 +1,10 @@
+# Tiến độ học cá nhân (Excel, đánh giá AI, kết quả lab): không đưa lên GitHub
+00-QUAN-LY-TIEN-DO/
+ket-qua-lab.csv
+*.backup.xlsx
+
+# File đóng gói tạo lại được bằng dong_goi_kali.py
+KALI-LAB.zip
+
+# Cấu hình Claude Code trên máy cá nhân
+.claude/settings.local.json

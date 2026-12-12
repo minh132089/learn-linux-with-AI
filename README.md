@@ -1,0 +1,61 @@
+# Học Linux cho Cybersecurity trên Kali
+
+Bộ giáo trình tự học: **7 course · 40 bài · 40 lab tự chấm điểm**, có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
+
+👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
+
+## Cấu trúc thư mục
+
+```text
+learn linux/
+├── README.md                 ← bạn đang đọc
+├── GIAO-TRINH.md             ← lộ trình 7 course, 40 bài
+├── DOI-CHIEU-SECURITY-PLUS.md ← đối chiếu với slide Security+ ở trung tâm
+├── THAM-KHAO-LABEX.md        ← đối chiếu với LabEx, lab nào nên luyện thêm
+├── 00-QUAN-LY-TIEN-DO/       ← QUẢN LÝ TIẾN ĐỘ
+│   ├── Tien-do-hoc-Linux.xlsx    tick bài đã xong, điểm lab, chỗ vướng
+│   ├── danh-gia-ai/              AI đánh giá sau mỗi course
+│   └── cong-cu/                  script đọc/ghi Excel (AI dùng)
+├── course-01-nen-tang-kali/  ← LÝ THUYẾT: mỗi bài một file bai-hoc.md
+├── course-02-...  →  course-07-...
+└── KALI-LAB/                 ← THỰC HÀNH: chép nguyên thư mục này vào Kali
+    ├── cai-dat.sh
+    ├── lib/
+    └── c1-b1/ ... c7-b6/         mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
+```
+
+Lý thuyết đọc ở đâu cũng được. Lab thì **chạy trên Kali**.
+
+> Trên GitHub không có thư mục `00-QUAN-LY-TIEN-DO`. Đó là tiến độ học cá nhân (file Excel, đánh giá của AI), chỉ nằm trên máy của người học.
+
+## Bắt đầu
+
+**1. Đưa phần thực hành vào Kali** (làm một lần)
+
+Cách nhanh nhất là tải thẳng từ GitHub trên Kali:
+
+```bash
+git clone https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
+bash ~/learn-linux-with-AI/KALI-LAB/cai-dat.sh
+```
+
+Các cách khác (thư mục chia sẻ, USB, nhờ AI chép giúp) có trong [KALI-LAB/README.md](KALI-LAB/README.md). Lab được cài vào `~/learn-linux`.
+
+**2. Mỗi bài học làm theo vòng này**
+
+1. Đọc `course-0x-.../bai-0y-.../bai-hoc.md`, gõ thử các lệnh ví dụ trên Kali.
+2. Trên Kali: `cd ~/learn-linux/c1-b1 && bash lab.sh setup`, rồi làm theo `lab.md`.
+3. Chấm điểm: `bash lab.sh check`. Sai chỗ nào thì đọc gợi ý, sửa, chấm lại.
+4. Mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, chọn **✅ Xong** và điền điểm, độ khó, mức tự tin, chỗ vướng.
+
+**3. Xong mỗi course: nhờ AI đánh giá**
+
+Mở Claude Code tại thư mục này và gõ `/danh-gia-course 1`. AI đọc file Excel, viết nhận xét chỗ mạnh, chỗ yếu, kế hoạch ôn 7 ngày, rồi đề xuất chỉnh course tiếp theo cho hợp với bạn. Chi tiết: [00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md](00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md)
+
+## Khi bị kẹt
+
+Hỏi Claude Code ngay trong thư mục này, ví dụ: *"mình kẹt nhiệm vụ 3 bài c2-b3, gợi ý thôi đừng cho đáp án"*. AI đã được dặn (trong `CLAUDE.md`) là gợi ý từng bước trước khi đưa đáp án.
+
+## ⚖️ Nguyên tắc
+
+Mọi lab chỉ chạy trên máy Kali của bạn và địa chỉ `127.0.0.1`. Quét, dò mật khẩu hay tấn công hệ thống bạn không sở hữu hoặc không được phép bằng văn bản là **vi phạm pháp luật**. Muốn luyện trên mục tiêu thật, hãy dùng các nền tảng hợp pháp như LabEx, TryHackMe, Hack The Box.
