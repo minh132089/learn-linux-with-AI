@@ -6,6 +6,26 @@ Bộ giáo trình tự học: **7 course · 40 bài · 40 lab tự chấm điể
 
 💡 **Khuyến khích:** học cùng [Gemini Antigravity](#-khuyến-khích-học-cùng-gemini-antigravity) để có người kèm ngay bên cạnh khi làm lab.
 
+## 🐧 Chỉ muốn học Linux, không học cybersecurity?
+
+Bạn **không cần học cả 40 bài**. Học 28 bài dưới đây là đủ (khoảng 50 giờ):
+
+| Course | Nên học | Bỏ qua |
+|---|---|---|
+| 1. Nền tảng & Terminal | `c1-b1` → `c1-b6` (cả 6 bài) | — |
+| 2. Người dùng & quyền | `c2-b1`, `c2-b2`, `c2-b3`, `c2-b4`, `c2-b6` | `c2-b5` (hash, dò mật khẩu) |
+| 3. Xử lý văn bản | `c3-b1` → `c3-b4` | `c3-b5` (điều tra tấn công) |
+| 4. Tiến trình & dịch vụ | `c4-b1` → `c4-b6` (cả 6 bài) | — |
+| 5. Mạng | `c5-b1`, `c5-b2`, `c5-b3` | `c5-b4`, `c5-b5` (netcat, nmap, tcpdump) |
+| 6. Bash | `c6-b1` → `c6-b4` | `c6-b5`, `c6-b6` (mã hoá, audit bảo mật) |
+| 7. Phòng thủ theo Security+ | — | Cả course |
+
+Lưu ý khi đi theo lộ trình này:
+
+- Trong bài học, bạn có thể lướt qua mục *Vì sao quan trọng với cybersecurity* và dòng *Slide Security+*.
+- Một số lab vẫn dùng ví dụ mang màu bảo mật, nhưng kỹ năng được chấm là kỹ năng Linux.
+- Lab được viết và chấm cho **Kali**. Chưa thử trên bản Linux khác.
+
 ## Cấu trúc thư mục
 
 ```text

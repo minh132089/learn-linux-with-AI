@@ -25,6 +25,8 @@ C7 Phòng thủ Linux theo Security+
 | [C6 · Bash scripting & hardening](course-06-bash-va-hardening/README.md) | Tự động hoá bằng Bash, cấu hình SSH và tường lửa, mã hoá file, dự án script audit | 13,5 |
 | [C7 · Phòng thủ Linux theo Security+](course-07-phong-thu-linux-security-plus/README.md) | Hardening theo baseline, vá lỗi, chính sách mật khẩu, auditd, PKI/TLS, ứng phó sự cố (bám theo slide Security+ của trung tâm) | 13 |
 
+> 🐧 **Chỉ muốn học Linux, không học cybersecurity?** Bạn chỉ cần 28 bài: xem [lộ trình chỉ học Linux](README.md#-chỉ-muốn-học-linux-không-học-cybersecurity).
+
 ## Chi tiết từng bài
 
 | Mã | Bài | Kỹ năng chính |
