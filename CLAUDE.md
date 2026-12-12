@@ -34,6 +34,10 @@ Báo lỗi "file Excel đang mở" thì nhắc họ đóng Excel. Đánh giá sa
 - Dịch vụ lab chỉ được lắng nghe trên `127.0.0.1`. Mọi thay đổi ngoài `~/lab/<mã bài>` phải được hoàn tác trong `do_reset_extra`.
 - Sau khi sửa `KALI-LAB/`, chạy `python 00-QUAN-LY-TIEN-DO/cong-cu/dong_goi_kali.py` để tạo lại `KALI-LAB.zip`, và nhắc người học chép lại sang Kali.
 
+## GitHub
+
+Giáo trình được đẩy lên https://github.com/minh132089/learn-linux-with-AI (nhánh `main`). Thư mục `00-QUAN-LY-TIEN-DO/` là tiến độ cá nhân và đã nằm trong `.gitignore`: không bao giờ đưa lên. Sau mỗi lần sửa giáo trình, kiểm tra (`bash -n`, không có CRLF), commit theo kiểu `feat:`/`fix:`/`docs:` rồi `git push`.
+
 ## Đạo đức
 
 Chỉ hướng dẫn thực hành trên máy của người học, localhost, hoặc nền tảng luyện tập hợp pháp. Không hỗ trợ tấn công hệ thống mà họ không có quyền.
