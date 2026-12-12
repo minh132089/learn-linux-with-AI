@@ -4,6 +4,8 @@ Bộ giáo trình tự học: **7 course · 40 bài · 40 lab tự chấm điể
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
+💡 **Khuyến khích:** học cùng [Gemini Antigravity](#-khuyến-khích-học-cùng-gemini-antigravity) để có người kèm ngay bên cạnh khi làm lab.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -50,7 +52,16 @@ Các cách khác (thư mục chia sẻ, USB, nhờ AI chép giúp) có trong [KA
 
 **3. Xong mỗi course: nhờ AI đánh giá**
 
-Mở Claude Code tại thư mục này và gõ `/danh-gia-course 1`. AI đọc file Excel, viết nhận xét chỗ mạnh, chỗ yếu, kế hoạch ôn 7 ngày, rồi đề xuất chỉnh course tiếp theo cho hợp với bạn. Chi tiết: [00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md](00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md)
+Mở Claude Code tại thư mục này và gõ `/danh-gia-course 1`. AI đọc file Excel, viết nhận xét chỗ mạnh, chỗ yếu, kế hoạch ôn 7 ngày, rồi đề xuất chỉnh course tiếp theo cho hợp với bạn. Chi tiết (trên máy có thư mục tiến độ): `00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md`
+
+## 🤖 Khuyến khích: học cùng Gemini Antigravity
+
+Bạn nên dùng [Gemini Antigravity](https://antigravity.google) làm người kèm khi học. Cài trên Kali, mở thư mục `~/learn-linux`, rồi dán lời nhắc có sẵn trong [KALI-LAB/PROMPT-ANTIGRAVITY.md](KALI-LAB/PROMPT-ANTIGRAVITY.md):
+
+- **Kèm học (nên dùng):** bạn tự gõ lệnh, AI giải thích và gợi ý từng bước.
+- **Làm mẫu:** chỉ dùng khi đã cố mà vẫn chưa hiểu, sau đó tự làm lại không nhìn lời giải.
+
+AI là để giúp bạn hiểu, không phải để làm hộ. Đừng cho AI chạy lệnh `sudo` hay lệnh bạn chưa hiểu mà không đọc kỹ trước.
 
 ## Khi bị kẹt
 
