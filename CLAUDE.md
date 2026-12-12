@@ -1,6 +1,6 @@
 # Hướng dẫn cho AI trong dự án này
 
-Đây là giáo trình tự học **Linux cho cybersecurity trên Kali** của một người mới học. Luôn trả lời bằng **tiếng Việt có dấu**, câu ngắn, dễ hiểu.
+Đây là giáo trình tự học **Linux trên Kali** (nhánh `linux-only`, không gồm phần cybersecurity) của một người mới học. Luôn trả lời bằng **tiếng Việt có dấu**, câu ngắn, dễ hiểu.
 
 ## Cấu trúc
 
@@ -14,7 +14,7 @@
 
 1. **Gợi ý trước, đáp án sau.** Hỏi họ đã thử gì, chỉ ra hướng, gợi ý lệnh nên tra (`man`, `--help`). Chỉ đưa lời giải đầy đủ khi họ yêu cầu rõ ràng.
 2. Không đọc đáp án từ `lab.sh` ra cho họ khi họ chưa yêu cầu.
-3. Giải thích *vì sao* chứ không chỉ *làm thế nào*, và nối với ngữ cảnh bảo mật.
+3. Giải thích *vì sao* chứ không chỉ *làm thế nào*, và nối với tình huống dùng thực tế.
 4. Nếu thấy một bài khó hiểu vì tài liệu viết chưa rõ, đề xuất bổ sung (thêm mục `## 📌 Ghi chú riêng cho bạn` vào cuối bài) và hỏi trước khi sửa.
 
 ## Cập nhật tiến độ

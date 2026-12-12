@@ -11,12 +11,6 @@ Sau bài này bạn sẽ:
 - Hiểu **mã thoát** (exit code) và dùng nó để báo kết quả cho người/script khác.
 - Rẽ nhánh bằng `if` / `[[ ... ]]` / `case` để xử lý đúng từng tình huống.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Người làm bảo mật lặp lại rất nhiều thao tác: kiểm tra quyền file, gom log, chạy công cụ với cùng bộ tham số. Script Bash biến chuỗi thao tác đó thành **một lệnh**, chạy giống hệt nhau mọi lần, không quên bước nào. Khi vào một máy mục tiêu, nhiều khi bạn không có Python hay công cụ quen thuộc, chỉ có Bash. Biết viết Bash là biết "sống bằng những gì máy có sẵn" (*living off the land*).
-
-Ngoài ra, lỗi quoting trong script là nguồn gốc của nhiều sự cố thật: một biến rỗng không được đặt trong ngoặc kép có thể biến `rm -rf "$DIR/"*` thành xoá nhầm cả hệ thống. Viết script cẩn thận cũng là một kỹ năng bảo mật.
-
 ## 📘 Lý thuyết
 
 ### 1. Script đầu tiên
@@ -178,7 +172,6 @@ esac
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 14 – Automation (tự động hoá việc lặp lại)
 - LabEx: *Shell for Beginners*
 - `man bash` (mục *CONDITIONAL EXPRESSIONS*, *Special Parameters*)
 - ShellCheck: <https://www.shellcheck.net/>

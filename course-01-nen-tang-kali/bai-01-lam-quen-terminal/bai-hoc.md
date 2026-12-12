@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Tự tra cứu lệnh bằng `man`, `--help` và `whatis`, không cần Google.
 - Dùng phím Tab, lịch sử lệnh và vài phím tắt để gõ nhanh hơn, ít sai hơn.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Hầu hết công cụ bảo mật trên Kali (nmap, hydra, john, metasploit...) chạy trong terminal. Khi vào được một máy mục tiêu, thứ đầu tiên pentester làm là **trinh sát cục bộ**: mình là ai (`whoami`, `id`), máy tên gì, chạy kernel nào (`uname -a`), hệ điều hành gì (`/etc/os-release`). Phiên bản kernel cũ có thể dính lỗ hổng leo thang đặc quyền đã công bố. Người làm blue team cũng làm đúng các bước đó để kiểm tra máy của mình. Bài này là nền móng cho mọi bài sau.
-
 ## 📘 Lý thuyết
 
 ### 1. Terminal, shell và prompt
@@ -128,7 +124,6 @@ ID=kali
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 8 – Bề mặt tấn công Windows, Linux & macOS (kernel, phiên bản hệ thống)
 - LabEx: *Meet Kali Linux*, *Your First Linux Lab*
 - `man intro`, `man bash`
 - Tài liệu Kali: <https://www.kali.org/docs/>

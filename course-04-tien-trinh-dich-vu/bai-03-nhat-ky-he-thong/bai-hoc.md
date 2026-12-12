@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Tự ghi log bằng `logger`, thứ rất hữu ích trong script.
 - Biết tìm các sự kiện bảo mật hay gặp: `sudo`, đăng nhập SSH, đăng nhập thất bại.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Log là **hiện trường vụ án**. Khi điều tra sự cố, blue team trả lời các câu hỏi *ai, làm gì, lúc nào, từ đâu* chủ yếu bằng log: đăng nhập SSH thất bại liên tục (brute-force), `sudo` lúc 3 giờ sáng, dịch vụ lạ khởi động. Kẻ tấn công biết điều đó nên thường **xoá hoặc sửa log** để xoá dấu vết; một khoảng trống bất thường trong log cũng là manh mối. Với pentester, đọc log giúp biết công cụ của mình để lại dấu vết gì trên máy mục tiêu, và hiểu bên phòng thủ sẽ thấy gì.
-
 ## 📘 Lý thuyết
 
 ### 1. Log nằm ở đâu?
@@ -155,7 +151,6 @@ journalctl --disk-usage                       # journal đang chiếm bao nhiêu
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 12 – Syslog (mức severity), Linux Logs & dấu hiệu đáng chú ý
 - LabEx: *Managing Processes and Logs in Kali*
 - `man journalctl`, `man logger`, `man systemd.journal-fields`
 

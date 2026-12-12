@@ -1,6 +1,6 @@
 # Course 2 · Người dùng, quyền & kiểm soát truy cập
 
-> Lộ trình **Linux cho Cybersecurity trên Kali** · Mã course: `c2` · ⏱ ~11 giờ
+> Lộ trình **Học Linux trên Kali** · Mã course: `c2` · ⏱ ~9 giờ
 
 ## 🎯 Mục tiêu course
 
@@ -11,7 +11,6 @@ Linux kiểm soát ai được làm gì qua **tài khoản, nhóm và quyền fi
 - Nhận diện các bit đặc biệt **SUID / SGID / sticky** và vì sao chúng quan trọng khi kiểm tra leo thang đặc quyền.
 - Cấu hình `sudo` an toàn và chỉ ra cấu hình `sudoers` quá rộng.
 - Dùng biến môi trường và `PATH` đúng cách, nhận diện PATH hijacking và bí mật lộ qua `/proc/<pid>/environ`.
-- Hiểu cách mật khẩu được băm (hash) và dùng `john` để kiểm tra mật khẩu yếu.
 
 ## 📚 Các bài học
 
@@ -21,8 +20,7 @@ Linux kiểm soát ai được làm gì qua **tài khoản, nhóm và quyền fi
 | 2 | [Quyền file cơ bản](bai-02-quyen-file-co-ban/bai-hoc.md) | `rwx`, `chmod` số/ký hiệu, `umask` | 1,5h | [lab](../KALI-LAB/c2-b2/lab.md) |
 | 3 | [Chủ sở hữu và quyền đặc biệt](bai-03-chu-so-huu-quyen-dac-biet/bai-hoc.md) | `chown`, SUID, SGID, sticky bit | 2h | [lab](../KALI-LAB/c2-b3/lab.md) |
 | 4 | [sudo và đặc quyền](bai-04-sudo-dac-quyen/bai-hoc.md) | `su`, `sudo -l`, `sudoers`, least privilege | 2h | [lab](../KALI-LAB/c2-b4/lab.md) |
-| 5 | [Mật khẩu và hash](bai-05-mat-khau-hash/bai-hoc.md) | `/etc/shadow`, `openssl passwd`, John | 2h | [lab](../KALI-LAB/c2-b5/lab.md) |
-| 6 | [Biến môi trường và PATH](bai-06-bien-moi-truong-path/bai-hoc.md) | `env`, `export`, `~/.zshrc`, PATH hijacking, `/proc/<pid>/environ` | 2h | [lab](../KALI-LAB/c2-b6/lab.md) |
+| 5 | [Biến môi trường và PATH](bai-06-bien-moi-truong-path/bai-hoc.md) | `env`, `export`, `~/.zshrc`, PATH hijacking, `/proc/<pid>/environ` | 2h | [lab](../KALI-LAB/c2-b6/lab.md) |
 
 ## 🚀 Cách bắt đầu
 

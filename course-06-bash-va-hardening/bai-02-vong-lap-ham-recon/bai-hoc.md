@@ -11,12 +11,6 @@ Sau bài này bạn sẽ:
 - Dùng mảng để giữ danh sách IP, cổng, kết quả.
 - Kiểm tra cổng TCP chỉ bằng Bash (`/dev/tcp`) kèm `timeout`, rồi gom kết quả thành báo cáo.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Trinh sát (recon) là lặp đi lặp lại: thử từng IP, từng cổng, từng tên miền con. Vòng lặp và hàm giúp bạn biến danh sách mục tiêu thành kết quả có cấu trúc chỉ với vài dòng. Trên thực tế bạn sẽ dùng `nmap` vì nó nhanh và chính xác hơn. Nhưng trên một máy đã xâm nhập, thường không có `nmap`, và một vòng lặp Bash với `/dev/tcp` có thể cứu bạn. Blue team cũng dùng đúng kỹ thuật này để kiểm tra định kỳ xem có cổng lạ nào mở trên máy chủ của mình không.
-
-> ⚖️ Chỉ quét máy của bạn hoặc hệ thống bạn **được phép bằng văn bản**. Quét mạng của người khác khi chưa được phép là vi phạm pháp luật. Lab này chỉ dùng `127.0.0.1`.
-
 ## 📘 Lý thuyết
 
 ### 1. Vòng lặp `for`
@@ -171,7 +165,6 @@ Output mẫu:
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 14 – Automation & Orchestration
 - LabEx: *Build a Linux System Monitor Using Bash*
 - `man bash` (mục *Looping Constructs*, *Shell Function Definitions*, *Arrays*)
 - `help read`, `help for`

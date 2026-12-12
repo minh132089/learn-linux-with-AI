@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Di chuyển bằng `cd`, biết mình đang ở đâu bằng `pwd`.
 - Đọc output `ls -l`, dùng `ls` để tìm file ẩn, file lớn nhất, file mới sửa nhất.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Vào được một máy, việc tiếp theo là **biết tìm ở đâu**. Cấu hình (kể cả mật khẩu để quên) nằm trong `/etc`. Dấu vết đăng nhập nằm trong `/var/log`. Khoá SSH và lịch sử lệnh nằm trong `/home/<user>`. Kẻ tấn công thích giấu công cụ trong `/tmp` hoặc `/dev/shm` dưới dạng **file ẩn** (tên bắt đầu bằng dấu chấm), vì `ls` thường không hiện chúng. Người làm blue team thì xem file nào **mới bị sửa** để lần ra dấu vết xâm nhập. Bài này dạy bạn đi lại trong cây thư mục nhanh và không bỏ sót.
-
 ## 📘 Lý thuyết
 
 ### 1. Cây thư mục Linux (FHS)
@@ -129,7 +125,6 @@ ls -la /tmp        # có gì "lạ" đang nấp trong /tmp không?
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 12 – Linux Logs & dấu hiệu đáng chú ý (log nằm ở /var/log)
 - LabEx: *Navigating and Managing Files in Kali*
 - `man hier` (mô tả cây thư mục Linux), `man ls`
 - Filesystem Hierarchy Standard: <https://refspecs.linuxfoundation.org/fhs.shtml>

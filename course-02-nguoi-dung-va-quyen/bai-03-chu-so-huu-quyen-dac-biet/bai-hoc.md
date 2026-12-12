@@ -12,12 +12,6 @@ Sau bài này bạn sẽ:
 - Dùng `find -perm` để **săn** mọi file SUID/SGID trên máy — bước kinh điển khi audit leo thang đặc quyền.
 - Hiểu vì sao một binary SUID-root là mục tiêu hàng đầu của kẻ tấn công.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Khi một kẻ tấn công đã vào được máy với quyền user thường, mục tiêu tiếp theo là **leo thang lên root**. Một trong những đường phổ biến nhất là tìm **binary có bit SUID thuộc root**: khi chạy, nó mang quyền của chủ (root) chứ không phải của người gọi. Nếu binary đó có thể bị "lợi dụng" để chạy lệnh tuỳ ý, user thường bỗng có quyền root.
-
-Vì vậy, cả hai phía đều làm cùng một việc đầu tiên: **liệt kê toàn bộ file SUID/SGID**. Blue team so sánh với danh sách "bình thường" để phát hiện file lạ; pentester đối chiếu với **GTFOBins** (gtfobins.github.io) — thư viện ghi lại binary nào có thể bị lạm dụng. Bài này dạy bạn *tìm và nhận diện*; việc khai thác là chủ đề nâng cao ở các course sau.
-
 ## 📘 Lý thuyết
 
 ### 1. Chủ sở hữu và nhóm
@@ -129,7 +123,6 @@ Quy trình audit: liệt kê → so với danh sách "bình thường" của b�
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – Privilege Escalation; Lesson 8 – Bề mặt tấn công Linux (sudo, quyền file)
 - LabEx: *Change File Ownership*
 - GTFOBins: <https://gtfobins.github.io> (tra cứu binary nào có thể bị lạm dụng)
 - `man chown`, `man find`, `man 1 chmod`

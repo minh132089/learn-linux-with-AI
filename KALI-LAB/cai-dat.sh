@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =====================================================================
-#  cai-dat.sh — Cài bộ lab "Linux cho Cybersecurity" vào máy Kali
+#  cai-dat.sh — Cài bộ lab "Học Linux" vào máy Kali
 #
 #  Cách dùng:  bash cai-dat.sh             (cài vào ~/learn-linux)
 #              bash cai-dat.sh /thu/muc/khac
@@ -35,11 +35,10 @@ mkdir -p "$HOME/lab"
 declare -A PKG=(
   [python3]=python3 [curl]=curl [wget]=wget [file]=file [strings]=binutils
   [tree]=tree [lsof]=lsof [ss]=iproute2 [dig]=bind9-dnsutils
-  [nc]=netcat-traditional [nmap]=nmap [tcpdump]=tcpdump [john]=john
+  [nc]=netcat-traditional [nmap]=nmap [john]=john
   [openssl]=openssl [mkpasswd]=whois [crontab]=cron [iptables]=iptables
   [sshd]=openssh-server [ssh-keygen]=openssh-client [visudo]=sudo
-  [nano]=nano [vim]=vim [xxd]=xxd [gpg]=gnupg [zip]=zip [unzip]=unzip
-  [lynis]=lynis [auditctl]=auditd [pwscore]=libpwquality-tools
+  [nano]=nano [vim]=vim [xxd]=xxd [zip]=zip [unzip]=unzip
 )
 
 has_cmd() {

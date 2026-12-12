@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Dùng `sed` để thay thế (`s///g`), xoá dòng (`/mẫu/d`), in một khoảng dòng (`-n '5,10p'`).
 - Sửa file tại chỗ an toàn với `sed -i.bak`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-`cut` và `sort` trả lời được "cái gì xuất hiện nhiều nhất", nhưng nhiều câu hỏi điều tra cần **tính toán**: IP nào đã tải về tổng cộng bao nhiêu MB (dấu hiệu rò rỉ dữ liệu)? Có bao nhiêu request lỗi từ mỗi IP? Đó là việc của `awk`. Còn `sed` là "bút xoá" của người làm bảo mật: **che mật khẩu, token** trước khi gửi log hay báo cáo cho bên thứ ba, sửa hàng loạt file cấu hình khi hardening (ví dụ đổi `PermitRootLogin yes` thành `no`). Pentester cũng dùng `awk` để biến output của nmap, gobuster thành danh sách mục tiêu cho công cụ tiếp theo.
-
 ## 📘 Lý thuyết
 
 ### 1. Cách awk làm việc
@@ -145,7 +141,6 @@ sed -i.bak 's/PermitRootLogin yes/PermitRootLogin no/' sshd_config
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 11 – Lab 4 Phân tích log nhạy cảm (không ghi mật khẩu, token vào log)
 - LabEx: *Shell for Beginners*
 - `man awk` (trên Kali là `man mawk`), `man sed`
 - *The AWK Programming Language* (Aho, Kernighan, Weinberger), sách gốc của awk

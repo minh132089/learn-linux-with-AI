@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Biết systemd timer và `at`, hai cách hẹn giờ khác.
 - Điều tra một máy để tìm **persistence** (bám trụ) qua cron, và gỡ nó mà không làm hỏng job hợp lệ.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Sau khi xâm nhập, kẻ tấn công muốn **quay lại được** kể cả khi máy khởi động lại hay tiến trình bị giết. Cron là cách đơn giản và phổ biến nhất: thêm một dòng chạy mỗi phút để mở lại kết nối ngược (reverse shell), tải lại mã đào coin, hay hồi sinh tiến trình đã bị diệt. Trong khung MITRE ATT&CK, kỹ thuật này có mã **T1053.003 – Scheduled Task/Job: Cron**. Người phòng thủ phải biết soi mọi chỗ cron có thể nằm; người làm pentest cần hiểu nó để mô phỏng tấn công và viết khuyến nghị khắc phục.
-
 ## 📘 Lý thuyết
 
 ### 1. Cú pháp lịch chạy
@@ -152,7 +148,6 @@ Trong crontab, `%` có nghĩa là **xuống dòng**. Muốn dùng `date +%F` ph�
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – Persistence, Tình huống 5; Lesson 12 – dấu hiệu "cron job mới"
 - LabEx: *Removing a Process That Keeps Coming Back*
 - MITRE ATT&CK T1053.003: <https://attack.mitre.org/techniques/T1053/003/>
 - `man 5 crontab`, `man crontab`, `man systemd.timer`

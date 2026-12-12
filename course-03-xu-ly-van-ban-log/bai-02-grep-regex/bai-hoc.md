@@ -11,16 +11,6 @@ Sau bài này bạn sẽ:
 - Phân biệt regex cơ bản (BRE, `grep`) và regex mở rộng (ERE, `grep -E`).
 - Trích **IP, email, URL** ra khỏi một file lộn xộn và loại bỏ trùng lặp.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-`grep` là công cụ bạn dùng nhiều nhất trong nghề, ở cả hai phía:
-
-- **Red team**: săn mật khẩu để quên trong mã nguồn, cấu hình (`grep -ri "password" /var/www 2>/dev/null`), lọc kết quả của nmap hay gobuster.
-- **Blue team**: lọc log tìm dấu hiệu tấn công, trích **IOC** (Indicator of Compromise: IP, domain, URL độc hại) từ báo cáo hay dữ liệu rò rỉ để đưa vào firewall/SIEM.
-- **OSINT**: rút email nhân viên từ một bản dump để đánh giá rủi ro phishing.
-
-Regex cho phép bạn tìm theo **hình dạng** ("bốn nhóm số cách nhau bởi dấu chấm") thay vì một chuỗi cố định, nên một lệnh xử lý được cả file hàng triệu dòng.
-
 ## 📘 Lý thuyết
 
 ### 1. grep cơ bản
@@ -130,7 +120,6 @@ Kết hợp `-o` với `sort -u` là công thức chuẩn: **trích → sắp x�
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – TTP và IoC, Phân tích URL; Lesson 12 – Detection Rules
 - LabEx: *Extract Findings from Tool Output*
 - `man grep`, `man 7 regex`
 - Luyện regex trực quan: <https://regex101.com> (chọn chế độ POSIX/ERE gần giống grep nhất)

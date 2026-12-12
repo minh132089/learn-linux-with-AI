@@ -12,12 +12,6 @@ Sau bài này bạn sẽ:
 - **Nhận diện và phòng thủ** PATH hijacking trong script chạy bằng quyền cao.
 - Biết bí mật để trong biến môi trường có thể bị đọc qua `/proc/<pid>/environ`, history và log.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Biến môi trường là nơi chương trình nhận cấu hình, và cũng là nơi hay **lộ bí mật**: mật khẩu database, token API, khoá cloud (`AWS_SECRET_ACCESS_KEY`) thường được truyền qua biến môi trường. Khi điều tra một máy, cả pentester và blue team đều chạy `env` và đọc `/proc/*/environ` để xem có gì bị lộ.
-
-`PATH` là một trong những điểm yếu kinh điển của leo thang đặc quyền: nếu một script chạy bằng root gọi `tar` thay vì `/usr/bin/tar`, và `PATH` của nó có một thư mục mà user thường ghi được, kẻ tấn công chỉ cần đặt một file tên `tar` vào đó. Bài này dạy bạn **nhận ra** lỗi đó và **sửa** nó.
-
 ## 📘 Lý thuyết
 
 ### 1. Biến shell và biến môi trường
@@ -189,7 +183,6 @@ Tức là: user khác không đọc được, nhưng **root, hoặc bất kỳ a
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 8 – Misconfiguration Vulnerability; Lesson 13 – Privilege Escalation
 - LabEx: *Linux for Noobs › Environment Variables in Linux*; *DevSecOps › Safe Script PATH, Process Env Secret*; *CTF › Environment Variable Leak*
 - `man 7 environ`, `man bash` (mục *ENVIRONMENT*), `man 5 proc` (mục */proc/pid/environ*)
 - MITRE ATT&CK T1574.007 (Path Interception by PATH Environment Variable): <https://attack.mitre.org/techniques/T1574/007/>

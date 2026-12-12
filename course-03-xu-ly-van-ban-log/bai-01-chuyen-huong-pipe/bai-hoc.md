@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Vứt bỏ những dòng lỗi gây nhiễu bằng `/dev/null`.
 - Nối nhiều lệnh bằng pipe `|`, vừa xem vừa lưu bằng `tee`, biến danh sách thành đối số bằng `xargs`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Công cụ bảo mật thường in **kết quả** ra stdout và **cảnh báo, tiến độ** ra stderr. Khi chạy `find / -perm -4000` để săn file SUID (một bước kinh điển khi leo thang đặc quyền), bạn sẽ thấy hàng trăm dòng `Permission denied`. Thêm `2>/dev/null` là màn hình chỉ còn kết quả. Kết quả quét còn phải **lưu lại** để làm báo cáo pentest (`> file`, `tee`). Và sức mạnh thật của Linux nằm ở chỗ **nối công cụ với nhau**: lấy danh sách tên miền, đưa qua `xargs` cho `host` phân giải từng cái, rồi lọc tiếp bằng `grep`. Mọi bài sau trong course đều dựa trên pipe.
-
 ## 📘 Lý thuyết
 
 ### 1. Ba luồng dữ liệu
@@ -139,7 +135,6 @@ find . -name "*.tmp" -print0 | xargs -0 rm   # an toàn với tên file có dấ
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 12 – SIEM Pipeline (thu thập và lọc log)
 - LabEx: *Reading and Filtering Tool Output in Kali*
 - `man bash` (mục REDIRECTION), `man tee`, `man xargs`
 

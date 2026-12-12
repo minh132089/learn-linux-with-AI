@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Dùng `wget` và `curl -o` để tải file.
 - Biết vì sao `robots.txt` và "chỉ cho app di động truy cập" **không phải** là cơ chế bảo mật.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Phần lớn mục tiêu pentest ngày nay là **web và API**. Trước khi dùng Burp Suite hay công cụ tự động, bạn cần hiểu HTTP ở mức thô, và `curl` là cách nhanh nhất để làm điều đó. Header `Server` lộ phiên bản phần mềm (để tra lỗ hổng). `robots.txt` hay chỉ ra đúng chỗ admin muốn giấu. Một API kiểm tra quyền bằng `User-Agent` thì ai cũng giả được. Biết gửi token, cookie, JSON bằng tay giúp bạn tự kiểm thử xác thực, và cũng là cách blue team tái hiện một request đáng ngờ tìm thấy trong log.
-
 ## 📘 Lý thuyết
 
 ### 1. HTTP trong 1 phút
@@ -166,7 +162,6 @@ Disallow: /backup-cu/
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 11 – Giao thức không an toàn (HTTP), Secure Cookies; Lesson 13 – HTTP Methods
 - LabEx: *Inspecting Web Services with curl in Kali*, *Inspect a Training Web Service*
 - `man curl`, `man wget`
 - Danh sách mã trạng thái HTTP: <https://developer.mozilla.org/en-US/docs/Web/HTTP/Status>

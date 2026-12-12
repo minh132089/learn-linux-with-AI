@@ -11,14 +11,6 @@ Sau bài này bạn sẽ:
 - Viết `~/.ssh/config` để đặt tên ngắn (alias) cho máy chủ.
 - Hardening máy chủ SSH: tắt đăng nhập root, tắt mật khẩu, giới hạn user, và **kiểm tra cấu hình trước khi áp dụng** bằng `sshd -t`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-SSH là cửa chính để quản trị gần như mọi máy chủ Linux, nên cũng là mục tiêu số một của kẻ tấn công:
-
-- **Brute-force mật khẩu**: công cụ như `hydra` thử hàng nghìn mật khẩu mỗi phút. Tắt đăng nhập bằng mật khẩu, chỉ cho dùng khoá, sẽ vô hiệu hoá kiểu tấn công này.
-- **Trộm khoá**: khi vào được một máy, pentester luôn tìm `~/.ssh/id_*` và `authorized_keys`, vì một khoá private không có passphrase có thể mở đường sang máy khác (*lateral movement*).
-- **Persistence**: kẻ tấn công hay thêm khoá của chúng vào `authorized_keys` để quay lại sau. Blue team phải biết kiểm tra file này.
-
 ## 📘 Lý thuyết
 
 ### 1. SSH xác thực ra sao
@@ -178,7 +170,6 @@ journalctl -u ssh --since today # xem log đăng nhập
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 5 – Secure Shell (SSH), Jump Server; Lesson 11 – FTP vs FTPS vs SFTP
 - LabEx: *Moving a Working Folder without Losing Local Notes*
 - `man ssh`, `man ssh_config`, `man sshd_config`, `man ssh-keygen`
 - Mozilla OpenSSH guidelines: <https://infosec.mozilla.org/guidelines/openssh>

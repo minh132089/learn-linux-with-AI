@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Hiểu `umask` quyết định quyền mặc định của file mới.
 - Đặt quyền theo nguyên tắc *least privilege* cho khoá bí mật, script, thư mục riêng.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Quyền sai là một trong những lỗi cấu hình phổ biến nhất dẫn tới rò rỉ. Một **khoá SSH riêng** để quyền `644` thì cả máy đọc được; `ssh` còn từ chối dùng nó. Một file chứa mật khẩu để `777` là mời gọi tấn công. Khi audit một máy, bạn sẽ liên tục hỏi: *file nhạy cảm này ai đọc được, ai ghi được?* Nắm chắc quyền là kỹ năng nền để sau này dò file cấu hình lỏng lẻo và leo thang đặc quyền.
-
 ## 📘 Lý thuyết
 
 ### 1. Đọc chuỗi quyền
@@ -138,7 +134,6 @@ Với `umask 022`: file mới = `666 - 022` = **`644`**, thư mục mới = `777
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 10 – Access Control List & File Permissions; Lesson 4 – DAC
 - LabEx: *Permissions of Files*
 - `man chmod`, `man umask`, `man stat`
 

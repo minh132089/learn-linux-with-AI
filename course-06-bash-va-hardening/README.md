@@ -1,6 +1,6 @@
-# Course 6 · Bash scripting & hardening
+# Course 6 · Bash, SSH và tường lửa
 
-> Course cuối của giáo trình **Linux cho Cybersecurity trên Kali**. ⏱ Tổng ~13,5 giờ · 6 bài · mỗi bài có lab tự chấm điểm.
+> Course cuối của giáo trình **Học Linux trên Kali**. ⏱ Tổng ~8,5 giờ · 4 bài · mỗi bài có lab tự chấm điểm.
 
 ## 🎯 Mục tiêu của course
 
@@ -10,8 +10,6 @@ Sau course này bạn sẽ:
 - Tự động hoá việc kiểm tra cổng và gom kết quả thành báo cáo.
 - Cấu hình SSH chỉ dùng khoá và hardening máy chủ SSH đúng cách, có kiểm tra trước khi áp dụng.
 - Viết rule tường lửa iptables theo đúng thứ tự, lưu lại được, và đọc được kết quả quét khi có tường lửa.
-- Phân biệt encoding, hash và mã hoá; mã hoá/giải mã file bằng `openssl enc` và `gpg`.
-- Có trong tay **công cụ audit bảo mật của riêng bạn**, tổng hợp kiến thức cả 6 course.
 
 ## 📚 Danh sách bài
 
@@ -21,8 +19,6 @@ Sau course này bạn sẽ:
 | 2 | [Vòng lặp, hàm và tự động hoá recon](bai-02-vong-lap-ham-recon/bai-hoc.md) | `c6-b2` | ~2,5 giờ | ★★★☆☆ | Không |
 | 3 | [SSH và xác thực bằng khoá](bai-03-ssh-xac-thuc-khoa/bai-hoc.md) | `c6-b3` | ~2 giờ | ★★★☆☆ | Có, khi chấm (`sshd -t`) |
 | 4 | [Tường lửa với iptables](bai-04-tuong-lua/bai-hoc.md) | `c6-b4` | ~2 giờ | ★★★☆☆ | Có (mọi lệnh iptables) |
-| 5 | [Mã hoá dữ liệu: encoding, openssl, gpg](bai-05-ma-hoa-du-lieu/bai-hoc.md) | `c6-b5` | ~2 giờ | ★★★☆☆ | Không |
-| 6 | [Dự án cuối: script audit bảo mật](bai-06-du-an-script-audit/bai-hoc.md) | `c6-b6` | ~3 giờ | ★★★★☆ | Không |
 
 Mỗi bài có 3 file:
 
@@ -48,7 +44,7 @@ bash lab.sh reset     # dọn dẹp khi xong
 
 ## ✅ Khi xong course
 
-1. Mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` và chắc chắn cả 6 dòng `c6-b1` … `c6-b6` đã điền đủ: trạng thái, điểm lab, độ khó, mức tự tin, giờ thực tế, chỗ vướng.
+1. Mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` và chắc chắn cả 4 dòng `c6-b1` … `c6-b4` đã điền đủ: trạng thái, điểm lab, độ khó, mức tự tin, giờ thực tế, chỗ vướng.
 2. Mở Claude Code tại `D:\learn linux` và gõ:
 
 ```text
@@ -59,15 +55,7 @@ AI sẽ đọc tiến độ, điểm lab và ghi chú của bạn, rồi đưa r
 
 ## 🚀 Sau khoá này học gì tiếp
 
-Bạn đã có nền Linux vững cho bảo mật. Bước tiếp theo nên đi sâu vào công cụ và tình huống thực tế. Gợi ý trên LabEx:
-
-- **Nmap for Beginners**: quét mạng bài bản, nhận diện dịch vụ và phiên bản.
-- **Wireshark for Beginners**: phân tích lưu lượng mạng, lọc và điều tra gói tin.
-- **CTF for Beginners**: giải thử thách Capture The Flag, áp dụng tổng hợp mọi kỹ năng.
-- **Linux Security for DevSecOps**: hardening dịch vụ thật, sudo, secrets, log, quyền truy cập.
-- Thêm: *Kali Linux for Beginners*, *Hydra for Beginners*, *Metasploit for Beginners*, *Penetration Testing for Beginners*.
-
-Gợi ý lộ trình: **Nmap → Wireshark → CTF for Beginners**, song song dùng `audit.sh` của bạn và `lynis` để tự hardening máy Kali.
+Bạn đã có nền Linux vững. Nếu muốn học thêm về bảo mật, chuyển sang nhánh `main` của repo: có thêm 12 bài về mật khẩu, điều tra log, nmap, mã hoá và phòng thủ.
 
 ---
 

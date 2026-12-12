@@ -1,6 +1,6 @@
 # Course 1 · Nền tảng Kali & Terminal
 
-> Course đầu tiên của giáo trình **Linux cho Cybersecurity trên Kali**. Tổng thời lượng: **~10 giờ** (6 bài, mỗi bài có lab tự chấm điểm).
+> Course đầu tiên của giáo trình **Học Linux trên Kali**. Tổng thời lượng: **~10 giờ** (6 bài, mỗi bài có lab tự chấm điểm).
 
 ## 🎯 Mục tiêu của course
 

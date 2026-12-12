@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Tra cứu gói đã cài bằng `dpkg`: file nào thuộc gói nào, gói cài những file gì, phiên bản bao nhiêu.
 - Biết kho `kali-rolling` và các **metapackage** của Kali (`kali-linux-default`, `kali-tools-*`).
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Kali có hàng trăm công cụ, và bạn sẽ thường xuyên phải cài thêm hoặc cập nhật chúng. Biết `dpkg -S` giúp trả lời "file `/usr/bin/xyz` lạ này từ đâu ra, có thuộc gói chính thức nào không?". Một file nằm trong `/usr/bin` mà **không thuộc gói nào** là dấu hiệu đáng ngờ khi điều tra. Biết phiên bản chính xác của một gói giúp tra lỗ hổng (CVE) của nó. Và chỉ cài phần mềm từ kho chính thức, không chạy script lạ tải trên mạng, là một nguyên tắc an toàn cơ bản (rủi ro **supply chain**).
-
 ## 📘 Lý thuyết
 
 ### 1. Gói, kho và hai tầng công cụ
@@ -154,7 +150,6 @@ Khi điều tra, đây là nơi xem kẻ xâm nhập có cài thêm công cụ n
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 8 – Quy trình Patching chuẩn; Lesson 2 – Vulnerable Software
 - LabEx: *Finding and Managing Kali Security Tools*, *Prepare a Kali Security Tool*
 - Kali metapackages: <https://www.kali.org/docs/general-use/metapackages/>
 - Kali repositories: <https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/>

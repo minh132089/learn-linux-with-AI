@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Lần từ cổng → PID → lệnh đầy đủ bằng `ps`, `/proc` và `lsof`.
 - Biết phân biệt dịch vụ chỉ mở trong máy (`127.0.0.1`) với dịch vụ lộ ra mạng (`0.0.0.0`).
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Mỗi cổng đang mở là một **cánh cửa** vào máy. Pentester quét cổng từ bên ngoài để tìm cửa; quản trị viên và blue team chạy `ss -tulpn` từ bên trong để biết mình đang mở cửa nào. Một cổng lạ đang `LISTEN` (ví dụ `4444`, cổng mặc định của Metasploit) là dấu hiệu kinh điển của **backdoor**. Kỹ năng "từ cổng lần ra tiến trình, từ tiến trình lần ra file" dùng hằng ngày khi điều tra sự cố.
-
 ## 📘 Lý thuyết
 
 ### 1. Cổng, socket, TCP và UDP
@@ -157,7 +153,6 @@ Trong điều tra sự cố thật, **ghi lại bằng chứng trước** (lện
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 2 – Lab 1 Finding Open Service Ports; Lesson 10 – Chính sách cổng mạng
 - LabEx: *Basic Networking Tools in Kali*
 - `man ss`, `man lsof`, `man services`, `man 5 proc`
 

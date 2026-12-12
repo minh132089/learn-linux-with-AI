@@ -11,12 +11,6 @@ Sau bài này bạn sẽ:
 - Hiểu máy Linux phân giải tên miền thế nào: `/etc/hosts` trước, DNS sau.
 - Dùng `dig`, `host`, `getent` để tra cứu tên miền và kiểm tra kết nối bằng `ping`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Pentest nào cũng bắt đầu bằng câu hỏi: **mình đang đứng ở đâu trong mạng?** IP của bạn, dải mạng, gateway và các máy hàng xóm quyết định bạn quét được gì và tấn công được gì. Khi vào được một máy, kẻ tấn công cũng chạy `ip a` và `ip route` để tìm đường sang mạng nội bộ khác (*pivoting*).
-
-DNS là mỏ vàng trinh sát: tên miền phụ, máy chủ mail, bản ghi TXT có thể lộ hạ tầng của mục tiêu. File `/etc/hosts` cũng hay gặp. Khi chơi HackTheBox hay TryHackMe, bạn sẽ thường xuyên thêm dòng kiểu `10.10.11.5 box.htb` vào đó. Ngược lại, malware có thể sửa `/etc/hosts` để chuyển hướng tên miền ngân hàng về máy của nó.
-
 ## 📘 Lý thuyết
 
 ### 1. Interface và địa chỉ IP
@@ -182,7 +176,6 @@ Ping thất bại **chưa chắc** máy kia đã tắt: nhiều tường lửa c
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 5 – VLAN, Subnet & phân đoạn; Từ điển thuật ngữ NETWORKING
 - LabEx: *Basic Networking Tools in Kali*, *Check Connectivity to a Training Service*
 - `man ip-address`, `man ip-route`, `man dig`, `man hosts`
 - `man nsswitch.conf` (thứ tự phân giải tên)

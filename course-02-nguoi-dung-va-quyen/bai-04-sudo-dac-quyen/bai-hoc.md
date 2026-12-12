@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Nhận ra cấu hình `sudo` **quá rộng** (nguồn leo thang đặc quyền kinh điển).
 - Viết một quy tắc `sudo` theo đúng *least privilege* và kiểm tra cú pháp an toàn.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-`sudo` là ranh giới giữa user thường và root. Khi audit một máy, `sudo -l` là **lệnh đầu tiên** pentester chạy: nó cho biết tài khoản hiện tại được phép làm gì với quyền root. Rất nhiều vụ leo thang đặc quyền không cần lỗ hổng phần mềm nào cả — chỉ vì admin cấu hình `sudoers` quá rộng: cho phép `NOPASSWD: ALL`, hoặc cho chạy một **trình soạn thảo / trình xem file** dưới quyền root (từ đó thoát ra shell root). Hiểu `sudoers` giúp bạn vừa phát hiện cấu hình nguy hiểm, vừa viết cấu hình an toàn.
-
 ## 📘 Lý thuyết
 
 ### 1. `su` so với `sudo`
@@ -118,7 +114,6 @@ Nguyên tắc *least privilege*: chỉ cấp **đúng lệnh cụ thể, đườ
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 4 – Least Privilege & Separation of Duties, Privileged Access Management; Lesson 13 – Privilege Escalation
 - LabEx: *User Account Management*
 - GTFOBins: <https://gtfobins.github.io> (mục "Sudo")
 - `man sudo`, `man sudoers`, `man visudo`

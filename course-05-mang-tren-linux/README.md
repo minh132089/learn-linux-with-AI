@@ -1,6 +1,6 @@
-# Course 5 · Mạng trên Linux cho pentest
+# Course 5 · Mạng trên Linux
 
-> ⏱ Tổng ~9,5 giờ · 5 bài · Mỗi bài có lab tự chấm điểm chạy trên Kali
+> ⏱ Tổng ~5 giờ · 3 bài · Mỗi bài có lab tự chấm điểm chạy trên Kali
 
 ## 🎯 Mục tiêu của course
 
@@ -8,10 +8,8 @@ Học xong course này bạn sẽ:
 
 - Tự vẽ được "bản đồ mạng" của máy mình: interface, IP, gateway, DNS.
 - Biết máy đang mở cổng nào, tiến trình nào đứng sau, và phát hiện dịch vụ lạ.
-- Nói chuyện trực tiếp với dịch vụ web bằng `curl`, với dịch vụ bất kỳ bằng `nc`.
-- Quét cổng và nhận diện phiên bản bằng `nmap`, bắt và đọc gói tin bằng `tcpdump`.
+- Nói chuyện trực tiếp với dịch vụ web bằng `curl`, lấy dữ liệu bằng `wget`.
 
-Đây là bộ kỹ năng trinh sát mạng mà mọi pentester và người làm blue team dùng hằng ngày.
 
 ## 📚 Danh sách bài
 
@@ -20,8 +18,6 @@ Học xong course này bạn sẽ:
 | 1 | `c5-b1` | Cấu hình mạng và DNS: `ip`, route, `/etc/hosts`, `dig` | ~1,5 giờ | [bai-hoc.md](bai-01-cau-hinh-mang-dns/bai-hoc.md) | [lab.md](../KALI-LAB/c5-b1/lab.md) |
 | 2 | `c5-b2` | Cổng và kết nối mạng: `ss -tulpn`, `lsof -i`, cổng lạ | ~1,5 giờ | [bai-hoc.md](bai-02-cong-ket-noi/bai-hoc.md) | [lab.md](../KALI-LAB/c5-b2/lab.md) |
 | 3 | `c5-b3` | curl và wget với dịch vụ web: header, cookie, token | ~2 giờ | [bai-hoc.md](bai-03-curl-wget/bai-hoc.md) | [lab.md](../KALI-LAB/c5-b3/lab.md) |
-| 4 | `c5-b4` | Netcat: banner, lắng nghe, chuyển file | ~2 giờ | [bai-hoc.md](bai-04-netcat/bai-hoc.md) | [lab.md](../KALI-LAB/c5-b4/lab.md) |
-| 5 | `c5-b5` | Nmap và tcpdump trên localhost | ~2,5 giờ | [bai-hoc.md](bai-05-nmap-tcpdump/bai-hoc.md) | [lab.md](../KALI-LAB/c5-b5/lab.md) |
 
 ## 🚀 Cách bắt đầu
 
@@ -37,7 +33,7 @@ Học xong course này bạn sẽ:
 3. Làm theo `lab.md`, ghi câu trả lời vào `~/lab/<mã-bài>/answers/`.
 4. Xong mỗi bài, cập nhật file `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`.
 
-**Cần có:** `python3`, `curl`, `wget`, `nc`, `nmap`, `tcpdump`, `dig` (Kali bản đầy đủ có sẵn hết). Một số bước cần `sudo` (sửa `/etc/hosts`, chạy `tcpdump`); lab sẽ báo trước khi cần.
+**Cần có:** `python3`, `curl`, `wget`, `dig`, `ss`, `lsof` (Kali bản đầy đủ có sẵn hết). Một số bước cần `sudo` (sửa `/etc/hosts`); lab sẽ báo trước khi cần.
 
 ## ⚖️ Lưu ý pháp lý và an toàn
 

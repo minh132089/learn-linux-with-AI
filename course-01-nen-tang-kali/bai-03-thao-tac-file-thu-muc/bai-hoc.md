@@ -11,10 +11,6 @@ Sau bài này bạn sẽ:
 - Dùng **wildcard** (`*`, `?`, `[ ]`) để xử lý nhiều file cùng lúc.
 - Tạo **symlink** (`ln -s`) và hiểu nó khác bản sao ở chỗ nào.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Một đợt pentest sinh ra rất nhiều file: kết quả nmap, output gobuster, hash lấy được, ảnh chụp màn hình, ghi chú. Nếu để lẫn lộn, viết báo cáo sẽ rất cực và dễ sót bằng chứng. Pentester chuyên nghiệp luôn dựng sẵn **cấu trúc thư mục cho từng mục tiêu** và sắp file bằng wildcard trong vài giây. Ngược lại, một lệnh `rm -rf` gõ sai có thể xoá sạch bằng chứng (hoặc cả hệ thống). Bài này luyện cả **tốc độ** lẫn **thói quen an toàn**.
-
 ## 📘 Lý thuyết
 
 ### 1. Tạo file và thư mục
@@ -138,7 +134,6 @@ readlink -f current        # in đường dẫn thật mà symlink trỏ tới
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 7 – Configuration Management (tổ chức tài sản, thư mục làm việc)
 - LabEx: *Build Tool Directory Structure*, *Basic Files Operations*
 - `man cp`, `man mv`, `man ln`, `man 7 glob`
 

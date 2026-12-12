@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Phân biệt `DROP` và `REJECT`, và biết nmap nhìn thấy mỗi loại ra sao.
 - Lưu bộ rule ra file và biết cách làm cho rule tồn tại sau khi khởi động lại.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Mỗi cổng mở là một cánh cửa cho kẻ tấn công. Tường lửa thu nhỏ **bề mặt tấn công**: dịch vụ chỉ dành cho nội bộ thì chỉ IP nội bộ được vào. Với blue team, tường lửa là lớp phòng thủ đầu tiên và cũng là công cụ khoanh vùng khi có sự cố (chặn IP đang tấn công). Với pentester, hiểu tường lửa giúp đọc đúng kết quả quét: nmap báo `filtered` nghĩa là có tường lửa DROP gói tin, còn `closed` nghĩa là máy trả lời "không có dịch vụ".
-
 ## 📘 Lý thuyết
 
 ### 1. Netfilter, iptables và nftables
@@ -164,7 +160,6 @@ sudo apt install iptables-persistent    # tự nạp /etc/iptables/rules.v4 khi 
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 9 – ACL, Firewall Rule, Ingress vs Egress; Lesson 10 – Host-Based Firewall
 - LabEx: *Kali Firewall Configuration with iptables*, *Restrict Access to a Kali Training Service*
 - `man iptables`, `man iptables-extensions`, `man nft`
 - Netfilter: <https://www.netfilter.org/documentation/>

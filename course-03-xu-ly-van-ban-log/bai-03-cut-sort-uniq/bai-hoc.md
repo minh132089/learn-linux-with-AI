@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Biến đổi ký tự bằng `tr`, nối dòng bằng `paste`, đếm bằng `wc`.
 - Thuộc lòng công thức thống kê kinh điển: `sort | uniq -c | sort -nr | head`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Khi một web server bị quét hay bị tấn công, log truy cập có thể dài hàng trăm nghìn dòng. Câu hỏi đầu tiên của người điều tra luôn là **thống kê**: IP nào gửi nhiều request nhất? Bao nhiêu request trả về 404 (dấu hiệu dò đường dẫn)? Có user agent nào là công cụ quét như `gobuster`, `sqlmap`, `nikto` không? URL nào bị nhắm nhiều nhất? Bộ ba `cut | sort | uniq` trả lời những câu đó trong vài giây, không cần SIEM hay Excel. Pentester cũng dùng chúng để tổng hợp kết quả quét từ nhiều máy.
-
 ## 📘 Lý thuyết
 
 ### 1. Giải phẫu một dòng log web (định dạng Apache/Nginx "combined")
@@ -135,7 +131,6 @@ paste -sd, list.txt         # nối mọi dòng thành một, ngăn bởi dấu 
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – Phân tích Web Server Log (nhiều 404, 401, 403)
 - LabEx: *Linux Commands Practice Online*
 - `man cut`, `man sort`, `man uniq`, `man tr`
 

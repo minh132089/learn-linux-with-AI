@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Tạo user và nhóm mới, thêm user vào nhóm.
 - Soi ra một tài khoản bất thường (ví dụ UID 0 thứ hai) trong file passwd.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Khi điều tra một máy bị xâm nhập, một trong những việc đầu tiên là **kiểm kê tài khoản**. Kẻ tấn công hay tạo một tài khoản ẩn để quay lại (*persistence*), hoặc nâng một tài khoản thường lên **UID 0** để có quyền ngang root. Chỉ cần đọc `/etc/passwd` cẩn thận là bạn phát hiện ra. Người làm blue team dùng đúng kỹ năng này để rà tài khoản lạ; người pentest dùng nó để hiểu mình đang là ai và có thể mạo danh ai.
-
 ## 📘 Lý thuyết
 
 ### 1. File `/etc/passwd`
@@ -137,7 +133,6 @@ getent group labteam                 # xem thành viên nhóm
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 4 – Các loại tài khoản cần quản lý; Xác thực cục bộ (/etc/shadow)
 - LabEx: *Display User and Group Information*, *Managing Users and Permissions in Kali*
 - `man 5 passwd`, `man 5 group`, `man useradd`
 - Tài liệu Kali: <https://www.kali.org/docs/>

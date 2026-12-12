@@ -1,6 +1,6 @@
 # Course 3 · Xử lý văn bản & phân tích log
 
-> Course thứ 3/6 của giáo trình **Linux cho Cybersecurity trên Kali** · Tổng thời lượng: ~9,5 giờ
+> Course thứ 3/6 của giáo trình **Học Linux trên Kali** · Tổng thời lượng: ~7 giờ
 
 ## 🎯 Mục tiêu của course
 
@@ -10,7 +10,6 @@ Công cụ bảo mật nào cũng nhả ra rất nhiều chữ: kết quả qué
 - Trích IP, email, URL ra khỏi một file lộn xộn bằng `grep` và biểu thức chính quy.
 - Thống kê log web: IP nào gửi nhiều request nhất, bao nhiêu lỗi 404, user agent nào là công cụ quét.
 - Dùng `awk` và `sed` để tính tổng theo cột, đổi định dạng, che mật khẩu trong file cấu hình.
-- Tự điều tra một vụ brute-force SSH từ `auth.log` và viết báo cáo sự cố ngắn.
 
 ## 📚 Danh sách bài học
 
@@ -20,7 +19,6 @@ Công cụ bảo mật nào cũng nhả ra rất nhiều chữ: kết quả qué
 | 2 | [grep và biểu thức chính quy](bai-02-grep-regex/bai-hoc.md) | `c3-b2` | ~2 giờ | ★★★☆☆ |
 | 3 | [cut, sort, uniq: thống kê dữ liệu](bai-03-cut-sort-uniq/bai-hoc.md) | `c3-b3` | ~1,5 giờ | ★★☆☆☆ |
 | 4 | [awk và sed](bai-04-awk-sed/bai-hoc.md) | `c3-b4` | ~2 giờ | ★★★☆☆ |
-| 5 | [Dự án: điều tra auth.log bị brute-force](bai-05-du-an-dieu-tra-auth-log/bai-hoc.md) | `c3-b5` | ~2,5 giờ | ★★★☆☆ |
 
 Mỗi bài có hai phần: đọc `bai-hoc.md` trong thư mục bài trước, rồi làm lab trên Kali ở `~/learn-linux/c3-bX/` (đề `lab.md`, script tự chấm `lab.sh`). Cách cài phần lab: [KALI-LAB/README.md](../KALI-LAB/README.md).
 

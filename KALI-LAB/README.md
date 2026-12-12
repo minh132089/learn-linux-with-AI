@@ -1,6 +1,6 @@
 # KALI-LAB: phần thực hành, chép nguyên thư mục này vào Kali
 
-Thư mục này chứa **mọi thứ cần chạy trên Kali**: 40 lab (đề `lab.md` + script chấm điểm `lab.sh`), thư viện dùng chung `lib/` và script cài đặt `cai-dat.sh`. Phần lý thuyết (`bai-hoc.md`) vẫn ở các thư mục `course-0x` bên ngoài, đọc trên máy nào cũng được.
+Thư mục này chứa **mọi thứ cần chạy trên Kali**: 28 lab (đề `lab.md` + script chấm điểm `lab.sh`), thư viện dùng chung `lib/` và script cài đặt `cai-dat.sh`. Phần lý thuyết (`bai-hoc.md`) vẫn ở các thư mục `course-0x` bên ngoài, đọc trên máy nào cũng được.
 
 ```text
 KALI-LAB/
@@ -8,7 +8,7 @@ KALI-LAB/
 ├── lib/              thư viện chấm điểm (không cần sửa)
 ├── c1-b1/            lab.md (đề) + lab.sh (setup / check / reset)
 ├── ...
-└── c7-b6/
+└── c6-b4/
 ```
 
 ## Cách 0: Tải từ GitHub (nhanh nhất)
@@ -16,7 +16,7 @@ KALI-LAB/
 Trên Kali:
 
 ```bash
-git clone https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
+git clone -b linux-only https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
 bash ~/learn-linux-with-AI/KALI-LAB/cai-dat.sh
 ```
 

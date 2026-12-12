@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Đọc và viết một unit file `.service` đơn giản.
 - Xem log của một dịch vụ bằng `journalctl -u`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Mỗi dịch vụ đang chạy là một **cánh cửa** có thể bị tấn công. Vì vậy Kali mặc định **không tự bật các dịch vụ mạng** (ssh, postgresql, apache2...) khi khởi động: bạn bật khi cần, tắt khi xong. Về phía phòng thủ, kẻ tấn công rất thích cài một service giả (ví dụ `systemd-network-helper.service`) để mã độc tự chạy lại sau mỗi lần khởi động. Biết đọc unit file và biết lệnh `systemctl list-unit-files --state=enabled` giúp bạn phát hiện kiểu bám trụ (persistence) này. Pentester thì cần bật nhanh dịch vụ như `postgresql` cho Metasploit hay `ssh` để nhận file.
-
 ## 📘 Lý thuyết
 
 ### 1. systemd, unit và service
@@ -171,7 +167,6 @@ Bài 3 sẽ học kỹ `journalctl`.
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 10 – Interfaces, Services & Ports (8 câu hỏi cho mỗi dịch vụ); Lesson 9 – Hardening Server
 - LabEx: *Managing the Kali Environment*
 - `man systemctl`, `man systemd.service`, `man systemd.unit`
 - Chính sách dịch vụ mạng của Kali: <https://www.kali.org/docs/policy/kali-linux-network-service-policies/>

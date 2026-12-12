@@ -12,12 +12,6 @@ Sau bài này bạn sẽ:
 - Sao lưu và **khôi phục đúng một file** từ bản sao lưu, kiểm tra bản sao lưu còn dùng được.
 - Nhận ra **file backup bị lộ** (`.bak`, `.tar.gz`, `.zip`, `.old`...) trong thư mục web và xử lý an toàn.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Sao lưu là tuyến phòng thủ cuối cùng trước **ransomware**: máy bị mã hoá hết thì chỉ bản sao lưu cứu được bạn, nếu nó còn đọc được và không nằm cùng chỗ với dữ liệu gốc. Nhưng bản sao lưu cũng là **mục tiêu béo bở**: một file `backup.tar.gz` hay `site.zip` quên trong thư mục web chứa toàn bộ mã nguồn, file cấu hình có mật khẩu database, đôi khi cả `/etc/shadow`. Tìm file backup lộ là một trong những bước đầu tiên khi pentest web (các công cụ như `gobuster`, `ffuf` đều có wordlist riêng cho đuôi backup).
-
-Về phía phòng thủ, `df` và `du` giúp phát hiện sớm: đĩa đầy đột ngột có thể do log bị spam, do kẻ tấn công gom dữ liệu chuẩn bị tuồn ra ngoài (*staging*, MITRE ATT&CK T1074), hoặc đơn giản là dịch vụ ngừng ghi log vì hết chỗ, che giấu luôn dấu vết tấn công.
-
 ## 📘 Lý thuyết
 
 ### 1. Đóng gói và nén khác nhau thế nào
@@ -88,7 +82,7 @@ free -h                # RAM và swap (không phải đĩa, nhưng hay xem cùng
 2. **Kiểm tra bản sao lưu** ngay sau khi tạo: `gzip -t file.tar.gz` (file không hỏng) và `tar -tzf file.tar.gz | head` (có đúng nội dung).
 3. **Lưu hash** để biết về sau có bị sửa không: `sha256sum web-*.tar.gz > SHA256SUMS` (c1-b4).
 4. **Cất ở chỗ khác**: không để trong thư mục web, không để cùng ổ với dữ liệu gốc. Quy tắc **3-2-1**: 3 bản, 2 loại thiết bị, 1 bản ở nơi khác.
-5. **Bảo vệ quyền**: bản sao lưu chứa mọi bí mật của hệ thống, nên `chmod 600`. Cần thì mã hoá (c6-b5).
+5. **Bảo vệ quyền**: bản sao lưu chứa mọi bí mật của hệ thống, nên `chmod 600`. Cần thì mã hoá file sao lưu.
 6. **Tập khôi phục**: một bản sao lưu chưa bao giờ thử khôi phục thì chưa chắc dùng được.
 
 Tự động sao lưu hằng đêm bằng cron (c4-b4):
@@ -156,7 +150,6 @@ Xử lý khi phát hiện:
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 7 – Quy tắc 3-2-1-1-0, Kiểm tra backup; Lesson 16 – Data Retention & Disposal
 - LabEx: *Linux for Noobs › File Packaging and Compression, Scheduled Backup and Recovery*; *Linux+ › Back Up and Restore with tar*; *DevSecOps › Remove Exposed Backup Archive*; *CTF › Exposed Backup*
 - `man tar`, `man gzip`, `man zip`, `man unzip`, `man df`, `man du`
 - OWASP WSTG, *Review Old Backup and Unreferenced Files* (WSTG-CONF-04)

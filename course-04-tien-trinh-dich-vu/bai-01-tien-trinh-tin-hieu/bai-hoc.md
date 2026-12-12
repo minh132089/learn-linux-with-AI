@@ -12,10 +12,6 @@ Sau bài này bạn sẽ:
 - Dừng tiến trình đúng cách bằng tín hiệu, phân biệt `kill -15` và `kill -9`.
 - Chạy lệnh nền với `&`, `jobs`, `bg`, `fg`, `nohup`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Mã độc trên Linux thường **giả tên** để trốn: đặt tên giống tiến trình kernel như `[kworker/0:1]`, hoặc chạy từ thư mục lạ như `/tmp/.x/` hay `/dev/shm/`. Người làm blue team khi điều tra một máy sẽ hỏi: *tiến trình này là gì, ai sinh ra nó (PPID), nó chạy file nào (`/proc/PID/exe`), từ thư mục nào (`/proc/PID/cwd`)?* Pentester cũng cần những kỹ năng này để quản lý công cụ chạy lâu (scan, listener) và biết công cụ nào đang treo. Bài này dạy bạn đọc "giấy tờ tuỳ thân" của bất kỳ tiến trình nào.
-
 ## 📘 Lý thuyết
 
 ### 1. Tiến trình, PID và PPID
@@ -168,7 +164,6 @@ Trong pentest, scan dài thường được chạy với `nohup` (hoặc trong `
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – Tình huống 1: Cryptojacking (CPU cao, tiến trình lạ)
 - LabEx: *Managing Processes and Logs in Kali*, *Stop a Stalled Tool Process*
 - `man ps`, `man pgrep`, `man 7 signal`, `man 5 proc`
 

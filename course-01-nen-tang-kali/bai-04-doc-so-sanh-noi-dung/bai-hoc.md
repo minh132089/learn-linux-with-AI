@@ -12,14 +12,6 @@ Sau bài này bạn sẽ:
 - Moi chuỗi đọc được ra khỏi file nhị phân bằng `strings`, xem byte thô bằng `xxd`.
 - So sánh hai file bằng `diff` và kiểm tra tính toàn vẹn bằng `sha256sum`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-- **Đuôi file có thể giả.** Mã độc hay đội lốt `invoice.pdf` hoặc `photo.jpg`. Linux không quan tâm đuôi; lệnh `file` đọc **magic bytes** ở đầu file để nói thật nó là gì.
-- **`strings` là bước đầu của phân tích mã độc và CTF.** Nhiều chương trình để lộ URL, mật khẩu, API key ngay trong file nhị phân.
-- **`diff` giúp phát hiện cấu hình bị sửa trộm**, ví dụ ai đó bật `PermitRootLogin yes` trong `sshd_config`.
-- **`sha256sum` xác minh file tải về** đúng là bản gốc, không bị chèn mã độc dọc đường.
-- **`tail -f` theo dõi log trực tiếp** trong lúc tấn công hoặc phòng thủ.
-
 ## 📘 Lý thuyết
 
 ### 1. Đọc nội dung
@@ -142,7 +134,6 @@ Quy trình: tải file → tính `sha256sum` → so với hash **công bố trê
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 3 – Hashing (tính toàn vẹn); Lesson 12 – Preservation (hash chứng cứ)
 - LabEx: *File Contents and Comparing*
 - `man file`, `man strings`, `man diff`, `man sha256sum`
 - Danh sách magic bytes: <https://en.wikipedia.org/wiki/List_of_file_signatures>

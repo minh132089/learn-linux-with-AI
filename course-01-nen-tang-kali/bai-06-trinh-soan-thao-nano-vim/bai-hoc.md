@@ -12,12 +12,6 @@ Sau bài này bạn sẽ:
 - Thoát được vim khi bị kẹt, kể cả khi màn hình báo lỗi lạ.
 - Đặt biến `EDITOR` để `crontab -e`, `sudoedit`, `git commit` mở đúng trình soạn thảo bạn quen.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Rất nhiều việc bảo mật là **sửa file cấu hình**: tắt đăng nhập root trong `sshd_config`, thêm rule vào cron, sửa `sudoers`, sửa wordlist, viết script khai thác. Ở các bài sau (c4-b4 cron, c6-b3 SSH) bạn sẽ cần sửa file ngay trong terminal.
-
-Khi pentest, bạn thường chỉ có **một shell trên máy mục tiêu**, không có giao diện đồ hoạ. Máy chủ Linux gần như luôn có `vi`/`vim`, còn `nano` thì không chắc. Biết vim ở mức cơ bản là kỹ năng sinh tồn. Ngoài ra vim còn là một ví dụ kinh điển về **leo thang đặc quyền**: nếu `vim` được cho chạy bằng `sudo` mà không giới hạn, người dùng có thể mở shell root từ bên trong vim (xem GTFOBins ở bài c2-b4).
-
 ## 📘 Lý thuyết
 
 ### 1. nano: trình soạn thảo dễ nhất
@@ -170,7 +164,6 @@ Lần đầu chạy `crontab -e` mà chưa đặt `EDITOR`, Debian/Kali có th�
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 14 – Quản lý thay đổi (sửa cấu hình có bản sao lưu, có thể quay lui)
 - LabEx: *Linux+ › Edit Text with Vim and Nano*
 - Gõ `vimtutor` trong terminal: bài học vim tương tác khoảng 30 phút, rất đáng làm.
 - `man nano`, `:help` trong vim (`:q` để thoát trang help)

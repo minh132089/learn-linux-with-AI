@@ -11,15 +11,6 @@ Sau bài này bạn sẽ:
 - Tìm nhanh bằng `locate`, tìm lệnh bằng `which` / `whereis` / `type`.
 - Tìm **nội dung** bên trong file bằng `grep -r`, `-l`, `-i`, `-n`.
 
-## 🛡️ Vì sao quan trọng với cybersecurity
-
-Tìm kiếm là kỹ năng dùng nhiều nhất trong cả tấn công lẫn phòng thủ:
-
-- **Pentester / CTF**: tìm file cấu hình chứa mật khẩu (`grep -ri "password="`), file `.bak` bị bỏ quên, file mà **ai cũng ghi được** (sửa được script chạy bằng root là leo thang đặc quyền), hay file SUID (học ở Course 2).
-- **Blue team / điều tra sự cố**: tìm mọi file bị sửa **sau thời điểm xâm nhập**, tìm webshell lẩn trong thư mục `uploads/`, tìm file lớn bất thường (dữ liệu bị gom lại để đánh cắp).
-
-`find` + `grep` biến hàng nghìn file thành một danh sách ngắn đáng ngờ chỉ trong vài giây.
-
 ## 📘 Lý thuyết
 
 ### 1. Cú pháp `find`
@@ -145,7 +136,6 @@ grep -r --include="*.conf" "Port" /etc
 
 ## 🔗 Tham khảo thêm
 
-- 🎓 Slide Security+ ở trung tâm: Lesson 13 – Chỉ dấu mã độc trên hệ thống; Lesson 12 – dấu hiệu "binary chạy từ /tmp"
 - LabEx: *Finding and Managing Kali Security Tools*
 - `man find` (phần *EXPRESSION* và *-printf*), `man grep`, `man locate`
 - GTFOBins (sẽ dùng ở Course 2): <https://gtfobins.github.io/>
