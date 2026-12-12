@@ -180,14 +180,20 @@ _log_result() {
   warn "Không ghi được file kết quả (không sao, bạn tự nhập điểm vào Excel)."
 }
 
+# LAB_PASS_PCT (tuỳ chọn, đặt trong lab.sh): ngưỡng % để qua. Bài kiểm tra
+# tổng hợp cuối course đặt 80; lab thường để trống (cần 100%).
 lab_summary() {
-  local pct=0
+  local pct=0 need="${LAB_PASS_PCT:-100}"
   ((_TOTAL > 0)) && pct=$((_PASS * 100 / _TOTAL))
   echo
   if ((_TOTAL > 0 && _PASS == _TOTAL)); then
     ok "${C_B}Đạt ${_PASS}/${_TOTAL} (100%)${C_0} — tuyệt vời! Mở file Excel và đánh dấu ✅ Xong."
+  elif ((_TOTAL > 0 && pct >= need)); then
+    ok "${C_B}Đạt ${_PASS}/${_TOTAL} (${pct}%)${C_0} — qua bài kiểm tra (cần ${need}%)."
+    info "Mục ✗ ghi mã bài nên ôn lại. Muốn 100% thì sửa rồi chạy lại: bash lab.sh check"
   else
     warn "Đạt ${_PASS}/${_TOTAL} (${pct}%). Sửa các mục ✗ rồi chạy lại: bash lab.sh check"
+    ((need < 100)) && info "Cần ${need}% để qua. Ôn lại các bài có mã ghi ở mục ✗."
   fi
   _log_result "$pct"
 }

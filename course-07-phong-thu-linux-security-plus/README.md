@@ -1,6 +1,6 @@
 # Course 7 · Phòng thủ Linux theo Security+
 
-> Course bổ sung của giáo trình **Linux cho Cybersecurity trên Kali**. ⏱ Tổng ~13 giờ · 6 bài · mỗi bài có lab tự chấm điểm.
+> Course bổ sung của giáo trình **Linux cho Cybersecurity trên Kali**. ⏱ Tổng ~15 giờ · 6 bài + 1 bài kiểm tra tổng hợp · mỗi bài có lab tự chấm điểm.
 
 Course này biến các khái niệm trong slide **CompTIA Security+ (SY0-701)** ở trung tâm thành bài thực hành trên Kali: baseline, vá lỗi, chính sách mật khẩu, giám sát host, PKI/TLS và ứng phó sự cố. Bảng đối chiếu đầy đủ: [DOI-CHIEU-SECURITY-PLUS.md](../DOI-CHIEU-SECURITY-PLUS.md).
 
@@ -35,6 +35,14 @@ Course này biến các khái niệm trong slide **CompTIA Security+ (SY0-701)**
 1. Đọc `bai-hoc.md`, so với slide Security+ tương ứng ở cột bên trên.
 2. Trên Kali (đã cài `KALI-LAB` theo [hướng dẫn](../KALI-LAB/README.md)): `cd ~/learn-linux/c7-b1` (đổi mã bài cho đúng), đọc `lab.md`, chạy `bash lab.sh setup`, làm nhiệm vụ, chấm bằng `bash lab.sh check`.
 3. Xong bài nào thì cập nhật `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`.
+
+## 🧪 Kiểm tra tổng hợp (`c7-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c7-kt/lab.md](../KALI-LAB/c7-kt/lab.md) (trên Kali: `cd ~/learn-linux/c7-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## ✅ Khi xong course
 

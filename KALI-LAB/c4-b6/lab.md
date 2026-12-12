@@ -116,4 +116,4 @@ Trên máy Windows, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, sheet **B�
 - Điểm lab (%), Độ khó (1-5), Tự tin (1-5), Giờ thực tế
 - **Chỗ vướng / ghi chú**: ghi thật lòng chỗ nào khó hiểu. AI dựa vào đây để đánh giá sau mỗi course.
 
-🎉 Đây là bài cuối của Course 4. Khi đã cập nhật Excel cho cả 6 bài, mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 4` (xem [README của course](../../course-04-tien-trinh-dich-vu/README.md)).
+🎉 Đây là bài học cuối của Course 4. Tiếp theo, làm [🧪 bài kiểm tra tổng hợp Course 4](../c4-kt/lab.md) (đạt từ 80% là qua), ghi điểm vào Excel, rồi mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 4`.

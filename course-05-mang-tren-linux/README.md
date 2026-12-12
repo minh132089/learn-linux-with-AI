@@ -1,6 +1,6 @@
 # Course 5 · Mạng trên Linux cho pentest
 
-> ⏱ Tổng ~9,5 giờ · 5 bài · Mỗi bài có lab tự chấm điểm chạy trên Kali
+> ⏱ Tổng ~11,5 giờ · 5 bài + 1 bài kiểm tra tổng hợp · Mỗi bài có lab tự chấm điểm chạy trên Kali
 
 ## 🎯 Mục tiêu của course
 
@@ -44,6 +44,14 @@ Học xong course này bạn sẽ:
 - Mọi dịch vụ của lab **chỉ lắng nghe trên `127.0.0.1`**, tức chỉ trong máy bạn, không lộ ra mạng. `bash lab.sh reset` sẽ tắt hết.
 - **Quét hoặc tấn công hệ thống không thuộc quyền của bạn là bất hợp pháp**, dù "chỉ để thử". Chỉ luyện tập trên máy của chính mình, máy ảo trong mạng riêng, hoặc các nền tảng cho phép (HackTheBox, TryHackMe).
 - Các banner "phiên bản cũ" trong lab là giả lập để học nhận diện, không phải phần mềm có lỗ hổng thật.
+
+## 🧪 Kiểm tra tổng hợp (`c5-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c5-kt/lab.md](../KALI-LAB/c5-kt/lab.md) (trên Kali: `cd ~/learn-linux/c5-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## ✅ Khi xong course
 

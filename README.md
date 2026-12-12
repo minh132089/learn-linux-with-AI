@@ -1,6 +1,6 @@
 # Học Linux cho Cybersecurity trên Kali
 
-Bộ giáo trình tự học: **7 course · 40 bài · 40 lab tự chấm điểm**, có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
+Bộ giáo trình tự học: **7 course · 40 bài · 47 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
@@ -42,19 +42,21 @@ Lưu ý khi đi theo lộ trình này:
 ```text
 learn linux/
 ├── README.md                 ← bạn đang đọc
-├── GIAO-TRINH.md             ← lộ trình 7 course, 40 bài
+├── GIAO-TRINH.md             ← lộ trình 7 course, 40 bài + 7 bài kiểm tra
 ├── DOI-CHIEU-SECURITY-PLUS.md ← đối chiếu với slide Security+ ở trung tâm
 ├── THAM-KHAO-LABEX.md        ← đối chiếu với LabEx, lab nào nên luyện thêm
 ├── 00-QUAN-LY-TIEN-DO/       ← QUẢN LÝ TIẾN ĐỘ
 │   ├── Tien-do-hoc-Linux.xlsx    tick bài đã xong, điểm lab, chỗ vướng
 │   ├── danh-gia-ai/              AI đánh giá sau mỗi course
 │   └── cong-cu/                  script đọc/ghi Excel (AI dùng)
-├── course-01-nen-tang-kali/  ← LÝ THUYẾT: mỗi bài một file bai-hoc.md
+├── course-01-nen-tang-kali/  ← LÝ THUYẾT: mỗi bài một file bai-hoc.md,
+│                                kiem-tra-tong-hop/ là trang ôn tập cuối course
 ├── course-02-...  →  course-07-...
 └── KALI-LAB/                 ← THỰC HÀNH: chép nguyên thư mục này vào Kali
     ├── cai-dat.sh
     ├── lib/
-    └── c1-b1/ ... c7-b6/         mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
+    ├── c1-b1/ ... c7-b6/         mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
+    └── c1-kt/ ... c7-kt/         bài kiểm tra tổng hợp cuối mỗi course
 ```
 
 Lý thuyết đọc ở đâu cũng được. Lab thì **chạy trên Kali**.

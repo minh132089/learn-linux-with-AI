@@ -22,7 +22,7 @@
 | 5 | `c4-b5` | [Quản lý gói và công cụ Kali](bai-05-quan-ly-goi-cong-cu/bai-hoc.md) | ~1,5 giờ |
 | 6 | `c4-b6` | [Nén, sao lưu và dung lượng đĩa](bai-06-nen-sao-luu-dung-luong/bai-hoc.md) | ~2 giờ |
 
-Tổng: khoảng **11 giờ**. Nên học 1 bài mỗi buổi, đừng dồn.
+Tổng: khoảng **13 giờ** (kể cả bài kiểm tra tổng hợp). Nên học 1 bài mỗi buổi, đừng dồn.
 
 ## 🧰 Cần chuẩn bị
 
@@ -42,6 +42,14 @@ Với mỗi bài:
 6. Cập nhật file Excel `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`.
 
 > ⚠️ Không chạy `lab.sh` bằng `sudo`. Lab tự hỏi mật khẩu sudo ở bước nào thật sự cần.
+
+## 🧪 Kiểm tra tổng hợp (`c4-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c4-kt/lab.md](../KALI-LAB/c4-kt/lab.md) (trên Kali: `cd ~/learn-linux/c4-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## 🧠 Khi xong course
 

@@ -80,4 +80,4 @@ bash lab.sh reset
 
 Trên máy Windows, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, sheet **Bài học**, dòng `c2-b5`: đánh dấu ✅ Xong và điền điểm, độ khó, tự tin, giờ, ghi chú.
 
-➡️ Bài tiếp theo: [c2-b6 · Biến môi trường và PATH](../../course-02-nguoi-dung-va-quyen/bai-06-bien-moi-truong-path/bai-hoc.md), bài cuối của Course 2.
+➡️ Bài tiếp theo: [c2-b6 · Biến môi trường và PATH](../../course-02-nguoi-dung-va-quyen/bai-06-bien-moi-truong-path/bai-hoc.md), bài học cuối của Course 2 (sau đó là bài kiểm tra tổng hợp).

@@ -12,11 +12,13 @@ Bạn là người hướng dẫn học Linux cho cybersecurity của người h
 3. Đọc `00-QUAN-LY-TIEN-DO/danh-gia-ai/` để xem các đánh giá course trước (nếu có). Đối chiếu xem các việc đã đề xuất lần trước có được áp dụng không.
 4. Mở `bai-hoc.md` của những bài có dấu hiệu yếu (xem tiêu chí dưới) trong thư mục course tương ứng, và `KALI-LAB/<mã bài>/lab.md` của bài đó, để hiểu người học vướng ở nội dung nào.
 
-Nếu course chưa xong hết bài, vẫn đánh giá được nhưng ghi rõ "đánh giá giữa chừng".
+Nếu course chưa xong hết bài, vẫn đánh giá được nhưng ghi rõ "đánh giá giữa chừng". Nếu người học chưa làm bài **🧪 Kiểm tra tổng hợp** (mã `c$ARGUMENTS-kt`, lab `KALI-LAB/c$ARGUMENTS-kt/`), nhắc họ làm trước rồi hãy đánh giá, trừ khi họ muốn đánh giá ngay.
 
 ## Bước 2: Phân tích
 
 Một bài có **dấu hiệu yếu** khi có ít nhất một điều sau: tự tin ≤ 2; điểm lab < 80; phải chấm lab từ 3 lần trở lên; độ khó ≥ 4; giờ thực tế vượt 1,5 lần giờ dự kiến; hoặc phần "chỗ vướng" nêu một khái niệm cụ thể.
+
+**Bài kiểm tra tổng hợp `c$ARGUMENTS-kt` là thước đo chính** (đạt từ 80% là qua course). Mỗi câu trong đó ghi mã bài, ví dụ `Câu 3 [c1-b5]`. Nếu người học dán kết quả `bash lab.sh check` hoặc ghi câu sai vào ô chỗ vướng, coi các bài có câu ✗ là dấu hiệu yếu. Bài có lab riêng đạt 100% nhưng trượt câu tương ứng trong bài kiểm tra nghĩa là **chưa nhớ lâu**: đề xuất ôn lại theo lịch giãn cách.
 
 Để ý các dạng lệch:
 - **Độ khó thấp nhưng tự tin thấp**: làm được nhờ gợi ý nhưng chưa hiểu bản chất.
