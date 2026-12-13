@@ -30,7 +30,7 @@
 
 ## Chuẩn bị
 
-Tạo file mới, lưu thành `bai-lam/c1-b4/mang.pkt`. Dùng dây *Copper Straight-Through* (PC, hub với switch) và *Copper Cross-Over* (switch với switch) để chọn đúng cổng như bảng. Hub nằm ở *Network Devices › Hubs*.
+Tạo file mới, lưu thành `bai-lam/c1-b4/mang.pkt`. Dùng dây *Copper Straight-Through* cho PC với switch và PC với hub; *Copper Cross-Over* cho switch với switch và **hub với switch** (cùng loại thiết bị). Chọn đúng cổng như bảng. Dây đỏ mãi thường là chọn sai loại cáp. Hub nằm ở *Network Devices › Hubs*.
 
 ## Nhiệm vụ
 

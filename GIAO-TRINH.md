@@ -18,14 +18,12 @@ C7 Không dây, WAN, tự động hoá & dự án cuối
 | Course | Bạn sẽ làm được | Giờ |
 |---|---|---|
 | [C1 · Nền tảng mạng & Packet Tracer](course-01-nen-tang-mang/README.md) | Hiểu mạng chạy thế nào từ dây cáp tới gói tin, dùng Packet Tracer và Cisco IOS, nối hai mạng bằng router, đọc ARP/ping/traceroute | 15 |
-| C2 · Địa chỉ IP & chia mạng | Tự chia subnet, VLSM, lập bảng địa chỉ cho công ty; đọc và viết địa chỉ IPv6 | 13 |
-| C3 · Switching & VLAN | Chia mạng bằng VLAN, nối switch bằng trunk, định tuyến giữa VLAN, chống vòng lặp, khoá cổng switch trước tấn công lớp 2 | 15,5 |
-| C4 · Định tuyến (Routing) | Đọc bảng định tuyến, viết static route, chạy OSPF, xử lý sự cố định tuyến IPv4/IPv6 | 14 |
-| C5 · Dịch vụ IP & ACL | Dựng DHCP, DNS, NAT; lọc lưu lượng bằng ACL; gom log và giờ chuẩn cho thiết bị | 15 |
-| C6 · Mạng cho cybersecurity trên Kali | Dùng Kali để quan sát và kiểm tra mạng: ss, tcpdump, Wireshark, nmap; nhận diện tấn công lớp 2; tường lửa nftables | 15,5 |
-| C7 · Không dây, WAN, tự động hoá & dự án | Mạng không dây, WAN/VPN/cloud, tự động hoá mạng, quy trình xử lý sự cố và dự án cuối | 14,5 |
-
-> 📝 Hiện đã viết xong **Course 1**. Các course sau đang soạn: thư mục và link sẽ có khi course đó ra mắt.
+| [C2 · Địa chỉ IP & chia mạng](course-02-dia-chi-ip-chia-mang/README.md) | Tự chia subnet, VLSM, lập bảng địa chỉ cho công ty; đọc và viết địa chỉ IPv6 | 13 |
+| [C3 · Switching & VLAN](course-03-switching-vlan/README.md) | Chia mạng bằng VLAN, nối switch bằng trunk, định tuyến giữa VLAN, chống vòng lặp, khoá cổng switch trước tấn công lớp 2 | 15,5 |
+| [C4 · Định tuyến (Routing)](course-04-dinh-tuyen/README.md) | Đọc bảng định tuyến, viết static route, chạy OSPF, xử lý sự cố định tuyến IPv4/IPv6 | 14 |
+| [C5 · Dịch vụ IP & ACL](course-05-dich-vu-ip-acl/README.md) | Dựng DHCP, DNS, NAT; lọc lưu lượng bằng ACL; gom log và giờ chuẩn cho thiết bị | 15 |
+| [C6 · Mạng cho cybersecurity trên Kali](course-06-mang-cho-cybersecurity/README.md) | Dùng Kali để quan sát và kiểm tra mạng: ss, tcpdump, Wireshark, nmap; nhận diện tấn công lớp 2; tường lửa nftables | 15,5 |
+| [C7 · Không dây, WAN, tự động hoá & dự án](course-07-khong-day-wan-du-an/README.md) | Mạng không dây, WAN/VPN/cloud, tự động hoá mạng, quy trình xử lý sự cố và dự án cuối | 14,5 |
 
 ## Chi tiết từng bài
 

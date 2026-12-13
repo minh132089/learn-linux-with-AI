@@ -57,4 +57,4 @@ Học xong 6 bài thì làm bài kiểm tra tổng hợp trước khi đánh gi�
 
 3. AI đọc tiến độ, kết quả chấm và ghi chú của bạn, rồi chỉ ra điểm mạnh, chỗ cần ôn và cách học Course 2 hiệu quả hơn.
 
-➡️ **Course tiếp theo:** Course 2 · Địa chỉ IP & chia mạng (đang soạn)
+➡️ **Course tiếp theo:** [Course 2 · Địa chỉ IP & chia mạng](../course-02-dia-chi-ip-chia-mang/README.md)

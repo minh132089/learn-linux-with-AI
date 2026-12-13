@@ -4,8 +4,6 @@ Bộ giáo trình tự học (nhánh `networking`): **7 course · 39 bài + 7 b�
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
-> 📝 Đã có **Course 1**. Các course sau đang soạn.
-
 ## Các nhánh của repo
 
 | Nhánh | Nội dung |
