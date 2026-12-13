@@ -2,6 +2,8 @@
 
 Mở thư mục `~/learn-linux` (trên Kali) trong Antigravity, đổi `<MÃ BÀI>` thành bài bạn đang học (ví dụ `c1-b2`), rồi dán một trong hai lời nhắc dưới vào khung chat của agent.
 
+Antigravity mở thư mục `~/learn-linux` sẽ tự đọc [AGENTS.md](AGENTS.md) (cách kèm, chỗ dùng ngoài terminal, học Bash). Nếu nó không tự đọc, bảo nó: "đọc AGENTS.md trước".
+
 ## Cách 1: Kèm học (khuyên dùng)
 
 Bạn tự gõ lệnh, AI dẫn đường và giải thích.
