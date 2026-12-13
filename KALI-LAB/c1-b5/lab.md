@@ -104,4 +104,4 @@ Trên máy Windows, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, sheet **B�
 - Điểm lab (%), Độ khó (1-5), Tự tin (1-5), Giờ thực tế
 - **Chỗ vướng / ghi chú**: ghi thật lòng chỗ nào khó hiểu. AI dựa vào đây để đánh giá sau mỗi course.
 
-➡️ Bài tiếp theo: [c1-b6 · Trình soạn thảo nano và vim](../../course-01-nen-tang-kali/bai-06-trinh-soan-thao-nano-vim/bai-hoc.md), bài cuối của Course 1.
+➡️ Bài tiếp theo: [c1-b6 · Trình soạn thảo nano và vim](../../course-01-nen-tang-kali/bai-06-trinh-soan-thao-nano-vim/bai-hoc.md), bài học cuối của Course 1 (sau đó là bài kiểm tra tổng hợp).

@@ -1,6 +1,6 @@
 # Học Linux trên Kali
 
-Bộ giáo trình tự học Linux: **6 course · 28 bài · 28 lab tự chấm điểm**, khoảng **50 giờ**.
+Bộ giáo trình tự học Linux: **6 course · 28 bài · 34 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), khoảng **62 giờ**.
 
 > 🌿 Bạn đang ở nhánh **`linux-only`** (chỉ học Linux). Muốn học thêm cybersecurity (40 bài), xem nhánh [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main).
 
@@ -11,12 +11,13 @@ Bộ giáo trình tự học Linux: **6 course · 28 bài · 28 lab tự chấm 
 ## Cấu trúc thư mục
 
 ```text
-├── GIAO-TRINH.md             lộ trình 6 course, 28 bài
+├── GIAO-TRINH.md             lộ trình 6 course, 28 bài + 6 bài kiểm tra
 ├── course-01-... → course-06-...   LÝ THUYẾT: mỗi bài một file bai-hoc.md
 └── KALI-LAB/                 THỰC HÀNH
     ├── cai-dat.sh
     ├── lib/
-    └── c1-b1/ ... c6-b4/     mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
+    ├── c1-b1/ ... c6-b4/     mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
+    └── c1-kt/ ... c6-kt/     bài kiểm tra tổng hợp cuối mỗi course (đạt từ 80% là qua)
 ```
 
 Mã bài giữ nguyên như nhánh `main`, nên có chỗ nhảy số (ví dụ không có `c2-b5`).
@@ -36,6 +37,8 @@ Mỗi bài học làm theo vòng này:
 2. `cd ~/learn-linux/c1-b1 && bash lab.sh setup`, rồi làm theo `lab.md`.
 3. Chấm điểm: `bash lab.sh check`. Sai chỗ nào thì đọc gợi ý, sửa, chấm lại.
 4. Dọn dẹp: `bash lab.sh reset`.
+
+Học xong mọi bài của một course thì làm bài **🧪 kiểm tra tổng hợp** `cN-kt` (ôn trước ở `kiem-tra-tong-hop/bai-hoc.md` trong thư mục course).
 
 Lab được viết và chấm cho **Kali**. Chưa thử trên bản Linux khác.
 

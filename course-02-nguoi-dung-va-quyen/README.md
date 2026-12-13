@@ -1,6 +1,6 @@
 # Course 2 · Người dùng, quyền & kiểm soát truy cập
 
-> Lộ trình **Học Linux trên Kali** · Mã course: `c2` · ⏱ ~9 giờ
+> Lộ trình **Học Linux trên Kali** · Mã course: `c2` · ⏱ ~11 giờ (kể cả bài kiểm tra tổng hợp)
 
 ## 🎯 Mục tiêu course
 
@@ -29,6 +29,14 @@ Linux kiểm soát ai được làm gì qua **tài khoản, nhóm và quyền fi
 3. Xong bài nào, mở file Excel `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` đánh dấu ✅ và ghi chú chỗ vướng.
 
 > ⚠️ Course này có vài bước cần quyền **sudo** (tạo user, kiểm tra cấu hình). Lab luôn báo rõ bước nào cần và tự dọn sạch khi bạn chạy `bash lab.sh reset`.
+
+## 🧪 Kiểm tra tổng hợp (`c2-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c2-kt/lab.md](../KALI-LAB/c2-kt/lab.md) (trên Kali: `cd ~/learn-linux/c2-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## 🏁 Khi xong course
 

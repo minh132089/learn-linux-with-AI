@@ -1,6 +1,6 @@
 # Course 3 · Xử lý văn bản & phân tích log
 
-> Course thứ 3/6 của giáo trình **Học Linux trên Kali** · Tổng thời lượng: ~7 giờ
+> Course thứ 3/6 của giáo trình **Học Linux trên Kali** · Tổng thời lượng: ~9 giờ (kể cả bài kiểm tra tổng hợp)
 
 ## 🎯 Mục tiêu của course
 
@@ -40,6 +40,14 @@ bash lab.sh check
 ```
 
 Sau mỗi bài, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` và cập nhật dòng của bài đó: trạng thái, điểm lab, độ khó, mức tự tin, chỗ vướng.
+
+## 🧪 Kiểm tra tổng hợp (`c3-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c3-kt/lab.md](../KALI-LAB/c3-kt/lab.md) (trên Kali: `cd ~/learn-linux/c3-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## 🏁 Khi xong course
 

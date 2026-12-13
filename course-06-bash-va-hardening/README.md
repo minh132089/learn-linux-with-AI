@@ -1,6 +1,6 @@
 # Course 6 · Bash, SSH và tường lửa
 
-> Course cuối của giáo trình **Học Linux trên Kali**. ⏱ Tổng ~8,5 giờ · 4 bài · mỗi bài có lab tự chấm điểm.
+> Course cuối của giáo trình **Học Linux trên Kali**. ⏱ Tổng ~10,5 giờ · 4 bài + 1 bài kiểm tra tổng hợp · mỗi bài có lab tự chấm điểm.
 
 ## 🎯 Mục tiêu của course
 
@@ -41,6 +41,14 @@ bash lab.sh reset     # dọn dẹp khi xong
 4. Lab 3 và 4 cần `sudo`. Lab luôn nói rõ vì sao cần, chỉ thay đổi những gì có nhãn của lab, và `reset` sẽ hoàn tác.
 
 > ⚖️ Mọi lab chỉ chạy trên `127.0.0.1`, tức là chính máy của bạn. Chỉ quét, kiểm thử hay audit hệ thống của bạn hoặc hệ thống bạn được phép bằng văn bản.
+
+## 🧪 Kiểm tra tổng hợp (`c6-kt`, ~2 giờ)
+
+Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
+
+1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
+2. Làm lab: [KALI-LAB/c6-kt/lab.md](../KALI-LAB/c6-kt/lab.md) (trên Kali: `cd ~/learn-linux/c6-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
+3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
 ## ✅ Khi xong course
 
