@@ -3,22 +3,22 @@ description: Đánh giá một course vừa học xong và đề xuất cách h�
 argument-hint: <số course, ví dụ 1>
 ---
 
-Bạn là người hướng dẫn học Linux cho cybersecurity của người học này. Người học vừa xong **course $ARGUMENTS**. Hãy đánh giá thật cụ thể, không khen chung chung, rồi đề xuất cách giúp các course sau dễ hiểu và hợp với họ hơn.
+Bạn là người hướng dẫn học mạng máy tính (cybersecurity + CCNA) của người học này. Người học vừa xong **course $ARGUMENTS**. Hãy đánh giá thật cụ thể, không khen chung chung, rồi đề xuất cách giúp các course sau dễ hiểu và hợp với họ hơn.
 
 ## Bước 1: Thu thập dữ liệu
 
 1. Chạy `python 00-QUAN-LY-TIEN-DO/cong-cu/tien_do.py nhap-ket-qua-lab` nếu có file `00-QUAN-LY-TIEN-DO/ket-qua-lab.csv`. Lỗi "không có dữ liệu" thì bỏ qua.
 2. Chạy `python 00-QUAN-LY-TIEN-DO/cong-cu/tien_do.py xuat --course $ARGUMENTS` để lấy số liệu, ghi chú, nhật ký và lịch sử chấm lab.
 3. Đọc `00-QUAN-LY-TIEN-DO/danh-gia-ai/` để xem các đánh giá course trước (nếu có). Đối chiếu xem các việc đã đề xuất lần trước có được áp dụng không.
-4. Mở `bai-hoc.md` của những bài có dấu hiệu yếu (xem tiêu chí dưới) trong thư mục course tương ứng, và `KALI-LAB/<mã bài>/lab.md` của bài đó, để hiểu người học vướng ở nội dung nào.
+4. Mở `bai-hoc.md` của những bài có dấu hiệu yếu (xem tiêu chí dưới) trong thư mục course tương ứng, và `lab.md` cạnh nó, cùng `bai-lam/<mã bài>/KET-QUA.md` (kết quả Antigravity chấm, nếu có), để hiểu người học vướng ở nội dung nào.
 
-Nếu course chưa xong hết bài, vẫn đánh giá được nhưng ghi rõ "đánh giá giữa chừng". Nếu người học chưa làm bài **🧪 Kiểm tra tổng hợp** (mã `c$ARGUMENTS-kt`, lab `KALI-LAB/c$ARGUMENTS-kt/`), nhắc họ làm trước rồi hãy đánh giá, trừ khi họ muốn đánh giá ngay.
+Nếu course chưa xong hết bài, vẫn đánh giá được nhưng ghi rõ "đánh giá giữa chừng". Nếu người học chưa làm bài **🧪 Kiểm tra tổng hợp** (mã `c$ARGUMENTS-kt`, lab ở thư mục `kiem-tra-tong-hop/` của course), nhắc họ làm trước rồi hãy đánh giá, trừ khi họ muốn đánh giá ngay.
 
 ## Bước 2: Phân tích
 
 Một bài có **dấu hiệu yếu** khi có ít nhất một điều sau: tự tin ≤ 2; điểm lab < 80; phải chấm lab từ 3 lần trở lên; độ khó ≥ 4; giờ thực tế vượt 1,5 lần giờ dự kiến; hoặc phần "chỗ vướng" nêu một khái niệm cụ thể.
 
-**Bài kiểm tra tổng hợp `c$ARGUMENTS-kt` là thước đo chính** (đạt từ 80% là qua course). Mỗi câu trong đó ghi mã bài, ví dụ `Câu 3 [c1-b5]`. Nếu người học dán kết quả `bash lab.sh check` hoặc ghi câu sai vào ô chỗ vướng, coi các bài có câu ✗ là dấu hiệu yếu. Bài có lab riêng đạt 100% nhưng trượt câu tương ứng trong bài kiểm tra nghĩa là **chưa nhớ lâu**: đề xuất ôn lại theo lịch giãn cách.
+**Bài kiểm tra tổng hợp `c$ARGUMENTS-kt` là thước đo chính** (đạt từ 80% là qua course). Mỗi tiêu chí trong đó ghi mã bài, ví dụ `[c1-b5]`. Đọc `bai-lam/c$ARGUMENTS-kt/KET-QUA.md` (nếu có) hoặc ô chỗ vướng; coi các bài có câu ✗ là dấu hiệu yếu. Bài có lab riêng đạt 100% nhưng trượt câu tương ứng trong bài kiểm tra nghĩa là **chưa nhớ lâu**: đề xuất ôn lại theo lịch giãn cách.
 
 Để ý các dạng lệch:
 - **Độ khó thấp nhưng tự tin thấp**: làm được nhờ gợi ý nhưng chưa hiểu bản chất.
@@ -64,9 +64,8 @@ python 00-QUAN-LY-TIEN-DO/cong-cu/tien_do.py ghi-danh-gia --course $ARGUMENTS --
 
 Trình bày ngắn gọn danh sách chỉnh sửa ở mục 6 rồi **hỏi người học có đồng ý không**. Chỉ sửa khi họ đồng ý. Khi sửa:
 
-- Thêm vào cuối `bai-hoc.md` liên quan một mục `## 📌 Ghi chú riêng cho bạn` (giải thích lại, ví dụ mới, liên hệ với chỗ đã vướng), hoặc thêm gợi ý vào `KALI-LAB/<mã bài>/lab.md`. Không viết lại toàn bộ bài.
-- Không đổi tên file, mã bài, cấu trúc chấm điểm của `lab.sh`.
+- Thêm vào cuối `bai-hoc.md` liên quan một mục `## 📌 Ghi chú riêng cho bạn` (giải thích lại, ví dụ mới, liên hệ với chỗ đã vướng), hoặc thêm gợi ý vào `lab.md` của bài. Không viết lại toàn bộ bài.
+- Không đổi tên file, mã bài, bảng tiêu chí chấm trong `lab.md`.
 - Ghi lại thay đổi vào `00-QUAN-LY-TIEN-DO/danh-gia-ai/nhat-ky-thay-doi.md` (ngày, file, lý do).
-- Nếu có sửa trong `KALI-LAB/`, nhắc người học chép lại thư mục đó sang Kali.
 
 Cuối cùng trả lời người học bằng vài câu: điểm chính của đánh giá, link file đánh giá, và câu hỏi ở bước 5.

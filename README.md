@@ -1,105 +1,65 @@
-# Học Linux cho Cybersecurity trên Kali
+# Học mạng máy tính cho Cybersecurity & CCNA
 
-Bộ giáo trình tự học: **7 course · 40 bài · 47 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
+Bộ giáo trình tự học (nhánh `networking`): **7 course · 39 bài + 7 bài kiểm tra tổng hợp**, lab làm trong **Cisco Packet Tracer** (kèm lệnh mạng trên **Kali**), AI chấm lab theo bảng tiêu chí, có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
-💡 **Khuyến khích:** học cùng [Gemini Antigravity](#-khuyến-khích-học-cùng-gemini-antigravity) để có người kèm ngay bên cạnh khi làm lab.
+> 📝 Đã có **Course 1**. Các course sau đang soạn.
 
-## 🐧 Chỉ muốn học Linux, không học cybersecurity?
-
-Repo có hai nhánh:
+## Các nhánh của repo
 
 | Nhánh | Nội dung |
 |---|---|
-| [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main) (đang xem) | Linux **kèm** cybersecurity: 40 bài |
+| [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main) | Linux **kèm** cybersecurity trên Kali: 40 bài |
 | [`linux-only`](https://github.com/minh132089/learn-linux-with-AI/tree/linux-only) | **Chỉ học Linux**: 28 bài |
+| [`networking`](https://github.com/minh132089/learn-linux-with-AI/tree/networking) (đang xem) | **Học mạng** cho cybersecurity và CCNA, lab Packet Tracer: giáo trình độc lập, không cần học Linux trước |
 
-```bash
-git clone -b linux-only https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
+```powershell
+git clone -b networking https://github.com/minh132089/learn-linux-with-AI.git learn-networking
 ```
 
-Nhánh `linux-only` đã bỏ sẵn các bài không cần. Danh sách 28 bài đó (khoảng 50 giờ):
+## Cần chuẩn bị
 
-| Course | Nên học | Bỏ qua |
+| Công cụ | Dùng cho | Ghi chú |
 |---|---|---|
-| 1. Nền tảng & Terminal | `c1-b1` → `c1-b6` (cả 6 bài) | — |
-| 2. Người dùng & quyền | `c2-b1`, `c2-b2`, `c2-b3`, `c2-b4`, `c2-b6` | `c2-b5` (hash, dò mật khẩu) |
-| 3. Xử lý văn bản | `c3-b1` → `c3-b4` | `c3-b5` (điều tra tấn công) |
-| 4. Tiến trình & dịch vụ | `c4-b1` → `c4-b6` (cả 6 bài) | — |
-| 5. Mạng | `c5-b1`, `c5-b2`, `c5-b3` | `c5-b4`, `c5-b5` (netcat, nmap, tcpdump) |
-| 6. Bash | `c6-b1` → `c6-b4` | `c6-b5`, `c6-b6` (mã hoá, audit bảo mật) |
-| 7. Phòng thủ theo Security+ | — | Cả course |
-
-Lưu ý khi đi theo lộ trình này:
-
-- Trong bài học, bạn có thể lướt qua mục *Vì sao quan trọng với cybersecurity* và dòng *Slide Security+*.
-- Một số lab vẫn dùng ví dụ mang màu bảo mật, nhưng kỹ năng được chấm là kỹ năng Linux.
-- Lab được viết và chấm cho **Kali**. Chưa thử trên bản Linux khác.
+| **Cisco Packet Tracer** (Windows) | Hầu hết các lab | Miễn phí, cần tài khoản Cisco NetAcad. Cách cài ở [bài c1-b1](course-01-nen-tang-mang/bai-01-mang-va-packet-tracer/bai-hoc.md) |
+| **Kali Linux** (máy ảo hoặc máy riêng) | Vài phần lab Course 1, cả Course 6 | Course 1 chỉ cần gõ vài lệnh `ip`, `ping` |
+| **Antigravity** (hoặc Claude Code) | Chấm lab, kèm học | Xem [PROMPT-ANTIGRAVITY.md](PROMPT-ANTIGRAVITY.md) |
+| Python 3 + `openpyxl` | Công cụ Excel tiến độ | `pip install openpyxl` |
 
 ## Cấu trúc thư mục
 
 ```text
-learn linux/
+learn-networking/
 ├── README.md                 ← bạn đang đọc
-├── GIAO-TRINH.md             ← lộ trình 7 course, 40 bài + 7 bài kiểm tra
-├── DOI-CHIEU-SECURITY-PLUS.md ← đối chiếu với slide Security+ ở trung tâm
-├── THAM-KHAO-LABEX.md        ← đối chiếu với LabEx, lab nào nên luyện thêm
-├── 00-QUAN-LY-TIEN-DO/       ← QUẢN LÝ TIẾN ĐỘ
-│   ├── Tien-do-hoc-Linux.xlsx    tick bài đã xong, điểm lab, chỗ vướng
-│   ├── danh-gia-ai/              AI đánh giá sau mỗi course
-│   └── cong-cu/                  script đọc/ghi Excel (AI dùng)
-├── course-01-nen-tang-kali/  ← LÝ THUYẾT: mỗi bài một file bai-hoc.md,
-│                                kiem-tra-tong-hop/ là trang ôn tập cuối course
-├── course-02-...  →  course-07-...
-└── KALI-LAB/                 ← THỰC HÀNH: chép nguyên thư mục này vào Kali
-    ├── cai-dat.sh
-    ├── lib/
-    ├── c1-b1/ ... c7-b6/         mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
-    └── c1-kt/ ... c7-kt/         bài kiểm tra tổng hợp cuối mỗi course
+├── GIAO-TRINH.md             ← lộ trình 7 course
+├── THAM-KHAO-LABEX.md        ← lab LabEx nên luyện thêm cho từng bài
+├── PROMPT-ANTIGRAVITY.md     ← lời nhắc để AI chấm lab và cập nhật tiến độ
+├── course-01-nen-tang-mang/
+│   ├── README.md
+│   ├── bai-01-.../bai-hoc.md   ← lý thuyết
+│   ├── bai-01-.../lab.md       ← đề lab + tiêu chí chấm
+│   └── kiem-tra-tong-hop/      ← ôn tập + bài kiểm tra cuối course
+├── bai-lam/                  ← BÀI LÀM của bạn: file .pkt, ảnh chụp, output (không lên GitHub)
+└── 00-QUAN-LY-TIEN-DO/       ← Excel tiến độ, đánh giá AI (chỉ có trên máy bạn)
 ```
 
-Lý thuyết đọc ở đâu cũng được. Lab thì **chạy trên Kali**.
+> Trên GitHub không có thư mục `00-QUAN-LY-TIEN-DO` và bài làm trong `bai-lam/`. Đó là dữ liệu học cá nhân, chỉ nằm trên máy của người học.
 
-> Trên GitHub không có thư mục `00-QUAN-LY-TIEN-DO`. Đó là tiến độ học cá nhân (file Excel, đánh giá của AI), chỉ nằm trên máy của người học.
+## Mỗi bài học làm theo vòng này
 
-## Bắt đầu
+1. Đọc `bai-hoc.md`, mở Packet Tracer làm theo các ví dụ.
+2. Làm `lab.md`: dựng mạng theo sơ đồ, làm từng nhiệm vụ. Kẹt thì mở **💡 Gợi ý** từng nấc.
+3. Lưu bằng chứng vào `bai-lam/<mã bài>/` theo mục **📤 Nộp bài** (ảnh chụp, output lệnh `show`, `cau-hoi.md`, file `.pkt`).
+4. Mở Antigravity tại thư mục giáo trình, dán **Lời nhắc 1** trong [PROMPT-ANTIGRAVITY.md](PROMPT-ANTIGRAVITY.md). AI chấm theo bảng **✅ Tiêu chí chấm**, ghi điểm và tích bài vào Excel. Chưa đạt thì sửa và nhờ chấm lại.
+5. Trả lời AI ba số tự đánh giá: độ khó, mức tự tin, giờ học, và chỗ vướng.
 
-**1. Đưa phần thực hành vào Kali** (làm một lần)
-
-Cách nhanh nhất là tải thẳng từ GitHub trên Kali:
-
-```bash
-git clone https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
-bash ~/learn-linux-with-AI/KALI-LAB/cai-dat.sh
-```
-
-Các cách khác (thư mục chia sẻ, USB, nhờ AI chép giúp) có trong [KALI-LAB/README.md](KALI-LAB/README.md). Lab được cài vào `~/learn-linux`.
-
-**2. Mỗi bài học làm theo vòng này**
-
-1. Đọc `course-0x-.../bai-0y-.../bai-hoc.md`, gõ thử các lệnh ví dụ trên Kali.
-2. Trên Kali: `cd ~/learn-linux/c1-b1 && bash lab.sh setup`, rồi làm theo `lab.md`.
-3. Chấm điểm: `bash lab.sh check`. Sai chỗ nào thì đọc gợi ý, sửa, chấm lại.
-4. Mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, chọn **✅ Xong** và điền điểm, độ khó, mức tự tin, chỗ vướng.
-
-**3. Xong mỗi course: nhờ AI đánh giá**
-
-Mở Claude Code tại thư mục này và gõ `/danh-gia-course 1`. AI đọc file Excel, viết nhận xét chỗ mạnh, chỗ yếu, kế hoạch ôn 7 ngày, rồi đề xuất chỉnh course tiếp theo cho hợp với bạn. Chi tiết (trên máy có thư mục tiến độ): `00-QUAN-LY-TIEN-DO/danh-gia-ai/README.md`
-
-## 🤖 Khuyến khích: học cùng Gemini Antigravity
-
-Bạn nên dùng [Gemini Antigravity](https://antigravity.google) làm người kèm khi học. Cài trên Kali, mở thư mục `~/learn-linux`, rồi dán lời nhắc có sẵn trong [KALI-LAB/PROMPT-ANTIGRAVITY.md](KALI-LAB/PROMPT-ANTIGRAVITY.md):
-
-- **Kèm học (nên dùng):** bạn tự gõ lệnh, AI giải thích và gợi ý từng bước.
-- **Làm mẫu:** chỉ dùng khi đã cố mà vẫn chưa hiểu, sau đó tự làm lại không nhìn lời giải.
-
-AI là để giúp bạn hiểu, không phải để làm hộ. Đừng cho AI chạy lệnh `sudo` hay lệnh bạn chưa hiểu mà không đọc kỹ trước.
+Xong mỗi course: làm bài 🧪 kiểm tra tổng hợp (đạt từ 80%), rồi mở Claude Code tại thư mục này, gõ `/danh-gia-course 1` để AI đánh giá và đề xuất chỉnh course sau cho hợp với bạn.
 
 ## Khi bị kẹt
 
-Hỏi Claude Code ngay trong thư mục này, ví dụ: *"mình kẹt nhiệm vụ 3 bài c2-b3, gợi ý thôi đừng cho đáp án"*. AI đã được dặn (trong `CLAUDE.md`) là gợi ý từng bước trước khi đưa đáp án.
+Hỏi AI ngay trong thư mục này, ví dụ: *"mình kẹt nhiệm vụ 3 bài c1-b5, ping khác mạng không được, gợi ý thôi đừng cho đáp án"*, kèm output `show ip interface brief` hoặc ảnh chụp. AI đã được dặn (trong `CLAUDE.md`) là gợi ý trước khi đưa đáp án.
 
 ## ⚖️ Nguyên tắc
 
-Mọi lab chỉ chạy trên máy Kali của bạn và địa chỉ `127.0.0.1`. Quét, dò mật khẩu hay tấn công hệ thống bạn không sở hữu hoặc không được phép bằng văn bản là **vi phạm pháp luật**. Muốn luyện trên mục tiêu thật, hãy dùng các nền tảng hợp pháp như LabEx, TryHackMe, Hack The Box.
+Lab chạy trong Packet Tracer (mạng giả lập) và trên máy của bạn. Quét, nghe lén hay giả mạo trên mạng không phải của mình, kể cả mạng công ty hay quán cà phê, là **vi phạm pháp luật**. Muốn luyện tấn công thật, hãy dùng nền tảng hợp pháp như LabEx, TryHackMe, Hack The Box.

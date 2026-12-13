@@ -6,3 +6,7 @@
 *.json text eol=lf
 *.xlsx binary
 *.zip binary
+*.pkt binary
+*.pka binary
+*.png binary
+*.txt text eol=lf

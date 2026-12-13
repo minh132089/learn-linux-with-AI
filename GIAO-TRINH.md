@@ -1,106 +1,90 @@
-# Giáo trình: Linux cho Cybersecurity trên Kali
+# Giáo trình: Mạng máy tính cho Cybersecurity & CCNA
 
-7 course · 40 bài + 7 bài kiểm tra tổng hợp · 47 lab tự chấm điểm · khoảng **91,5 giờ**
+7 course · 39 bài + 7 bài kiểm tra tổng hợp · khoảng **102,5 giờ** · lab trên **Cisco Packet Tracer** (Windows) và **Kali**
 
-Giáo trình đi từ "chưa biết gì về terminal" tới "tự viết được script audit bảo mật". Mỗi bài trả lời hai câu hỏi: *lệnh này dùng thế nào* và *người làm bảo mật dùng nó để làm gì*. Thứ tự bài tham khảo lộ trình Linux, Kali Linux và Cybersecurity trên LabEx.
+Giáo trình đi từ "chưa biết mạng là gì" tới "tự dựng, bảo mật và kiểm thử mạng của một công ty nhỏ". Nội dung bám đề thi **CCNA 200-301** (cột *CCNA* dưới đây ghi mục đề thi), thêm một course dùng Kali để nhìn mạng bằng con mắt người làm bảo mật. Phần lệnh mạng trên Linux, tcpdump, Wireshark, nmap tham khảo các khoá trên LabEx (xem [THAM-KHAO-LABEX.md](THAM-KHAO-LABEX.md)).
 
 ## Lộ trình
 
 ```text
-C1 Nền tảng ──► C2 Quyền & người dùng ──► C3 Xử lý văn bản & log
-                                                   │
-C6 Bash & hardening ◄── C5 Mạng ◄── C4 Tiến trình & dịch vụ
+C1 Nền tảng mạng ──► C2 Địa chỉ IP & chia mạng ──► C3 Switching & VLAN
+                                                          │
+C6 Mạng cho cybersecurity ◄── C5 Dịch vụ IP & ACL ◄── C4 Định tuyến
         │
         ▼
-C7 Phòng thủ Linux theo Security+
+C7 Không dây, WAN, tự động hoá & dự án cuối
 ```
 
 | Course | Bạn sẽ làm được | Giờ |
 |---|---|---|
-| [C1 · Nền tảng Kali & Terminal](course-01-nen-tang-kali/README.md) | Đi lại trong hệ thống tệp, thao tác file, đọc và tìm mọi thứ bằng dòng lệnh, sửa file bằng nano/vim | 12 |
-| [C2 · Người dùng, quyền & kiểm soát truy cập](course-02-nguoi-dung-va-quyen/README.md) | Đọc và sửa quyền, phát hiện SUID và cấu hình sudo nguy hiểm, hiểu hash mật khẩu, nhận diện PATH hijacking | 13 |
-| [C3 · Xử lý văn bản & phân tích log](course-03-xu-ly-van-ban-log/README.md) | Lọc output công cụ, thống kê log, điều tra một vụ brute-force SSH | 11,5 |
-| [C4 · Tiến trình, dịch vụ, lịch chạy & nhật ký](course-04-tien-trinh-dich-vu/README.md) | Quản lý tiến trình và dịch vụ, đọc journal, tìm dấu hiệu persistence trong cron, sao lưu và khôi phục | 13 |
-| [C5 · Mạng trên Linux cho pentest](course-05-mang-tren-linux/README.md) | Kiểm tra mạng, cổng, dịch vụ web bằng curl, netcat, nmap, tcpdump (trên localhost) | 11,5 |
-| [C6 · Bash scripting & hardening](course-06-bash-va-hardening/README.md) | Tự động hoá bằng Bash, cấu hình SSH và tường lửa, mã hoá file, dự án script audit | 15,5 |
-| [C7 · Phòng thủ Linux theo Security+](course-07-phong-thu-linux-security-plus/README.md) | Hardening theo baseline, vá lỗi, chính sách mật khẩu, auditd, PKI/TLS, ứng phó sự cố (bám theo slide Security+ của trung tâm) | 15 |
+| [C1 · Nền tảng mạng & Packet Tracer](course-01-nen-tang-mang/README.md) | Hiểu mạng chạy thế nào từ dây cáp tới gói tin, dùng Packet Tracer và Cisco IOS, nối hai mạng bằng router, đọc ARP/ping/traceroute | 15 |
+| C2 · Địa chỉ IP & chia mạng | Tự chia subnet, VLSM, lập bảng địa chỉ cho công ty; đọc và viết địa chỉ IPv6 | 13 |
+| C3 · Switching & VLAN | Chia mạng bằng VLAN, nối switch bằng trunk, định tuyến giữa VLAN, chống vòng lặp, khoá cổng switch trước tấn công lớp 2 | 15,5 |
+| C4 · Định tuyến (Routing) | Đọc bảng định tuyến, viết static route, chạy OSPF, xử lý sự cố định tuyến IPv4/IPv6 | 14 |
+| C5 · Dịch vụ IP & ACL | Dựng DHCP, DNS, NAT; lọc lưu lượng bằng ACL; gom log và giờ chuẩn cho thiết bị | 15 |
+| C6 · Mạng cho cybersecurity trên Kali | Dùng Kali để quan sát và kiểm tra mạng: ss, tcpdump, Wireshark, nmap; nhận diện tấn công lớp 2; tường lửa nftables | 15,5 |
+| C7 · Không dây, WAN, tự động hoá & dự án | Mạng không dây, WAN/VPN/cloud, tự động hoá mạng, quy trình xử lý sự cố và dự án cuối | 14,5 |
 
-> 🐧 **Chỉ muốn học Linux, không học cybersecurity?** Bạn chỉ cần 28 bài: xem [lộ trình chỉ học Linux](README.md#-chỉ-muốn-học-linux-không-học-cybersecurity).
+> 📝 Hiện đã viết xong **Course 1**. Các course sau đang soạn: thư mục và link sẽ có khi course đó ra mắt.
 
 ## Chi tiết từng bài
 
-| Mã | Bài | Kỹ năng chính |
-|---|---|---|
-| c1-b1 | Làm quen Kali và terminal | shell, prompt, man, history, Tab |
-| c1-b2 | Điều hướng hệ thống tệp | FHS, cd, ls -la, file ẩn |
-| c1-b3 | Thao tác file và thư mục | mkdir, cp, mv, rm, ln, wildcard |
-| c1-b4 | Đọc và so sánh nội dung file | cat, less, diff, file, strings, sha256sum |
-| c1-b5 | Tìm kiếm file và nội dung | find, locate, which, grep -r |
-| c1-b6 | Trình soạn thảo nano và vim | nano, vim, :%s, :q!, EDITOR |
-| c1-kt | 🧪 Kiểm tra tổng hợp Course 1 | lab tổng hợp c1-b1 → c1-b6, đạt từ 80% |
-| c2-b1 | Người dùng và nhóm | /etc/passwd, /etc/group, id, useradd |
-| c2-b2 | Quyền file cơ bản | rwx, chmod, umask |
-| c2-b3 | Chủ sở hữu và quyền đặc biệt | chown, SUID, SGID, sticky bit |
-| c2-b4 | sudo và đặc quyền | su, sudo -l, sudoers, least privilege |
-| c2-b5 | Mật khẩu và hash | /etc/shadow, openssl passwd, John |
-| c2-b6 | Biến môi trường và PATH | env, export, ~/.zshrc, PATH hijacking, /proc/&lt;pid&gt;/environ |
-| c2-kt | 🧪 Kiểm tra tổng hợp Course 2 | lab tổng hợp c2-b1 → c2-b6, đạt từ 80% |
-| c3-b1 | Chuyển hướng và pipe | stdout/stderr, >, 2>, \|, tee, xargs |
-| c3-b2 | grep và biểu thức chính quy | grep -E/-o/-v, regex |
-| c3-b3 | cut, sort, uniq: thống kê dữ liệu | cut, sort, uniq -c, tr, wc |
-| c3-b4 | awk và sed | awk theo cột, sed thay thế |
-| c3-b5 | Dự án: điều tra auth.log bị brute-force | phân tích log, báo cáo |
-| c3-kt | 🧪 Kiểm tra tổng hợp Course 3 | lab tổng hợp c3-b1 → c3-b5, đạt từ 80% |
-| c4-b1 | Tiến trình và tín hiệu | ps, /proc, kill, jobs |
-| c4-b2 | systemd và dịch vụ | systemctl, unit file |
-| c4-b3 | Nhật ký hệ thống | journalctl, logger |
-| c4-b4 | Cron và dấu hiệu persistence | crontab, /etc/cron.*, timer |
-| c4-b5 | Quản lý gói và công cụ Kali | apt, dpkg, metapackage |
-| c4-b6 | Nén, sao lưu và dung lượng đĩa | tar, gzip, zip, df, du, backup bị lộ |
-| c4-kt | 🧪 Kiểm tra tổng hợp Course 4 | lab tổng hợp c4-b1 → c4-b6, đạt từ 80% |
-| c5-b1 | Cấu hình mạng và DNS | ip, route, /etc/hosts, dig |
-| c5-b2 | Cổng và kết nối mạng | ss -tulpn, lsof -i |
-| c5-b3 | curl và wget với dịch vụ web | curl -I/-d/-H, cookie |
-| c5-b4 | Netcat: con dao đa năng | banner, chuyển file |
-| c5-b5 | Nmap và tcpdump trên localhost | nmap -sV, tcpdump, pcap |
-| c5-kt | 🧪 Kiểm tra tổng hợp Course 5 | lab tổng hợp c5-b1 → c5-b5, đạt từ 80% |
-| c6-b1 | Bash cơ bản | biến, if, tham số, exit code |
-| c6-b2 | Vòng lặp, hàm và tự động hoá recon | for/while, hàm, /dev/tcp |
-| c6-b3 | SSH và xác thực bằng khoá | ssh-keygen, sshd_config |
-| c6-b4 | Tường lửa với iptables | chain, rule, policy |
-| c6-b5 | Mã hoá dữ liệu: encoding, openssl, gpg | base64, xxd, sha256sum, openssl enc, gpg -c |
-| c6-b6 | Dự án cuối: script audit bảo mật | tổng hợp toàn khoá |
-| c6-kt | 🧪 Kiểm tra tổng hợp Course 6 | lab tổng hợp c6-b1 → c6-b6, đạt từ 80% |
-| c7-b1 | Hardening theo baseline với Lynis | baseline, CIS, lynis, configuration drift |
-| c7-b2 | Vá lỗi và quản lý lỗ hổng trên Linux | apt list --upgradable, CVE, CVSS/KEV/EPSS |
-| c7-b3 | Chính sách mật khẩu và khoá tài khoản (PAM) | pwquality, faillock, chage, NIST SP 800-63B |
-| c7-b4 | Giám sát host: auditd và kiểm tra toàn vẹn file | auditctl, ausearch, baseline sha256 |
-| c7-b5 | Chữ ký số, chứng chỉ và TLS với openssl | openssl req/x509/s_client/dgst |
-| c7-b6 | Dự án: ứng phó sự cố trên máy Linux | order of volatility, IoC, chain of custody |
-| c7-kt | 🧪 Kiểm tra tổng hợp Course 7 | lab tổng hợp c7-b1 → c7-b6, đạt từ 80% |
-
-## 🧪 Kiểm tra tổng hợp cuối course
-
-Mỗi course kết thúc bằng một bài **kiểm tra tổng hợp** (mã `cN-kt`): một trang ôn tập (`kiem-tra-tong-hop/bai-hoc.md` trong thư mục course) và một lab 10–14 câu trộn kiến thức của mọi bài trong course, xoay quanh một tình huống chung.
-
-- Làm sau khi xong mọi bài của course, lần đầu đừng mở lại bài học.
-- Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, ví dụ `Câu 3 [c1-b5]`: câu nào ✗ thì ôn lại đúng bài đó.
-- Qua rồi thì chạy `/danh-gia-course N` để AI đánh giá cả course.
+| Mã | Bài | Kỹ năng chính | CCNA 200-301 |
+|---|---|---|---|
+| c1-b1 | Mạng máy tính là gì và Packet Tracer | LAN/WAN, thiết bị, topology, cài Packet Tracer, ping đầu tiên | 1.1 Vai trò thiết bị mạng; 1.2 Kiến trúc topology |
+| c1-b2 | Mô hình OSI và TCP/IP | 7 tầng OSI, 4 tầng TCP/IP, đóng gói, PDU, Simulation mode | 1.1; 1.5 TCP và UDP (giới thiệu) |
+| c1-b3 | Cisco IOS CLI cơ bản | chế độ CLI, hostname, enable secret, mật khẩu console, banner, lưu cấu hình | 5.3 Kiểm soát truy cập thiết bị bằng mật khẩu; 5.4 Chính sách mật khẩu |
+| c1-b4 | Ethernet, địa chỉ MAC và switch | khung Ethernet, MAC, bảng MAC, flooding, miền đụng độ/quảng bá, ip link | 1.3 Giao diện và cáp; 1.13 Khái niệm switching |
+| c1-b5 | Địa chỉ IPv4 và default gateway | IPv4, subnet mask /24, địa chỉ mạng/broadcast, gateway, router nối 2 LAN, ip a | 1.6 Cấu hình địa chỉ IPv4; 1.10 Kiểm tra tham số IP trên máy khách |
+| c1-b6 | ARP, ICMP, ping và traceroute | ARP, arp -a, show arp, ping, tracert/traceroute, ip neigh | 1.10; 3.2 Cách router ra quyết định chuyển gói |
+| c1-kt | 🧪 Kiểm tra tổng hợp Course 1 | lab tổng hợp c1-b1 → c1-b6, đạt từ 80% | 1.0 Network Fundamentals |
+| c2-b1 | Nhị phân, subnet mask và CIDR | đổi nhị phân/thập phân, mask, /prefix, AND | 1.6 |
+| c2-b2 | Chia subnet đều (FLSM) | mượn bit, số subnet, số host, block size | 1.6 |
+| c2-b3 | VLSM và tổng hợp tuyến | VLSM, /30 cho đường nối router, summarization | 1.6 |
+| c2-b4 | Các loại địa chỉ IPv4 | private/public, loopback, APIPA, unicast/broadcast/multicast | 1.7 Địa chỉ IPv4 private |
+| c2-b5 | IPv6 cơ bản | viết gọn IPv6, global unicast, link-local, SLAAC, EUI-64 | 1.8 Địa chỉ IPv6; 1.9 Loại địa chỉ IPv6 |
+| c2-kt | 🧪 Kiểm tra tổng hợp Course 2 | lập bảng địa chỉ cho công ty nhỏ, đạt từ 80% | 1.6–1.9 |
+| c3-b1 | Cấu hình switch cơ bản và SSH | SVI quản trị, default-gateway, SSH, tắt Telnet | 4.8 SSH; 5.3 |
+| c3-b2 | VLAN | tạo VLAN, gán cổng access, show vlan brief | 2.1 VLAN |
+| c3-b3 | Trunk 802.1Q | trunk, native VLAN, allowed VLAN, DTP | 2.2 Kết nối giữa các switch |
+| c3-b4 | Định tuyến giữa các VLAN | router-on-a-stick, subinterface, SVI trên switch lớp 3 | 2.1; 3.1 |
+| c3-b5 | STP và EtherChannel | vòng lặp lớp 2, root bridge, PortFast, BPDU Guard, LACP | 2.4 EtherChannel; 2.5 Rapid PVST+ |
+| c3-b6 | Bảo mật lớp 2 | port-security, DHCP snooping, Dynamic ARP Inspection, cổng không dùng | 5.7 Bảo mật lớp 2 |
+| c3-kt | 🧪 Kiểm tra tổng hợp Course 3 | lab tổng hợp c3-b1 → c3-b6, đạt từ 80% | 2.0 Network Access |
+| c4-b1 | Router và bảng định tuyến | show ip route, connected/local, longest match, AD, metric | 3.1 Thành phần bảng định tuyến; 3.2 |
+| c4-b2 | Static route và default route | ip route, default route, floating static | 3.3 Định tuyến tĩnh |
+| c4-b3 | OSPF đơn vùng | router ospf, network, neighbor, show ip ospf neighbor | 3.4 OSPFv2 đơn vùng |
+| c4-b4 | OSPF: DR/BDR, cost và passive-interface | router-id, priority, cost, passive-interface, quảng bá default route | 3.4; 3.5 FHRP (giới thiệu) |
+| c4-b5 | Định tuyến IPv6 và xử lý sự cố | ipv6 unicast-routing, ipv6 route, quy trình xử lý sự cố định tuyến | 3.3 (IPv6) |
+| c4-kt | 🧪 Kiểm tra tổng hợp Course 4 | lab tổng hợp c4-b1 → c4-b5, đạt từ 80% | 3.0 IP Connectivity |
+| c5-b1 | DHCP | DHCP pool trên router, excluded-address, ip helper-address, DORA | 4.3 DHCP; 4.6 DHCP relay |
+| c5-b2 | DNS và các dịch vụ trong mạng | bản ghi A/CNAME, DNS server trong PT, nslookup, dig | 4.3 DNS; 4.9 TFTP/FTP |
+| c5-b3 | NAT và PAT | static NAT, PAT overload, inside/outside, show ip nat translations | 4.1 NAT |
+| c5-b4 | ACL standard | wildcard mask, access-list, ip access-group, giới hạn VTY | 5.6 ACL |
+| c5-b5 | ACL extended | lọc theo giao thức và cổng, named ACL, vị trí đặt ACL | 5.6 ACL |
+| c5-b6 | Quản trị mạng: NTP, Syslog, SNMP, CDP/LLDP | ntp server, logging host, snmp-server, show cdp neighbors | 2.3 CDP/LLDP; 4.2 NTP; 4.4 SNMP; 4.5 Syslog |
+| c5-kt | 🧪 Kiểm tra tổng hợp Course 5 | lab tổng hợp c5-b1 → c5-b6, đạt từ 80% | 4.0 IP Services; 5.6 |
+| c6-b1 | TCP, UDP, cổng và lệnh mạng trên Kali | bắt tay 3 bước, cổng phổ biến, ip, ss, dig, curl | 1.5 TCP và UDP |
+| c6-b2 | Bắt gói bằng tcpdump | tcpdump, capture filter BPF, lưu và đọc file pcap | 1.0 (thực hành quan sát gói) |
+| c6-b3 | Phân tích gói với Wireshark | display filter, Follow TCP Stream, Statistics, tshark | 5.1 Khái niệm bảo mật (giao thức cleartext) |
+| c6-b4 | Nmap: khám phá host và quét cổng | host discovery, SYN scan, UDP scan, -sV, lưu kết quả | 5.1 |
+| c6-b5 | Tấn công lớp 2 và cách phòng thủ | ARP spoofing, MAC flooding, DHCP giả mạo: nhận diện trong pcap, chặn bằng c3-b6 | 5.1; 5.7 |
+| c6-b6 | Tường lửa trên Kali và so sánh với ACL | nftables/iptables, stateful vs stateless, so sánh ACL, security group | 5.6 |
+| c6-kt | 🧪 Kiểm tra tổng hợp Course 6 | lab tổng hợp c6-b1 → c6-b6, đạt từ 80% | 5.0 Security Fundamentals |
+| c7-b1 | Mạng không dây (WLAN) | SSID, kênh, AP/WLC, WPA2/WPA3, cấu hình WLAN trong PT | 1.11 Nguyên lý không dây; 2.6–2.9; 5.9–5.10 |
+| c7-b2 | WAN, VPN và mạng đám mây | kiến trúc WAN, IPsec VPN, VPC, ảo hoá mạng | 1.2; 1.12 Ảo hoá; 5.5 IPsec VPN |
+| c7-b3 | Tự động hoá mạng | SDN, REST API, JSON, Ansible (khái niệm và ví dụ đọc hiểu) | 6.0 Automation and Programmability |
+| c7-b4 | Xử lý sự cố mạng có phương pháp | đi từ tầng 1 lên tầng 7, chia đôi, tài liệu hoá | 1.4 Lỗi giao diện và cáp; 3.0 |
+| c7-b5 | Dự án cuối: mạng an toàn cho công ty nhỏ | thiết kế, dựng, bảo mật và kiểm thử cả mạng trong PT + Kali | Tổng hợp 1.0–5.0 |
+| c7-kt | 🧪 Kiểm tra tổng hợp Course 7 | lab tổng hợp c7-b1 → c7-b5, đạt từ 80% | Tổng hợp |
 
 ## Nhịp học gợi ý
 
-- **Đều đặn:** 1 bài mỗi buổi, 4–5 buổi mỗi tuần, xong trong khoảng 9–10 tuần.
-- **Thong thả:** 3 buổi mỗi tuần, khoảng 13–14 tuần.
-- Học đều mỗi ngày một ít nhớ lâu hơn dồn cả ngày cuối tuần.
+- **5–6 giờ mỗi tuần** (3 buổi × 2 giờ): mỗi buổi một bài, xong một course trong khoảng 2–3 tuần.
+- Mỗi buổi: đọc `bai-hoc.md` (40 phút) → làm `lab.md` trong Packet Tracer (60 phút) → nộp bài cho Antigravity chấm, điền Excel (20 phút).
+- Bài nào tự tin ≤ 2: mở lại file `.pkt` của bài đó sau 1, 3 và 7 ngày, xoá cấu hình và tự gõ lại không nhìn tài liệu.
+- Xong course: làm bài 🧪 kiểm tra tổng hợp (đạt từ 80%), rồi gõ `/danh-gia-course N` trong Claude Code.
 
-## Học kết hợp với LabEx
+## Muốn thi CCNA?
 
-Mỗi bài đều có tên lab LabEx tương ứng để luyện thêm (cột *Tham khảo LabEx* trong file Excel). Bảng đối chiếu đầy đủ và các chủ đề còn thiếu: [THAM-KHAO-LABEX.md](THAM-KHAO-LABEX.md).
-
-## Học kết hợp với slide Security+ ở trung tâm
-
-Mỗi bài có dòng *🎓 Slide Security+ ở trung tâm* cho biết nên đọc kèm slide nào, file Excel cũng có cột tương ứng. Bảng đối chiếu 16 bài Security+ với bài Linux: [DOI-CHIEU-SECURITY-PLUS.md](DOI-CHIEU-SECURITY-PLUS.md).
-
-## Sau giáo trình này
-
-Bạn đã đủ nền để học các khoá chuyên sâu trên LabEx: *Nmap for Beginners*, *Wireshark for Beginners*, *Hydra for Beginners*, *Cryptography for Beginners*, *CTF for Beginners*, *Penetration Testing for Beginners* và *Linux Security for DevSecOps*.
+Giáo trình phủ phần lớn đề thi CCNA 200-301 nhưng **chưa đủ để đi thi**. Khi xong Course 5, nên học thêm khoá *CCNA: Introduction to Networks* trên [Cisco NetAcad / Skills for All](https://www.netacad.com) và làm đề luyện thi. Ở Course 6 trở đi, mục tiêu nghiêng về bảo mật.

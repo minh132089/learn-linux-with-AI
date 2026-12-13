@@ -3,8 +3,9 @@
 ket-qua-lab.csv
 *.backup.xlsx
 
-# File đóng gói tạo lại được bằng dong_goi_kali.py
-KALI-LAB.zip
+# Bài làm cá nhân (file .pkt, ảnh chụp, output, kết quả chấm)
+bai-lam/*
+!bai-lam/README.md
 
 # Cấu hình Claude Code trên máy cá nhân
 .claude/settings.local.json

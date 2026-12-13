@@ -1,75 +1,61 @@
-# Đối chiếu giáo trình với LabEx
+# Đối chiếu với các khoá mạng trên LabEx
 
-> Đọc ngày 12/12/2026 bằng trình duyệt đã đăng nhập của bạn. Chỉ ghi lại **tên khoá, tên lab và chủ đề** để đối chiếu, không chép nội dung bài của LabEx. Lab nào cần gói Pro thì LabEx sẽ báo khi bạn mở.
+[LabEx](https://labex.io) có lab thực hành trên trình duyệt. Dùng để **luyện thêm** khi một bài trong giáo trình còn yếu (tự tin ≤ 2), không bắt buộc.
 
-## 1. Đã đọc những khoá nào
+LabEx **không có** khoá Cisco/CCNA hay Packet Tracer, nên phần switching, routing trên thiết bị Cisco (Course 2–5) phải luyện bằng Packet Tracer trong giáo trình này. LabEx hợp nhất với phần lệnh mạng trên Linux và Course 6.
 
-| Khoá trên LabEx | Số lab | Nội dung chính |
+## Các khoá liên quan (tra ngày 13/12/2026)
+
+| Khoá | Nội dung chính | Hợp với |
 |---|---|---|
-| Quick Start with Linux | 10 | Lệnh cơ bản, file, quyền, user (bạn đang học khoá này) |
-| Linux Commands Practice Online | 41 | Từng lệnh một: file, xem nội dung, tìm kiếm, xử lý văn bản, top/free/df/du |
-| Linux for Noobs | 37 | Rộng nhất cho người mới: thêm biến môi trường, nén/sao lưu, ổ đĩa, SSH/SCP, script, backup theo lịch |
-| Shell for Beginners | 18 | Bash: biến, tham số, mảng, số học, chuỗi, điều kiện, vòng lặp, hàm, trap |
-| CompTIA Linux+ Training Labs | 33 | Thiên về quản trị: vim/nano, tar, phân vùng, RAID/LVM, GRUB, SELinux, GPG |
-| Linux Security for DevSecOps | 20 | Hardening: cổng lộ, quyền file bí mật, sudo, cron chạy root, bí mật trong biến môi trường, PATH an toàn |
-| Become a Junior System Administrator | 10 ngày | Mô phỏng 2 tuần làm sysadmin: log, quyền, tiến trình, mạng, phần mềm, backup, script |
-| Kali Linux for Beginners | 27 | Terminal trên Kali, nmap, curl, tcpdump, John, Hydra, Metasploit, iptables |
-| Cybersecurity Labs for Beginners | 22 | Hydra, Nmap, OpenSSL, Netcat, Wireshark, John, Nikto, Steghide |
-| CTF for Beginners | 10 | File ẩn, mật khẩu yếu, cổng mở, backup lộ, bí mật trong log và biến môi trường |
-| Cryptography for Beginners | 10 | Mã hoá đối xứng/bất đối xứng, SHA-256, chữ ký số, HMAC, chứng chỉ X.509 |
+| CompTIA Network+ Training Labs | MAC/IP, IP tĩnh và động, netstat, ARP, subnet, ethtool, tcpdump, DNS (dig, nslookup, máy chủ DNS), SSH, HTTPS, SNMPv3, VLAN, bonding, IPv6, đường hầm 6to4 | Course 1, 2, 5, 6 |
+| Nmap for Beginners | Cài đặt, chỉ định mục tiêu, SYN scan, UDP scan, phát hiện hệ điều hành và phiên bản, lưu kết quả | c6-b4 |
+| Wireshark for Beginners | Bắt gói, capture filter, display filter, Follow TCP Stream, xuất gói, IPv6, tshark | c6-b2, c6-b3 |
+| AWS VPC for Beginners | VPC, subnet, Internet gateway, security group, NAT, VPC endpoint, Network ACL | c5-b3 → c5-b5, c6-b6, c7-b2 |
+| Cybersecurity Labs for Beginners | Nmap, Netcat, Wireshark | Course 6 |
 
-## 2. Bảng đối chiếu chủ đề
+LabEx còn có trang luyện miễn phí: *Nmap Practice*, *Wireshark Practice*, *Online Nmap*, *Online Wireshark*.
 
-✅ giáo trình đã có đủ · 🟡 có một phần · ❌ chưa có
+## Từng bài
 
-| Chủ đề | LabEx dạy ở | Giáo trình của bạn | |
-|---|---|---|---|
-| Terminal, man, history | Quick Start, Noobs, Kali | c1-b1 | ✅ |
-| Điều hướng, thao tác file | Quick Start, Commands, Kali | c1-b2, c1-b3 | ✅ |
-| Xem, so sánh nội dung | Commands, Quick Start | c1-b4 | ✅ |
-| Tìm file, file ẩn | Commands, CTF | c1-b5 | ✅ |
-| **Trình soạn thảo nano/vim** | Linux+ | c1-b6 | ✅ |
-| User, nhóm, quyền, SUID, sudo | Quick Start, Linux+, DevSecOps | c2-b1 → c2-b4 | ✅ |
-| Hash, bẻ mật khẩu yếu | Kali, Cyber Labs, CTF | c2-b5 | ✅ |
-| **Biến môi trường, PATH, file cấu hình shell** | Noobs, Linux+, DevSecOps (*Safe Script PATH*, *Process Env Secret*), CTF (*Environment Variable Leak*) | c2-b6 | ✅ |
-| Pipe, grep, regex, cut/sort/uniq, awk/sed | Commands, Noobs | c3-b1 → c3-b4 | ✅ |
-| Điều tra log | Kali, CTF, Junior SysAdmin | c3-b5, c4-b3 | ✅ |
-| Tiến trình, systemd, cron | Kali, Noobs, Linux+, DevSecOps | c4-b1 → c4-b4 | ✅ |
-| Cài gói, công cụ Kali | Kali, Noobs | c4-b5 | ✅ |
-| **Nén, sao lưu, khôi phục (tar, gzip, zip)** | Noobs (4 lab), Linux+, DevSecOps (*Remove Exposed Backup Archive*), CTF (*Exposed Backup*) | c4-b6 | ✅ |
-| **Dung lượng đĩa (df, du, free)** | Commands, Noobs | c4-b6 | ✅ |
-| Mạng, cổng, curl, netcat, nmap, tcpdump | Kali, Cyber Labs, DevSecOps | c5-b1 → c5-b5 | ✅ |
-| Bash: biến, điều kiện, vòng lặp, hàm | Shell for Beginners | c6-b1, c6-b2 | ✅ |
-| Bash: số học, chuỗi, `trap` | Shell for Beginners | Chưa có | 🟡 |
-| SSH, khoá, scp | Noobs, Linux+ | c6-b3 | ✅ |
-| Tường lửa iptables | Kali, Linux+ | c6-b4 | ✅ |
-| **Mã hoá file, encoding (openssl, gpg, base64)** | Cyber Labs (3 lab OpenSSL), Linux+ (GPG), Crypto | c6-b5 (nền từ `sha256sum` ở c1-b4, `openssl passwd` ở c2-b5) | ✅ |
-| Săn bí mật lộ (mật khẩu trong file, log, biến môi trường) | DevSecOps, CTF | c1-b5 (file), c2-b6 (biến môi trường, `/proc`), c4-b6 (backup lộ), c3-b4, c6-b6 | ✅ |
-| Phân vùng, RAID/LVM, GRUB, SELinux, RPM | Linux+ | Không đưa vào, vì là chủ đề quản trị, chưa cần cho người mới học bảo mật | ➖ |
-
-## 3. Điểm giáo trình của bạn có mà khoá cơ bản của LabEx không có
-
-- Mọi lab chạy **ngay trên máy Kali của bạn**, không phụ thuộc môi trường trình duyệt, nên quen luôn với máy thật.
-- Góc nhìn **phòng thủ** xuyên suốt: điều tra auth.log (c3-b5), tìm persistence trong cron (c4-b4), audit dịch vụ lạ (c5-b2), dự án script audit (c6-b6).
-- Tiến độ, điểm lab và chỗ vướng được ghi lại để AI đánh giá và chỉnh bài theo bạn.
-
-## 4. Đề xuất bổ sung 4 bài (✅ đã thêm ngày 12/12/2026)
-
-| Bài mới | Đặt ở đâu | Vì sao | Lab LabEx để luyện thêm |
-|---|---|---|---|
-| ✅ **Trình soạn thảo nano và vim** | Cuối Course 1 (c1-b6) | Các bài sau phải sửa file cấu hình. Bị kẹt trong vim là chuyện người mới nào cũng gặp | Linux+ › Edit Text with Vim and Nano |
-| ✅ **Biến môi trường và PATH** | Cuối Course 2 (c2-b6) | Hiểu `export`, `~/.zshrc`, `PATH`. Về bảo mật: PATH hijacking, bí mật lộ qua biến môi trường và `/proc/<pid>/environ` | Noobs › Environment Variables in Linux; DevSecOps › Safe Script PATH, Process Env Secret; CTF › Environment Variable Leak |
-| ✅ **Nén, sao lưu và dung lượng đĩa** | Cuối Course 4 (c4-b6) | tar/gzip/zip, df/du, sao lưu và khôi phục, file backup bị lộ là lỗi rất hay gặp khi pentest | Noobs › File Packaging and Compression, Scheduled Backup and Recovery; Linux+ › Back Up and Restore with tar; DevSecOps › Remove Exposed Backup Archive |
-| ✅ **Mã hoá dữ liệu: encoding, openssl, gpg** | Course 6, trước dự án cuối (c6-b5, dự án chuyển thành c6-b6) | Phân biệt encoding, hash và mã hoá. Mã hoá/giải mã file bằng `openssl enc` và `gpg` | Cyber Labs › Introduction to Encryption with OpenSSL, Encrypt Files in OpenSSL; Linux+ › Encrypt and Decrypt Files with GPG; Crypto › Hash Data with SHA-256 |
-
-Đã thêm cả 4 bài: giáo trình giờ có **34 bài, khoảng 64,5 giờ**. Phần Bash số học, chuỗi và `trap` có thể thêm làm "thử thách thêm" ở c6-b1, c6-b2 thay vì thành bài riêng.
-
-## 5. Học kết hợp: xong bài nào, luyện thêm lab LabEx nào
-
-Cột **Tham khảo LabEx** trong file Excel đã ghi đúng tên lab cho từng bài. Thứ tự khuyên dùng:
-
-1. Đọc `bai-hoc.md` và làm lab của giáo trình trên Kali.
-2. Làm thêm 1–2 lab LabEx tương ứng để gặp lại kiến thức trong môi trường khác. LabEx nhiều lab dùng Ubuntu nên shell là bash chứ không phải zsh.
-3. Xong cả 6 course thì học tiếp các khoá chuyên sâu: *Nmap*, *Wireshark*, *Hydra for Beginners*, *Cryptography for Beginners*, *CTF for Beginners*, *Penetration Testing for Beginners*, *Linux Security for DevSecOps*.
-
-> Các chữ viết tắt trong cột Tham khảo LabEx: *Kali Beginners* = Kali Linux for Beginners · *Commands Practice* = Linux Commands Practice Online · *Shell Beginners* = Shell for Beginners · *Linux+* = CompTIA Linux+ Training Labs · *DevSecOps* = Linux Security for DevSecOps · *Cyber Labs* = Cybersecurity Labs for Beginners · *Crypto* = Cryptography for Beginners.
+| Mã | Bài | Lab LabEx nên luyện thêm |
+|---|---|---|
+| c1-b1 | Mạng máy tính là gì và Packet Tracer | Network+ › Identify MAC and IP Addresses |
+| c1-b2 | Mô hình OSI và TCP/IP | Network+ › Analyze Ethernet Frames with tcpdump (xem trước); Wireshark for Beginners (giao diện) |
+| c1-b3 | Cisco IOS CLI cơ bản | Không có (LabEx không có khoá Cisco) |
+| c1-b4 | Ethernet, địa chỉ MAC và switch | Network+ › Identify MAC and IP Addresses; Configure Ethernet Interfaces with ethtool |
+| c1-b5 | Địa chỉ IPv4 và default gateway | Network+ › Configure Static and Dynamic IP Addresses; Test IP Subnet Connectivity |
+| c1-b6 | ARP, ICMP, ping và traceroute | Network+ › Explore Address Resolution with ARP; Explore IP Address Types and Reachability |
+| c2-b1 | Nhị phân, subnet mask và CIDR | Network+ › Calculate IPv4 Subnets |
+| c2-b2 | Chia subnet đều (FLSM) | Network+ › Calculate IPv4 Subnets; Test IP Subnet Connectivity |
+| c2-b3 | VLSM và tổng hợp tuyến | Network+ › Calculate IPv4 Subnets |
+| c2-b4 | Các loại địa chỉ IPv4 | Network+ › Explore IP Address Types and Reachability |
+| c2-b5 | IPv6 cơ bản | Network+ › Configure and Verify IPv6 Addresses; Query IPv6 DNS Records |
+| c3-b1 | Cấu hình switch cơ bản và SSH | Network+ › Secure Remote Access with SSH |
+| c3-b2 | VLAN | Network+ › Create VLAN Interfaces |
+| c3-b3 | Trunk 802.1Q | Network+ › Create VLAN Interfaces |
+| c3-b4 | Định tuyến giữa các VLAN | – |
+| c3-b5 | STP và EtherChannel | Network+ › Configure Link Aggregation with Bonding |
+| c3-b6 | Bảo mật lớp 2 | – |
+| c4-b1 | Router và bảng định tuyến | – |
+| c4-b2 | Static route và default route | Network+ › Test IP Subnet Connectivity |
+| c4-b3 | OSPF đơn vùng | – |
+| c4-b4 | OSPF: DR/BDR, cost và passive-interface | – |
+| c4-b5 | Định tuyến IPv6 và xử lý sự cố | Network+ › Configure a 6to4 Tunnel |
+| c5-b1 | DHCP | Network+ › Configure Static and Dynamic IP Addresses |
+| c5-b2 | DNS và các dịch vụ trong mạng | Network+ › Configure Local Hostname Resolution; Query DNS with dig and nslookup; Configure an Authoritative DNS Server |
+| c5-b3 | NAT và PAT | AWS VPC › NAT Gateway cho subnet private (khái niệm) |
+| c5-b4 | ACL standard | AWS VPC › Network ACL (khái niệm) |
+| c5-b5 | ACL extended | AWS VPC › Security Group (khái niệm) |
+| c5-b6 | Quản trị mạng: NTP, Syslog, SNMP, CDP/LLDP | Network+ › Configure Secure Monitoring with SNMPv3 |
+| c6-b1 | TCP, UDP, cổng và lệnh mạng trên Kali | Network+ › Inspect Ports and Connections with netstat; Query DNS with dig and nslookup |
+| c6-b2 | Bắt gói bằng tcpdump | Network+ › Analyze Ethernet Frames with tcpdump; Wireshark › Capture Filters |
+| c6-b3 | Phân tích gói với Wireshark | Wireshark for Beginners (cả khoá) |
+| c6-b4 | Nmap: khám phá host và quét cổng | Nmap for Beginners (cả khoá) |
+| c6-b5 | Tấn công lớp 2 và cách phòng thủ | Cybersecurity Labs for Beginners (Wireshark) |
+| c6-b6 | Tường lửa trên Kali và so sánh với ACL | AWS VPC › Security Group, Network ACL |
+| c7-b1 | Mạng không dây (WLAN) | – |
+| c7-b2 | WAN, VPN và mạng đám mây | AWS VPC for Beginners (cả khoá) |
+| c7-b3 | Tự động hoá mạng | – |
+| c7-b4 | Xử lý sự cố mạng có phương pháp | – |
+| c7-b5 | Dự án cuối: mạng an toàn cho công ty nhỏ | – |
