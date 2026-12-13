@@ -36,7 +36,7 @@ Báo lỗi "file Excel đang mở" thì nhắc họ đóng Excel. Đánh giá sa
 
 ## GitHub
 
-Giáo trình được đẩy lên https://github.com/minh132089/learn-linux-with-AI với hai nhánh: `main` (đầy đủ, 40 bài) và `linux-only` (28 bài chỉ học Linux, đã bỏ `c2-b5`, `c3-b5`, `c5-b4`, `c5-b5`, `c6-b5`, `c6-b6`, cả course 7 và mục cybersecurity trong bài học). Sửa một bài có ở cả hai nhánh thì sửa trên `main` rồi `git cherry-pick` sang `linux-only` (dùng `git worktree` để không đổi file trong thư mục đang làm). Thư mục `00-QUAN-LY-TIEN-DO/` là tiến độ cá nhân và đã nằm trong `.gitignore`: không bao giờ đưa lên. Sau mỗi lần sửa giáo trình, kiểm tra (`bash -n`, không có CRLF), commit theo kiểu `feat:`/`fix:`/`docs:` rồi `git push`.
+Giáo trình được đẩy lên https://github.com/minh132089/learn-linux-with-AI với ba nhánh: `main` (đầy đủ, 40 bài) và `linux-only` (28 bài chỉ học Linux, đã bỏ `c2-b5`, `c3-b5`, `c5-b4`, `c5-b5`, `c6-b5`, `c6-b6`, cả course 7 và mục cybersecurity trong bài học). Nhánh thứ ba `networking` là giáo trình mạng độc lập (cybersecurity + CCNA, lab Packet Tracer chấm bằng AI theo bảng tiêu chí, không có bài Linux); làm việc với nhánh này trong worktree `D:\learn networking` (có `CLAUDE.md` riêng), không đổi nhánh của thư mục này. Sửa một bài có ở cả `main` và `linux-only` thì sửa trên `main` rồi `git cherry-pick` sang `linux-only` (dùng `git worktree` để không đổi file trong thư mục đang làm). Thư mục `00-QUAN-LY-TIEN-DO/` là tiến độ cá nhân và đã nằm trong `.gitignore`: không bao giờ đưa lên. Sau mỗi lần sửa giáo trình, kiểm tra (`bash -n`, không có CRLF), commit theo kiểu `feat:`/`fix:`/`docs:` rồi `git push`.
 
 ## Đạo đức
 

@@ -4,16 +4,19 @@ Bộ giáo trình tự học: **7 course · 40 bài · 47 lab tự chấm điể
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
+🌐 **Muốn học mạng máy tính (CCNA, Packet Tracer)?** Xem nhánh [`networking`](#-học-mạng-máy-tính-nhánh-networking).
+
 💡 **Khuyến khích:** học cùng [Gemini Antigravity](#-khuyến-khích-học-cùng-gemini-antigravity) để có người kèm ngay bên cạnh khi làm lab.
 
 ## 🐧 Chỉ muốn học Linux, không học cybersecurity?
 
-Repo có hai nhánh:
+Repo có ba nhánh:
 
 | Nhánh | Nội dung |
 |---|---|
 | [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main) (đang xem) | Linux **kèm** cybersecurity: 40 bài |
 | [`linux-only`](https://github.com/minh132089/learn-linux-with-AI/tree/linux-only) | **Chỉ học Linux**: 28 bài |
+| [`networking`](https://github.com/minh132089/learn-linux-with-AI/tree/networking) | **Học mạng** cho cybersecurity và CCNA, lab Cisco Packet Tracer: giáo trình riêng, xem mục dưới |
 
 ```bash
 git clone -b linux-only https://github.com/minh132089/learn-linux-with-AI.git ~/learn-linux-with-AI
@@ -36,6 +39,14 @@ Lưu ý khi đi theo lộ trình này:
 - Trong bài học, bạn có thể lướt qua mục *Vì sao quan trọng với cybersecurity* và dòng *Slide Security+*.
 - Một số lab vẫn dùng ví dụ mang màu bảo mật, nhưng kỹ năng được chấm là kỹ năng Linux.
 - Lab được viết và chấm cho **Kali**. Chưa thử trên bản Linux khác.
+
+## 🌐 Học mạng máy tính (nhánh `networking`)
+
+Nhánh [`networking`](https://github.com/minh132089/learn-linux-with-AI/tree/networking) là một giáo trình **độc lập**, không cần học Linux trước: 7 course, 39 bài + 7 bài kiểm tra, bám đề thi **CCNA 200-301** và thêm một course dùng Kali cho bảo mật mạng (tcpdump, Wireshark, nmap, nftables). Lab làm trong **Cisco Packet Tracer** trên Windows; bạn lưu ảnh chụp và output lệnh, rồi nhờ AI (Antigravity) chấm theo bảng tiêu chí trong mỗi lab.
+
+```powershell
+git clone -b networking https://github.com/minh132089/learn-linux-with-AI.git learn-networking
+```
 
 ## Cấu trúc thư mục
 
