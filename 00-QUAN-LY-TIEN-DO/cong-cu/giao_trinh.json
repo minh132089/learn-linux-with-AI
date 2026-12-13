@@ -1,0 +1,538 @@
+{
+  "ten": "Linux cho Cybersecurity trên Kali",
+  "courses": [
+    {
+      "so": 1,
+      "ma": "c1",
+      "ten": "Nền tảng Kali & Terminal",
+      "thu_muc": "course-01-nen-tang-kali",
+      "bai": [
+        {
+          "ma": "c1-b1",
+          "so": 1,
+          "ten": "Làm quen Kali và terminal",
+          "thu_muc": "bai-01-lam-quen-terminal",
+          "ky_nang": "shell, prompt, man, history, Tab",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Meet Kali Linux; Quick Start › Your First Linux Lab; Linux for Noobs › Getting Started with Linux, Get Help on Linux Commands",
+          "secplus": "Lesson 8 – Bề mặt tấn công Windows, Linux & macOS (kernel, phiên bản hệ thống)"
+        },
+        {
+          "ma": "c1-b2",
+          "so": 2,
+          "ten": "Điều hướng hệ thống tệp",
+          "thu_muc": "bai-02-dieu-huong-he-thong-tep",
+          "ky_nang": "FHS, cd, ls -la, file ẩn",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Navigating and Managing Files in Kali; Commands Practice › Linux Directory Navigation, ls, pwd, cd; Linux+ › Navigate the File System",
+          "secplus": "Lesson 12 – Linux Logs & dấu hiệu đáng chú ý (log nằm ở /var/log)"
+        },
+        {
+          "ma": "c1-b3",
+          "so": 3,
+          "ten": "Thao tác file và thư mục",
+          "thu_muc": "bai-03-thao-tac-file-thu-muc",
+          "ky_nang": "mkdir, cp, mv, rm, ln, wildcard",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Build Tool Directory Structure; Quick Start › Basic Files Operations; Commands Practice › Setting Up a New Project Structure, Organizing Files and Directories",
+          "secplus": "Lesson 7 – Configuration Management (tổ chức tài sản, thư mục làm việc)"
+        },
+        {
+          "ma": "c1-b4",
+          "so": 4,
+          "ten": "Đọc và so sánh nội dung file",
+          "thu_muc": "bai-04-doc-so-sanh-noi-dung",
+          "ky_nang": "cat, less, head/tail, diff, file, strings, sha256sum",
+          "gio": 2,
+          "labex": "Quick Start › File Contents and Comparing, The Manuscript Mystery; Commands Practice › Viewing Log and Configuration Files in Linux, Rapid Threat Detection",
+          "secplus": "Lesson 3 – Hashing (tính toàn vẹn); Lesson 12 – Preservation (hash chứng cứ)"
+        },
+        {
+          "ma": "c1-b5",
+          "so": 5,
+          "ten": "Tìm kiếm file và nội dung",
+          "thu_muc": "bai-05-tim-kiem-file-noi-dung",
+          "ky_nang": "find, locate, which, grep -r",
+          "gio": 2,
+          "labex": "Commands Practice › find, Discover Critical System Resources; Linux for Noobs › Find and Protect a Configuration File; CTF › Hidden File Hunt",
+          "secplus": "Lesson 13 – Chỉ dấu mã độc trên hệ thống; Lesson 12 – dấu hiệu \"binary chạy từ /tmp\""
+        },
+        {
+          "ma": "c1-b6",
+          "so": 6,
+          "ten": "Trình soạn thảo nano và vim",
+          "thu_muc": "bai-06-trinh-soan-thao-nano-vim",
+          "ky_nang": "nano, vim (mode, :wq, :q!), tìm/thay :%s, EDITOR",
+          "gio": 1.5,
+          "labex": "Linux+ › Edit Text with Vim and Nano",
+          "secplus": "Lesson 14 – Quản lý thay đổi (sửa cấu hình có bản sao lưu, có thể quay lui)"
+        },
+        {
+          "ma": "c1-kt",
+          "so": 7,
+          "ten": "Kiểm tra tổng hợp Course 1",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 1; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 2,
+      "ma": "c2",
+      "ten": "Người dùng, quyền & kiểm soát truy cập",
+      "thu_muc": "course-02-nguoi-dung-va-quyen",
+      "bai": [
+        {
+          "ma": "c2-b1",
+          "so": 1,
+          "ten": "Người dùng và nhóm",
+          "thu_muc": "bai-01-nguoi-dung-nhom",
+          "ky_nang": "/etc/passwd, /etc/group, id, useradd",
+          "gio": 1.5,
+          "labex": "Quick Start › Display User and Group Information, User Account Management; Kali Beginners › Create User Account in Kali; Linux for Noobs › Onboard a Practice User",
+          "secplus": "Lesson 4 – Các loại tài khoản cần quản lý; Xác thực cục bộ (/etc/shadow)"
+        },
+        {
+          "ma": "c2-b2",
+          "so": 2,
+          "ten": "Quyền file cơ bản",
+          "thu_muc": "bai-02-quyen-file-co-ban",
+          "ky_nang": "rwx, chmod số/ký hiệu, umask",
+          "gio": 1.5,
+          "labex": "Quick Start › Permissions of Files; Linux+ › Manage File and Directory Permissions, Configure umask and the Sticky Bit; DevSecOps › Fix Unsafe Secret File Permissions",
+          "secplus": "Lesson 10 – Access Control List & File Permissions; Lesson 4 – DAC"
+        },
+        {
+          "ma": "c2-b3",
+          "so": 3,
+          "ten": "Chủ sở hữu và quyền đặc biệt",
+          "thu_muc": "bai-03-chu-so-huu-quyen-dac-biet",
+          "ky_nang": "chown, SUID, SGID, sticky bit",
+          "gio": 2,
+          "labex": "Quick Start › Change File Ownership, The Joker's Trick; Linux+ › Change Directory Ownership; DevSecOps › Fix World-Writable Web Directory",
+          "secplus": "Lesson 13 – Privilege Escalation; Lesson 8 – Bề mặt tấn công Linux (sudo, quyền file)"
+        },
+        {
+          "ma": "c2-b4",
+          "so": 4,
+          "ten": "sudo và đặc quyền",
+          "thu_muc": "bai-04-sudo-dac-quyen",
+          "ky_nang": "su, sudo -l, sudoers, least privilege",
+          "gio": 2,
+          "labex": "Linux+ › Configure Password Policies and Sudo; DevSecOps › Remove Over-Permissive Sudo Rule; Kali Beginners › Managing Users and Permissions in Kali",
+          "secplus": "Lesson 4 – Least Privilege & Separation of Duties, Privileged Access Management; Lesson 13 – Privilege Escalation"
+        },
+        {
+          "ma": "c2-b5",
+          "so": 5,
+          "ten": "Mật khẩu và hash",
+          "thu_muc": "bai-05-mat-khau-hash",
+          "ky_nang": "/etc/shadow, openssl passwd, John",
+          "gio": 2,
+          "labex": "Kali Beginners › Kali Password Cracking with John, Recover Weak Passwords with John; Cyber Labs › Crack ZIP Passwords in John the Ripper; CTF › Weak Password Access",
+          "secplus": "Lesson 3 – Salting, Key Stretching, lưu mật khẩu đúng cách; Lesson 13 – Password Attacks"
+        },
+        {
+          "ma": "c2-b6",
+          "so": 6,
+          "ten": "Biến môi trường và PATH",
+          "thu_muc": "bai-06-bien-moi-truong-path",
+          "ky_nang": "env, export, ~/.zshrc, PATH hijacking, /proc/<pid>/environ",
+          "gio": 2,
+          "labex": "Linux for Noobs › Environment Variables in Linux; DevSecOps › Safe Script PATH, Process Env Secret; CTF › Environment Variable Leak",
+          "secplus": "Lesson 8 – Misconfiguration Vulnerability; Lesson 13 – Privilege Escalation"
+        },
+        {
+          "ma": "c2-kt",
+          "so": 7,
+          "ten": "Kiểm tra tổng hợp Course 2",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 2; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 3,
+      "ma": "c3",
+      "ten": "Xử lý văn bản & phân tích log",
+      "thu_muc": "course-03-xu-ly-van-ban-log",
+      "bai": [
+        {
+          "ma": "c3-b1",
+          "so": 1,
+          "ten": "Chuyển hướng và pipe",
+          "thu_muc": "bai-01-chuyen-huong-pipe",
+          "ky_nang": "stdin/stdout/stderr, >, 2>, |, tee, xargs",
+          "gio": 1.5,
+          "labex": "Linux for Noobs › Data Stream Redirection, Command Sequences and Pipelines; Linux+ › Redirect Input and Output; Commands Practice › xargs",
+          "secplus": "Lesson 12 – SIEM Pipeline (thu thập và lọc log)"
+        },
+        {
+          "ma": "c3-b2",
+          "so": 2,
+          "ten": "grep và biểu thức chính quy",
+          "thu_muc": "bai-02-grep-regex",
+          "ky_nang": "grep -E/-o/-v, regex trích IP, email",
+          "gio": 2,
+          "labex": "Commands Practice › grep, Needle in the Haystack; Linux for Noobs › Extract Unique Email Addresses; Kali Beginners › Reading and Filtering Tool Output in Kali",
+          "secplus": "Lesson 13 – TTP và IoC, Phân tích URL; Lesson 12 – Detection Rules"
+        },
+        {
+          "ma": "c3-b3",
+          "so": 3,
+          "ten": "cut, sort, uniq: thống kê dữ liệu",
+          "thu_muc": "bai-03-cut-sort-uniq",
+          "ky_nang": "cut, sort, uniq -c, tr, wc",
+          "gio": 1.5,
+          "labex": "Commands Practice › cut, sort, uniq, tr, Word Count and Sorting; Linux for Noobs › Select Sensor Alert Events",
+          "secplus": "Lesson 13 – Phân tích Web Server Log (nhiều 404, 401, 403)"
+        },
+        {
+          "ma": "c3-b4",
+          "so": 4,
+          "ten": "awk và sed",
+          "thu_muc": "bai-04-awk-sed",
+          "ky_nang": "awk theo cột, sed thay thế/xoá",
+          "gio": 2,
+          "labex": "Commands Practice › awk, Processing Employees Data; Linux for Noobs › Combine and Transform Text Files, Normalize a PATH-Style List",
+          "secplus": "Lesson 11 – Lab 4 Phân tích log nhạy cảm (không ghi mật khẩu, token vào log)"
+        },
+        {
+          "ma": "c3-b5",
+          "so": 5,
+          "ten": "Dự án: điều tra auth.log bị brute-force",
+          "thu_muc": "bai-05-du-an-dieu-tra-auth-log",
+          "ky_nang": "phân tích log, viết báo cáo",
+          "gio": 2.5,
+          "labex": "Kali Beginners › Extract Findings from Tool Output; CTF › Log File Secret; Linux for Noobs › Write a Log Error Summary Script",
+          "secplus": "Lesson 12 – Bài thực hành 2: Syslog & SSH Analysis; Lesson 13 – Password Attacks"
+        },
+        {
+          "ma": "c3-kt",
+          "so": 6,
+          "ten": "Kiểm tra tổng hợp Course 3",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 3; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 4,
+      "ma": "c4",
+      "ten": "Tiến trình, dịch vụ, lịch chạy & nhật ký",
+      "thu_muc": "course-04-tien-trinh-dich-vu",
+      "bai": [
+        {
+          "ma": "c4-b1",
+          "so": 1,
+          "ten": "Tiến trình và tín hiệu",
+          "thu_muc": "bai-01-tien-trinh-tin-hieu",
+          "ky_nang": "ps, pstree, /proc, kill, jobs",
+          "gio": 2,
+          "labex": "Kali Beginners › Managing Processes and Logs in Kali, Stop a Stalled Tool Process; Linux for Noobs › Stop a Runaway Process; Commands Practice › top",
+          "secplus": "Lesson 13 – Tình huống 1: Cryptojacking (CPU cao, tiến trình lạ)"
+        },
+        {
+          "ma": "c4-b2",
+          "so": 2,
+          "ten": "systemd và dịch vụ",
+          "thu_muc": "bai-02-systemd-dich-vu",
+          "ky_nang": "systemctl, unit file, enable/disable",
+          "gio": 2,
+          "labex": "Linux for Noobs › Managing Services and System Logs, Recover a Failed Service; DevSecOps › Dedicated Service User",
+          "secplus": "Lesson 10 – Interfaces, Services & Ports (8 câu hỏi cho mỗi dịch vụ); Lesson 9 – Hardening Server"
+        },
+        {
+          "ma": "c4-b3",
+          "so": 3,
+          "ten": "Nhật ký hệ thống",
+          "thu_muc": "bai-03-nhat-ky-he-thong",
+          "ky_nang": "journalctl, /var/log, logger",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Managing Processes and Logs in Kali; Linux for Noobs › Managing Services and System Logs; DevSecOps › Log Write Boundary",
+          "secplus": "Lesson 12 – Syslog (mức severity), Linux Logs & dấu hiệu đáng chú ý"
+        },
+        {
+          "ma": "c4-b4",
+          "so": 4,
+          "ten": "Cron và dấu hiệu persistence",
+          "thu_muc": "bai-04-cron-persistence",
+          "ky_nang": "crontab, /etc/cron.*, systemd timer",
+          "gio": 2,
+          "labex": "Linux+ › Schedule Tasks with at and cron; DevSecOps › Harden Root-Run Cron Job; Project › Removing a Process That Keeps Coming Back",
+          "secplus": "Lesson 13 – Persistence, Tình huống 5; Lesson 12 – dấu hiệu \"cron job mới\""
+        },
+        {
+          "ma": "c4-b5",
+          "so": 5,
+          "ten": "Quản lý gói và công cụ Kali",
+          "thu_muc": "bai-05-quan-ly-goi-cong-cu",
+          "ky_nang": "apt, dpkg, metapackage Kali",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Finding and Managing Kali Security Tools, Prepare a Kali Security Tool, Managing the Kali Environment; Linux for Noobs › Install a Local Monitoring Package",
+          "secplus": "Lesson 8 – Quy trình Patching chuẩn; Lesson 2 – Vulnerable Software"
+        },
+        {
+          "ma": "c4-b6",
+          "so": 6,
+          "ten": "Nén, sao lưu và dung lượng đĩa",
+          "thu_muc": "bai-06-nen-sao-luu-dung-luong",
+          "ky_nang": "tar, gzip, zip/unzip, df, du, khôi phục, backup bị lộ",
+          "gio": 2,
+          "labex": "Linux for Noobs › File Packaging and Compression, Scheduled Backup and Recovery; Linux+ › Back Up and Restore with tar; DevSecOps › Remove Exposed Backup Archive; CTF › Exposed Backup",
+          "secplus": "Lesson 7 – Quy tắc 3-2-1-1-0, Kiểm tra backup; Lesson 16 – Data Retention & Disposal"
+        },
+        {
+          "ma": "c4-kt",
+          "so": 7,
+          "ten": "Kiểm tra tổng hợp Course 4",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 4; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 5,
+      "ma": "c5",
+      "ten": "Mạng trên Linux cho pentest",
+      "thu_muc": "course-05-mang-tren-linux",
+      "bai": [
+        {
+          "ma": "c5-b1",
+          "so": 1,
+          "ten": "Cấu hình mạng và DNS",
+          "thu_muc": "bai-01-cau-hinh-mang-dns",
+          "ky_nang": "ip, route, /etc/hosts, dig",
+          "gio": 1.5,
+          "labex": "Kali Beginners › Basic Networking Tools in Kali, Check Connectivity to a Training Service; Linux for Noobs › Linux Networking and Firewall Basics",
+          "secplus": "Lesson 5 – VLAN, Subnet & phân đoạn; Từ điển thuật ngữ NETWORKING"
+        },
+        {
+          "ma": "c5-b2",
+          "so": 2,
+          "ten": "Cổng và kết nối mạng",
+          "thu_muc": "bai-02-cong-ket-noi",
+          "ky_nang": "ss -tulpn, lsof -i, cổng lạ",
+          "gio": 1.5,
+          "labex": "DevSecOps › Audit Listening Services, Restrict Admin Interface to Localhost; Linux for Noobs › Correct a Service Bind Address; CTF › Open Port Discovery",
+          "secplus": "Lesson 2 – Lab 1 Finding Open Service Ports; Lesson 10 – Chính sách cổng mạng"
+        },
+        {
+          "ma": "c5-b3",
+          "so": 3,
+          "ten": "curl và wget với dịch vụ web",
+          "thu_muc": "bai-03-curl-wget",
+          "ky_nang": "curl -I/-v/-d/-H, robots.txt, cookie",
+          "gio": 2,
+          "labex": "Kali Beginners › Inspecting Web Services with curl in Kali, Inspect a Training Web Service; DevSecOps › Disable Web Directory Listing, Diagnostic Endpoint",
+          "secplus": "Lesson 11 – Giao thức không an toàn (HTTP), Secure Cookies; Lesson 13 – HTTP Methods"
+        },
+        {
+          "ma": "c5-b4",
+          "so": 4,
+          "ten": "Netcat: con dao đa năng",
+          "thu_muc": "bai-04-netcat",
+          "ky_nang": "nc kết nối, lắng nghe, banner, chuyển file",
+          "gio": 2,
+          "labex": "Cyber Labs › Using Netcat for Simple Network Communication, Receive Messages Using Netcat",
+          "secplus": "Lesson 11 – Giao thức không an toàn (bản rõ); Lesson 13 – Backdoor, RAT (listener lạ)"
+        },
+        {
+          "ma": "c5-b5",
+          "so": 5,
+          "ten": "Nmap và tcpdump trên localhost",
+          "thu_muc": "bai-05-nmap-tcpdump",
+          "ky_nang": "nmap -sV/-p, tcpdump -i lo, pcap",
+          "gio": 2.5,
+          "labex": "Kali Beginners › Kali Reconnaissance with Nmap and DNS, Scan Network Ports with Nmap, Observing Network Traffic with tcpdump in Kali, Capture a Training HTTP Exchange",
+          "secplus": "Lesson 2 – Lab 1 (nmap -sS -sV); Lesson 9 – IDS/IPS, ví dụ rule Snort"
+        },
+        {
+          "ma": "c5-kt",
+          "so": 6,
+          "ten": "Kiểm tra tổng hợp Course 5",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 5; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 6,
+      "ma": "c6",
+      "ten": "Bash scripting & hardening",
+      "thu_muc": "course-06-bash-va-hardening",
+      "bai": [
+        {
+          "ma": "c6-b1",
+          "so": 1,
+          "ten": "Bash cơ bản: biến, điều kiện, tham số",
+          "thu_muc": "bai-01-bash-co-ban",
+          "ky_nang": "shebang, biến, $1, if, exit code",
+          "gio": 2,
+          "labex": "Shell Beginners › Hello, Bash!, Working with Shell Variables, Passing Arguments to the Script, Conditional Statements in Shell",
+          "secplus": "Lesson 14 – Automation (tự động hoá việc lặp lại)"
+        },
+        {
+          "ma": "c6-b2",
+          "so": 2,
+          "ten": "Vòng lặp, hàm và tự động hoá recon",
+          "thu_muc": "bai-02-vong-lap-ham-recon",
+          "ky_nang": "for/while, hàm, /dev/tcp",
+          "gio": 2.5,
+          "labex": "Shell Beginners › Bash Scripting Loops, Shell Functions, Shell Arrays; Project › Build a Linux System Monitor Using Bash",
+          "secplus": "Lesson 14 – Automation & Orchestration"
+        },
+        {
+          "ma": "c6-b3",
+          "so": 3,
+          "ten": "SSH và xác thực bằng khoá",
+          "thu_muc": "bai-03-ssh-xac-thuc-khoa",
+          "ky_nang": "ssh-keygen, authorized_keys, sshd_config",
+          "gio": 2,
+          "labex": "Linux for Noobs › Remote Access and File Transfer with SSH, Upload a Configuration with SCP; Linux+ › Configure SSH Key Authentication",
+          "secplus": "Lesson 5 – Secure Shell (SSH), Jump Server; Lesson 11 – FTP vs FTPS vs SFTP"
+        },
+        {
+          "ma": "c6-b4",
+          "so": 4,
+          "ten": "Tường lửa với iptables",
+          "thu_muc": "bai-04-tuong-lua",
+          "ky_nang": "chain, policy, rule, -m comment",
+          "gio": 2,
+          "labex": "Kali Beginners › Kali Firewall Configuration with iptables, Restrict Access to a Kali Training Service; Linux+ › Block ICMP Traffic with iptables",
+          "secplus": "Lesson 9 – ACL, Firewall Rule, Ingress vs Egress; Lesson 10 – Host-Based Firewall"
+        },
+        {
+          "ma": "c6-b5",
+          "so": 5,
+          "ten": "Mã hoá dữ liệu: encoding, openssl, gpg",
+          "thu_muc": "bai-05-ma-hoa-du-lieu",
+          "ky_nang": "base64, xxd, sha256sum, openssl enc, gpg -c",
+          "gio": 2,
+          "labex": "Cyber Labs › Introduction to Encryption with OpenSSL, Encrypt Files in OpenSSL; Linux+ › Encrypt and Decrypt Files with GPG; Crypto › Hash Data with SHA-256",
+          "secplus": "Lesson 3 – Encoding không phải Encryption, Mã hoá đối xứng; Lesson 16 – Kỹ thuật bảo vệ dữ liệu"
+        },
+        {
+          "ma": "c6-b6",
+          "so": 6,
+          "ten": "Dự án cuối: script audit bảo mật",
+          "thu_muc": "bai-06-du-an-script-audit",
+          "ky_nang": "tổng hợp toàn khoá, viết báo cáo tự động",
+          "gio": 3,
+          "labex": "DevSecOps › Remove Hardcoded Credentials, Safe Script PATH, Audit Listening Services; CTF for Beginners (cả khoá)",
+          "secplus": "Lesson 9 – Secure Baseline; Lesson 10 – Endpoint Hardening; Lesson 8 – Vulnerability Scanning"
+        },
+        {
+          "ma": "c6-kt",
+          "so": 7,
+          "ten": "Kiểm tra tổng hợp Course 6",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 6; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    },
+    {
+      "so": 7,
+      "ma": "c7",
+      "ten": "Phòng thủ Linux theo Security+",
+      "thu_muc": "course-07-phong-thu-linux-security-plus",
+      "bai": [
+        {
+          "ma": "c7-b1",
+          "so": 1,
+          "ten": "Hardening theo baseline với Lynis",
+          "thu_muc": "bai-01-hardening-baseline-lynis",
+          "ky_nang": "baseline, CIS Benchmark, lynis, configuration drift",
+          "gio": 2,
+          "labex": "DevSecOps › Audit Listening Services, Remove Unnecessary Public Port, Dedicated Service User",
+          "secplus": "Lesson 9 – Secure Baseline, CIS Benchmarks, Configuration Drift, Hardening Server; Lesson 10 – Bảo mật hệ điều hành"
+        },
+        {
+          "ma": "c7-b2",
+          "so": 2,
+          "ten": "Vá lỗi và quản lý lỗ hổng trên Linux",
+          "thu_muc": "bai-02-va-loi-quan-ly-lo-hong",
+          "ky_nang": "apt list --upgradable, changelog CVE, CVSS/KEV/EPSS",
+          "gio": 2,
+          "labex": "Linux for Noobs › Software Installation on Linux; Cyber Labs › Interpret a Vulnerability Scan Report",
+          "secplus": "Lesson 8 – CVE, CVSS 4.0, KEV/EPSS, Quy trình Patching, False Positive do backport"
+        },
+        {
+          "ma": "c7-b3",
+          "so": 3,
+          "ten": "Chính sách mật khẩu và khoá tài khoản (PAM)",
+          "thu_muc": "bai-03-chinh-sach-mat-khau-pam",
+          "ky_nang": "pwquality, faillock, chage, NIST SP 800-63B",
+          "gio": 2,
+          "labex": "Linux+ › Configure Password Policies and Sudo; Kali Beginners › Managing Users and Permissions in Kali",
+          "secplus": "Lesson 4 – Chính sách mật khẩu hiện đại (NIST SP 800-63B-4), Các loại tài khoản cần quản lý"
+        },
+        {
+          "ma": "c7-b4",
+          "so": 4,
+          "ten": "Giám sát host: auditd và kiểm tra toàn vẹn file",
+          "thu_muc": "bai-04-auditd-toan-ven-file",
+          "ky_nang": "auditctl, ausearch, baseline sha256, HIDS",
+          "gio": 2,
+          "labex": "Cyber Labs › Monitor Files in Tripwire; DevSecOps › Log Write Boundary",
+          "secplus": "Lesson 9 – HIDS vs NIDS; Lesson 10 – Monitoring; Lesson 12 – Linux Logs (audit.log, ausearch)"
+        },
+        {
+          "ma": "c7-b5",
+          "so": 5,
+          "ten": "Chữ ký số, chứng chỉ và TLS với openssl",
+          "thu_muc": "bai-05-chu-ky-so-chung-chi-tls",
+          "ky_nang": "openssl req/x509/s_client/dgst, PKI, HMAC",
+          "gio": 2,
+          "labex": "Crypto › Create Digital Signatures with RSA, Generate X.509 Certificates, Authenticate Messages with HMAC",
+          "secplus": "Lesson 3 – PKI, X.509, CSR, Chữ ký số; Lesson 11 – TLS, Kiểm tra chứng thư số, Lab 1 openssl s_client"
+        },
+        {
+          "ma": "c7-b6",
+          "so": 6,
+          "ten": "Dự án: ứng phó sự cố trên máy Linux",
+          "thu_muc": "bai-06-du-an-ung-pho-su-co",
+          "ky_nang": "order of volatility, /proc, IoC, chain of custody, báo cáo",
+          "gio": 3,
+          "labex": "CTF › Log File Secret, Audit and Repair an Exposed Backup; Project › Removing a Process That Keeps Coming Back",
+          "secplus": "Lesson 12 – Incident Response, Order of Volatility, Chain of Custody, Bài thực hành 2; Lesson 13 – Chỉ dấu hoạt động độc hại"
+        },
+        {
+          "ma": "c7-kt",
+          "so": 7,
+          "ten": "Kiểm tra tổng hợp Course 7",
+          "thu_muc": "kiem-tra-tong-hop",
+          "loai": "kiem-tra",
+          "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 7; đạt từ 80% là qua",
+          "gio": 2,
+          "labex": "",
+          "secplus": ""
+        }
+      ]
+    }
+  ]
+}
