@@ -41,6 +41,8 @@ Học xong course này bạn sẽ:
 - **Quét hoặc tấn công hệ thống không thuộc quyền của bạn là bất hợp pháp**, dù "chỉ để thử". Chỉ luyện tập trên máy của chính mình, máy ảo trong mạng riêng, hoặc các nền tảng cho phép (HackTheBox, TryHackMe).
 - Các banner "phiên bản cũ" trong lab là giả lập để học nhận diện, không phải phần mềm có lỗ hổng thật.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c5-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:

@@ -30,6 +30,8 @@ Linux kiểm soát ai được làm gì qua **tài khoản, nhóm và quyền fi
 
 > ⚠️ Course này có vài bước cần quyền **sudo** (tạo user, kiểm tra cấu hình). Lab luôn báo rõ bước nào cần và tự dọn sạch khi bạn chạy `bash lab.sh reset`.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c2-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
