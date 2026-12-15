@@ -20,6 +20,8 @@ Một bài có **dấu hiệu yếu** khi có ít nhất một điều sau: tự
 
 **Bài kiểm tra tổng hợp `c$ARGUMENTS-kt` là thước đo chính** (đạt từ 80% là qua course). Mỗi câu trong đó ghi mã bài, ví dụ `Câu 3 [c1-b5]`. Nếu người học dán kết quả `bash lab.sh check` hoặc ghi câu sai vào ô chỗ vướng, coi các bài có câu ✗ là dấu hiệu yếu. Bài có lab riêng đạt 100% nhưng trượt câu tương ứng trong bài kiểm tra nghĩa là **chưa nhớ lâu**: đề xuất ôn lại theo lịch giãn cách.
 
+Nếu có điểm bài tình huống `c$ARGUMENTS-th` (không bắt buộc), dùng nó để xem người học **tự chọn lệnh** được chưa. Điểm kiểm tra cao mà điểm tình huống thấp nghĩa là nhớ lệnh nhưng chưa biết khi nào dùng: đề xuất luyện thêm dạng đề chỉ có triệu chứng.
+
 Để ý các dạng lệch:
 - **Độ khó thấp nhưng tự tin thấp**: làm được nhờ gợi ý nhưng chưa hiểu bản chất.
 - **Điểm cao nhưng tự tin thấp**: thiếu thực hành lặp lại.

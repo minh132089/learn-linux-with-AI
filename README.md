@@ -1,6 +1,6 @@
 # Học Linux cho Cybersecurity trên Kali
 
-Bộ giáo trình tự học: **7 course · 40 bài · 47 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
+Bộ giáo trình tự học: **7 course · 40 bài · 54 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), có file Excel theo dõi tiến độ và AI đánh giá sau mỗi course.
 
 👉 Xem toàn bộ lộ trình: [GIAO-TRINH.md](GIAO-TRINH.md)
 
@@ -67,7 +67,8 @@ learn linux/
     ├── cai-dat.sh
     ├── lib/
     ├── c1-b1/ ... c7-b6/         mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
-    └── c1-kt/ ... c7-kt/         bài kiểm tra tổng hợp cuối mỗi course
+    ├── c1-kt/ ... c7-kt/         bài kiểm tra tổng hợp cuối mỗi course
+    └── c1-th/ ... c7-th/         bài tình huống: 3 sự cố, tự tìm nguyên nhân
 ```
 
 Lý thuyết đọc ở đâu cũng được. Lab thì **chạy trên Kali**.

@@ -156,4 +156,6 @@ Trên máy Windows, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`, sheet **B�
 - **Dưới 80%**: ôn lại các bài có mã trong mục ✗, rồi `bash lab.sh setup` và làm lại từ đầu.
 - **Từ 80% trở lên**: bạn đã qua Course 1. Mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 1`.
 
+🎭 Muốn thử sức thêm: [c1-th · Tình huống Course 1](../c1-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 2 · Người dùng, quyền & kiểm soát truy cập](../../course-02-nguoi-dung-va-quyen/README.md).

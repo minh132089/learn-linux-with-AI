@@ -232,5 +232,7 @@ Reset tắt dịch vụ giả lập và xoá `~/lab/c6-kt`. Muốn giữ script 
 🎉 Xong Course 6 là bạn đã đi hết phần Linux cốt lõi của giáo trình: từ dòng lệnh đầu tiên tới tự động hoá và khoá chặt một máy chủ.
 <!-- PHAN-B:BAT-DAU -->
 
+🎭 Muốn thử sức thêm: [c6-th · Tình huống Course 6](../c6-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 7 · Phòng thủ Linux theo Security+](../../course-07-phong-thu-linux-security-plus/README.md)
 <!-- PHAN-B:KET-THUC -->

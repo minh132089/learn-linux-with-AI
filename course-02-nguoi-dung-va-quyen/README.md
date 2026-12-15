@@ -40,6 +40,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 2. Làm lab: [KALI-LAB/c2-kt/lab.md](../KALI-LAB/c2-kt/lab.md) (trên Kali: `cd ~/learn-linux/c2-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
+## 🎭 Tình huống (`c2-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c2-th/lab.md](../KALI-LAB/c2-th/lab.md) (trên Kali: `cd ~/learn-linux/c2-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
+
 ## 🏁 Khi xong course
 
 Mở **Claude Code** tại `D:\learn linux` và gõ:

@@ -139,4 +139,6 @@ Ghi điểm vào dòng `c2-kt` trong Excel (`00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linu
 - **Dưới 80%**: đọc lại các bài có nhãn ở những mục ✗, rồi chạy lại `bash lab.sh setup` và làm lại.
 - **Đạt 80% trở lên**: mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 2`.
 
+🎭 Muốn thử sức thêm: [c2-th · Tình huống Course 2](../c2-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 3 · Xử lý văn bản & phân tích log](../../course-03-xu-ly-van-ban-log/README.md).

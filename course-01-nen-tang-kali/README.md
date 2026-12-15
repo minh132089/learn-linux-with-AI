@@ -57,6 +57,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 2. Làm lab: [KALI-LAB/c1-kt/lab.md](../KALI-LAB/c1-kt/lab.md) (trên Kali: `cd ~/learn-linux/c1-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
 
+## 🎭 Tình huống (`c1-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c1-th/lab.md](../KALI-LAB/c1-th/lab.md) (trên Kali: `cd ~/learn-linux/c1-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
+
 ## ✅ Khi xong course
 
 1. Kiểm tra cả 6 dòng `c1-b1` → `c1-b6` trong file Excel đã là **✅ Xong**, có điểm lab và ghi chú chỗ vướng.
