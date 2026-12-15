@@ -1,6 +1,6 @@
 # Học Linux trên Kali
 
-Bộ giáo trình tự học Linux: **6 course · 28 bài · 34 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), khoảng **62 giờ**.
+Bộ giáo trình tự học Linux: **6 course · 28 bài · 40 lab tự chấm điểm**, mỗi course kết thúc bằng một **bài lab kiểm tra tổng hợp** (`cN-kt`), khoảng **62 giờ**.
 
 > 🌿 Bạn đang ở nhánh **`linux-only`** (chỉ học Linux). Muốn học thêm cybersecurity (40 bài), xem nhánh [`main`](https://github.com/minh132089/learn-linux-with-AI/tree/main).
 
@@ -17,7 +17,8 @@ Bộ giáo trình tự học Linux: **6 course · 28 bài · 34 lab tự chấm 
     ├── cai-dat.sh
     ├── lib/
     ├── c1-b1/ ... c6-b4/     mỗi bài: lab.md (đề) + lab.sh (chấm điểm)
-    └── c1-kt/ ... c6-kt/     bài kiểm tra tổng hợp cuối mỗi course (đạt từ 80% là qua)
+    ├── c1-kt/ ... c6-kt/     bài kiểm tra tổng hợp cuối mỗi course (đạt từ 80% là qua)
+    └── c1-th/ ... c6-th/     bài tình huống: 3 sự cố, tự tìm nguyên nhân
 ```
 
 Mã bài giữ nguyên như nhánh `main`, nên có chỗ nhảy số (ví dụ không có `c2-b5`).

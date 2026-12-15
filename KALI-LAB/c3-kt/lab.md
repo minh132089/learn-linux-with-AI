@@ -144,4 +144,6 @@ Nếu **dưới 80%**: ôn lại các bài có nhãn ở mục ✗, rồi chạy
 
 Nếu **đạt**: mở Claude Code tại `D:\learn linux` và gõ `/danh-gia-course 3`.
 
+🎭 Muốn thử sức thêm: [c3-th · Tình huống Course 3](../c3-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 4 · Tiến trình, dịch vụ, lịch chạy & nhật ký](../../course-04-tien-trinh-dich-vu/README.md)

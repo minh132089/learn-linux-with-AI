@@ -137,4 +137,6 @@ Reset tắt mọi dịch vụ giả lập của lab và xoá `~/lab/c5-kt`.
 - **Dưới 80%**: ôn lại các bài có nhãn ở mục ✗, rồi `bash lab.sh setup` và làm lại từ đầu.
 - **Từ 80% trở lên**: mở Claude Code tại `D:\learn linux` và chạy `/danh-gia-course 5`.
 
+🎭 Muốn thử sức thêm: [c5-th · Tình huống Course 5](../c5-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 6 · Bash scripting & hardening](../../course-06-bash-va-hardening/README.md)

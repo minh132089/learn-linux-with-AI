@@ -186,4 +186,6 @@ Reset dừng mọi tiến trình giả lập còn sót và xoá `~/lab/c4-kt`. C
 - **Dưới 80%**: ôn lại các bài có nhãn ở mục ✗, rồi `bash lab.sh setup` và làm lại từ đầu.
 - **Từ 80% trở lên**: mở Claude Code tại `D:\learn linux` và chạy `/danh-gia-course 4`.
 
+🎭 Muốn thử sức thêm: [c4-th · Tình huống Course 4](../c4-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.
+
 ➡️ Course tiếp theo: [Course 5 · Mạng trên Linux](../../course-05-mang-tren-linux/README.md)
