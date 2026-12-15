@@ -77,6 +77,17 @@
           "gio": 2,
           "labex": "",
           "secplus": ""
+        },
+        {
+          "ma": "c1-th",
+          "so": 8,
+          "ten": "Tình huống Course 1",
+          "thu_muc": "KALI-LAB/c1-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
+          "labex": "",
+          "secplus": ""
         }
       ]
     },
@@ -156,6 +167,17 @@
           "gio": 2,
           "labex": "",
           "secplus": ""
+        },
+        {
+          "ma": "c2-th",
+          "so": 8,
+          "ten": "Tình huống Course 2",
+          "thu_muc": "KALI-LAB/c2-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
+          "labex": "",
+          "secplus": ""
         }
       ]
     },
@@ -223,6 +245,17 @@
           "loai": "kiem-tra",
           "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 3; đạt từ 80% là qua",
           "gio": 2,
+          "labex": "",
+          "secplus": ""
+        },
+        {
+          "ma": "c3-th",
+          "so": 7,
+          "ten": "Tình huống Course 3",
+          "thu_muc": "KALI-LAB/c3-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
           "labex": "",
           "secplus": ""
         }
@@ -304,6 +337,17 @@
           "gio": 2,
           "labex": "",
           "secplus": ""
+        },
+        {
+          "ma": "c4-th",
+          "so": 8,
+          "ten": "Tình huống Course 4",
+          "thu_muc": "KALI-LAB/c4-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
+          "labex": "",
+          "secplus": ""
         }
       ]
     },
@@ -371,6 +415,17 @@
           "loai": "kiem-tra",
           "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 5; đạt từ 80% là qua",
           "gio": 2,
+          "labex": "",
+          "secplus": ""
+        },
+        {
+          "ma": "c5-th",
+          "so": 7,
+          "ten": "Tình huống Course 5",
+          "thu_muc": "KALI-LAB/c5-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
           "labex": "",
           "secplus": ""
         }
@@ -452,6 +507,17 @@
           "gio": 2,
           "labex": "",
           "secplus": ""
+        },
+        {
+          "ma": "c6-th",
+          "so": 8,
+          "ten": "Tình huống Course 6",
+          "thu_muc": "KALI-LAB/c6-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
+          "labex": "",
+          "secplus": ""
         }
       ]
     },
@@ -529,6 +595,17 @@
           "loai": "kiem-tra",
           "ky_nang": "Ôn và kiểm tra toàn bộ kỹ năng Course 7; đạt từ 80% là qua",
           "gio": 2,
+          "labex": "",
+          "secplus": ""
+        },
+        {
+          "ma": "c7-th",
+          "so": 8,
+          "ten": "Tình huống Course 7",
+          "thu_muc": "KALI-LAB/c7-th/lab.md",
+          "loai": "tinh-huong",
+          "ky_nang": "3 sự cố chỉ có triệu chứng, tự tìm nguyên nhân và tự chọn lệnh; đạt từ 80%",
+          "gio": 1,
           "labex": "",
           "secplus": ""
         }

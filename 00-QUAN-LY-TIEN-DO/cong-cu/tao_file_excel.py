@@ -122,8 +122,13 @@ def build_lessons(ws, cur: dict) -> int:
     for course in cur["courses"]:
         course_label = f"C{course['so']} · {course['ten']}"
         for b in course["bai"]:
-            path = Path("..") / course["thu_muc"] / b["thu_muc"] / "bai-hoc.md"
-            ten = f"🧪 {b['ten']}" if b.get("loai") == "kiem-tra" else b["ten"]
+            loai = b.get("loai")
+            if loai == "tinh-huong":  # không có trang lý thuyết, mở thẳng đề lab
+                path = Path("..") / b["thu_muc"]
+            else:
+                path = Path("..") / course["thu_muc"] / b["thu_muc"] / "bai-hoc.md"
+            icon = {"kiem-tra": "🧪 ", "tinh-huong": "🎭 "}.get(loai, "")
+            ten = f"{icon}{b['ten']}"
             values = {
                 "ma": b["ma"], "course": course_label, "ten": ten,
                 "ky_nang": b["ky_nang"], "gio": b["gio"],
@@ -361,6 +366,7 @@ GUIDE_LINES = [
     ("3. Mở sheet Bài học, chọn ✅ Xong và điền: điểm lab, độ khó, mức tự tin, giờ thực tế, chỗ vướng.", ""),
     ("4. (Tuỳ chọn) Mỗi buổi học ghi một dòng vào sheet Nhật ký học.", ""),
     ("5. Học hết các bài của course: làm bài 🧪 Kiểm tra tổng hợp (mã cN-kt, dòng cuối mỗi course). Đạt từ 80% là qua.", ""),
+    ("   Muốn thử sức thêm: làm bài 🎭 Tình huống (mã cN-th), đề chỉ kể triệu chứng, tự tìm nguyên nhân.", ""),
     ("6. Qua bài kiểm tra: mở Claude Code tại thư mục D:\\learn linux, gõ  /danh-gia-course <số course>.", ""),
     ("   AI sẽ đọc dữ liệu, viết đánh giá vào danh-gia-ai/course-xx.md, ghi tóm tắt vào sheet Đánh giá course,", ""),
     ("   rồi đề xuất chỉnh bài học của course tiếp theo cho hợp với bạn.", ""),
