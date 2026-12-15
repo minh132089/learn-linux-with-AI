@@ -49,6 +49,8 @@ Với mỗi bài:
 
 > 💡 Chạy `lab.sh` bằng **user thường**, không dùng `sudo`. Lab sẽ tự hỏi mật khẩu ở bước nào thật sự cần (Course 1 không cần sudo).
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c1-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
@@ -56,6 +58,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
 2. Làm lab: [KALI-LAB/c1-kt/lab.md](../KALI-LAB/c1-kt/lab.md) (trên Kali: `cd ~/learn-linux/c1-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
+
+## 🎭 Tình huống (`c1-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c1-th/lab.md](../KALI-LAB/c1-th/lab.md) (trên Kali: `cd ~/learn-linux/c1-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
 
 ## ✅ Khi xong course
 

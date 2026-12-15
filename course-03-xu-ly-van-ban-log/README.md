@@ -43,6 +43,8 @@ bash lab.sh check
 
 Sau mỗi bài, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` và cập nhật dòng của bài đó: trạng thái, điểm lab, độ khó, mức tự tin, chỗ vướng.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c3-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
@@ -50,6 +52,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
 2. Làm lab: [KALI-LAB/c3-kt/lab.md](../KALI-LAB/c3-kt/lab.md) (trên Kali: `cd ~/learn-linux/c3-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
+
+## 🎭 Tình huống (`c3-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c3-th/lab.md](../KALI-LAB/c3-th/lab.md) (trên Kali: `cd ~/learn-linux/c3-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
 
 ## 🏁 Khi xong course
 

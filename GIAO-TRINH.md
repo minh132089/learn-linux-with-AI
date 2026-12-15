@@ -1,6 +1,6 @@
 # Giáo trình: Linux cho Cybersecurity trên Kali
 
-7 course · 40 bài + 7 bài kiểm tra tổng hợp · 47 lab tự chấm điểm · khoảng **91,5 giờ**
+7 course · 40 bài + 7 bài kiểm tra tổng hợp + 7 bài tình huống · 54 lab tự chấm điểm · khoảng **98,5 giờ**
 
 Giáo trình đi từ "chưa biết gì về terminal" tới "tự viết được script audit bảo mật". Mỗi bài trả lời hai câu hỏi: *lệnh này dùng thế nào* và *người làm bảo mật dùng nó để làm gì*. Thứ tự bài tham khảo lộ trình Linux, Kali Linux và Cybersecurity trên LabEx.
 
@@ -38,6 +38,7 @@ C7 Phòng thủ Linux theo Security+
 | c1-b5 | Tìm kiếm file và nội dung | find, locate, which, grep -r |
 | c1-b6 | Trình soạn thảo nano và vim | nano, vim, :%s, :q!, EDITOR |
 | c1-kt | 🧪 Kiểm tra tổng hợp Course 1 | lab tổng hợp c1-b1 → c1-b6, đạt từ 80% |
+| c1-th | 🎭 Tình huống Course 1 | đầy ổ đĩa, file bị lưu đè, ảnh giả |
 | c2-b1 | Người dùng và nhóm | /etc/passwd, /etc/group, id, useradd |
 | c2-b2 | Quyền file cơ bản | rwx, chmod, umask |
 | c2-b3 | Chủ sở hữu và quyền đặc biệt | chown, SUID, SGID, sticky bit |
@@ -45,12 +46,14 @@ C7 Phòng thủ Linux theo Security+
 | c2-b5 | Mật khẩu và hash | /etc/shadow, openssl passwd, John |
 | c2-b6 | Biến môi trường và PATH | env, export, ~/.zshrc, PATH hijacking, /proc/&lt;pid&gt;/environ |
 | c2-kt | 🧪 Kiểm tra tổng hợp Course 2 | lab tổng hợp c2-b1 → c2-b6, đạt từ 80% |
+| c2-th | 🎭 Tình huống Course 2 | lộ bảng lương, người đã nghỉ, lệnh lạ |
 | c3-b1 | Chuyển hướng và pipe | stdout/stderr, >, 2>, \|, tee, xargs |
 | c3-b2 | grep và biểu thức chính quy | grep -E/-o/-v, regex |
 | c3-b3 | cut, sort, uniq: thống kê dữ liệu | cut, sort, uniq -c, tr, wc |
 | c3-b4 | awk và sed | awk theo cột, sed thay thế |
 | c3-b5 | Dự án: điều tra auth.log bị brute-force | phân tích log, báo cáo |
 | c3-kt | 🧪 Kiểm tra tổng hợp Course 3 | lab tổng hợp c3-b1 → c3-b5, đạt từ 80% |
+| c3-th | 🎭 Tình huống Course 3 | lỗi thanh toán, che log, lệch doanh thu |
 | c4-b1 | Tiến trình và tín hiệu | ps, /proc, kill, jobs |
 | c4-b2 | systemd và dịch vụ | systemctl, unit file |
 | c4-b3 | Nhật ký hệ thống | journalctl, logger |
@@ -58,12 +61,14 @@ C7 Phòng thủ Linux theo Security+
 | c4-b5 | Quản lý gói và công cụ Kali | apt, dpkg, metapackage |
 | c4-b6 | Nén, sao lưu và dung lượng đĩa | tar, gzip, zip, df, du, backup bị lộ |
 | c4-kt | 🧪 Kiểm tra tổng hợp Course 4 | lab tổng hợp c4-b1 → c4-b6, đạt từ 80% |
+| c4-th | 🎭 Tình huống Course 4 | file mọc lại, sao lưu rỗng, dịch vụ chết |
 | c5-b1 | Cấu hình mạng và DNS | ip, route, /etc/hosts, dig |
 | c5-b2 | Cổng và kết nối mạng | ss -tulpn, lsof -i |
 | c5-b3 | curl và wget với dịch vụ web | curl -I/-d/-H, cookie |
 | c5-b4 | Netcat: con dao đa năng | banner, chuyển file |
 | c5-b5 | Nmap và tcpdump trên localhost | nmap -sV, tcpdump, pcap |
 | c5-kt | 🧪 Kiểm tra tổng hợp Course 5 | lab tổng hợp c5-b1 → c5-b5, đạt từ 80% |
+| c5-th | 🎭 Tình huống Course 5 | trỏ sai tên miền, cổng lạ, hết phiên |
 | c6-b1 | Bash cơ bản | biến, if, tham số, exit code |
 | c6-b2 | Vòng lặp, hàm và tự động hoá recon | for/while, hàm, /dev/tcp |
 | c6-b3 | SSH và xác thực bằng khoá | ssh-keygen, sshd_config |
@@ -71,6 +76,7 @@ C7 Phòng thủ Linux theo Security+
 | c6-b5 | Mã hoá dữ liệu: encoding, openssl, gpg | base64, xxd, sha256sum, openssl enc, gpg -c |
 | c6-b6 | Dự án cuối: script audit bảo mật | tổng hợp toàn khoá |
 | c6-kt | 🧪 Kiểm tra tổng hợp Course 6 | lab tổng hợp c6-b1 → c6-b6, đạt từ 80% |
+| c6-th | 🎭 Tình huống Course 6 | script xoá nhầm, 50 máy, tự khoá mình |
 | c7-b1 | Hardening theo baseline với Lynis | baseline, CIS, lynis, configuration drift |
 | c7-b2 | Vá lỗi và quản lý lỗ hổng trên Linux | apt list --upgradable, CVE, CVSS/KEV/EPSS |
 | c7-b3 | Chính sách mật khẩu và khoá tài khoản (PAM) | pwquality, faillock, chage, NIST SP 800-63B |
@@ -78,6 +84,7 @@ C7 Phòng thủ Linux theo Security+
 | c7-b5 | Chữ ký số, chứng chỉ và TLS với openssl | openssl req/x509/s_client/dgst |
 | c7-b6 | Dự án: ứng phó sự cố trên máy Linux | order of volatility, IoC, chain of custody |
 | c7-kt | 🧪 Kiểm tra tổng hợp Course 7 | lab tổng hợp c7-b1 → c7-b6, đạt từ 80% |
+| c7-th | 🎭 Tình huống Course 7 | chọn bản vá, web bị sửa, chứng chỉ giả |
 
 ## 🧪 Kiểm tra tổng hợp cuối course
 
@@ -86,6 +93,10 @@ Mỗi course kết thúc bằng một bài **kiểm tra tổng hợp** (mã `cN-
 - Làm sau khi xong mọi bài của course, lần đầu đừng mở lại bài học.
 - Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, ví dụ `Câu 3 [c1-b5]`: câu nào ✗ thì ôn lại đúng bài đó.
 - Qua rồi thì chạy `/danh-gia-course N` để AI đánh giá cả course.
+
+## 🎭 Bài tình huống
+
+Qua bài kiểm tra rồi thì làm bài **tình huống** (mã `cN-th`, khoảng 1 giờ). Bạn nhận 3 tin nhắn kêu cứu, chỉ có triệu chứng: tự tìm nguyên nhân, tự chọn lệnh, tự sửa. Đề không nói dùng lệnh gì. Đạt từ **80%** (8/9 câu). Câu nào ✗ thì lúc chấm mới hiện mã bài cần ôn.
 
 ## Nhịp học gợi ý
 

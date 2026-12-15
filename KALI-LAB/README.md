@@ -1,6 +1,6 @@
 # KALI-LAB: phần thực hành, chép nguyên thư mục này vào Kali
 
-Thư mục này chứa **mọi thứ cần chạy trên Kali**: 40 lab (đề `lab.md` + script chấm điểm `lab.sh`), 7 lab kiểm tra tổng hợp cuối course (`c1-kt` … `c7-kt`, đạt từ 80% là qua), thư viện dùng chung `lib/` và script cài đặt `cai-dat.sh`. Phần lý thuyết (`bai-hoc.md`) vẫn ở các thư mục `course-0x` bên ngoài, đọc trên máy nào cũng được.
+Thư mục này chứa **mọi thứ cần chạy trên Kali**: 40 lab (đề `lab.md` + script chấm điểm `lab.sh`), 7 lab kiểm tra tổng hợp cuối course (`c1-kt` … `c7-kt`, đạt từ 80% là qua), 7 bài tình huống (`c1-th` … `c7-th`), thư viện dùng chung `lib/` và script cài đặt `cai-dat.sh`. Phần lý thuyết (`bai-hoc.md`) vẫn ở các thư mục `course-0x` bên ngoài, đọc trên máy nào cũng được.
 
 ```text
 KALI-LAB/

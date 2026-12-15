@@ -32,6 +32,8 @@ Linux kiểm soát ai được làm gì qua **tài khoản, nhóm và quyền fi
 
 > ⚠️ Course này có vài bước cần quyền **sudo** (tạo user, kiểm tra cấu hình). Lab luôn báo rõ bước nào cần và tự dọn sạch khi bạn chạy `bash lab.sh reset`.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c2-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
@@ -39,6 +41,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
 2. Làm lab: [KALI-LAB/c2-kt/lab.md](../KALI-LAB/c2-kt/lab.md) (trên Kali: `cd ~/learn-linux/c2-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
+
+## 🎭 Tình huống (`c2-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c2-th/lab.md](../KALI-LAB/c2-th/lab.md) (trên Kali: `cd ~/learn-linux/c2-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
 
 ## 🏁 Khi xong course
 

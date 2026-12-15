@@ -216,3 +216,5 @@ Reset dừng cả hai dịch vụ `openssl s_server` của lab và xoá `~/lab/c
 - **Từ 80% trở lên**: mở Claude Code tại `D:\learn linux` và chạy `/danh-gia-course 7`.
 
 🎉 Chúc mừng bạn đã hoàn thành toàn bộ giáo trình Linux cho Cybersecurity trên Kali! Từ đây, hãy luyện tiếp trên các nền tảng hợp pháp và giữ thói quen phòng thủ mỗi ngày.
+
+🎭 Muốn thử sức thêm: [c7-th · Tình huống Course 7](../c7-th/lab.md), 3 sự cố chỉ có triệu chứng, bạn tự xoay xở.

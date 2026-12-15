@@ -46,6 +46,8 @@ bash lab.sh reset     # dọn dẹp khi xong
 
 > ⚖️ Mọi lab chỉ chạy trên `127.0.0.1`, tức là chính máy của bạn. Chỉ quét, kiểm thử hay audit hệ thống của bạn hoặc hệ thống bạn được phép bằng văn bản.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c6-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
@@ -53,6 +55,10 @@ Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi �
 1. Ôn nhanh: [kiem-tra-tong-hop/bai-hoc.md](kiem-tra-tong-hop/bai-hoc.md), bản đồ lệnh của cả course và câu hỏi tự kiểm tra.
 2. Làm lab: [KALI-LAB/c6-kt/lab.md](../KALI-LAB/c6-kt/lab.md) (trên Kali: `cd ~/learn-linux/c6-kt && bash lab.sh setup`). Lần đầu đừng mở lại bài học.
 3. Đạt từ **80%** là qua course. Mỗi câu ghi mã bài, câu nào ✗ thì ôn lại đúng bài đó rồi làm lại.
+
+## 🎭 Tình huống (`c6-th`, ~1 giờ)
+
+Qua bài kiểm tra rồi thì thử sức với 3 sự cố: [KALI-LAB/c6-th/lab.md](../KALI-LAB/c6-th/lab.md) (trên Kali: `cd ~/learn-linux/c6-th && bash lab.sh setup`). Đề chỉ kể triệu chứng, bạn tự tìm nguyên nhân và tự chọn lệnh. Đạt từ **80%**.
 
 ## ✅ Khi xong course
 
