@@ -36,6 +36,8 @@ Course này biến các khái niệm trong slide **CompTIA Security+ (SY0-701)**
 2. Trên Kali (đã cài `KALI-LAB` theo [hướng dẫn](../KALI-LAB/README.md)): `cd ~/learn-linux/c7-b1` (đổi mã bài cho đúng), đọc `lab.md`, chạy `bash lab.sh setup`, làm nhiệm vụ, chấm bằng `bash lab.sh check`.
 3. Xong bài nào thì cập nhật `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx`.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c7-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:

@@ -43,6 +43,8 @@ bash lab.sh check
 
 Sau mỗi bài, mở `00-QUAN-LY-TIEN-DO/Tien-do-hoc-Linux.xlsx` và cập nhật dòng của bài đó: trạng thái, điểm lab, độ khó, mức tự tin, chỗ vướng.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c3-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:

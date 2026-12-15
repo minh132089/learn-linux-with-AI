@@ -46,6 +46,8 @@ bash lab.sh reset     # dọn dẹp khi xong
 
 > ⚖️ Mọi lab chỉ chạy trên `127.0.0.1`, tức là chính máy của bạn. Chỉ quét, kiểm thử hay audit hệ thống của bạn hoặc hệ thống bạn được phép bằng văn bản.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c6-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:

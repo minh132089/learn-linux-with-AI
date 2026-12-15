@@ -43,6 +43,8 @@ Với mỗi bài:
 
 > ⚠️ Không chạy `lab.sh` bằng `sudo`. Lab tự hỏi mật khẩu sudo ở bước nào thật sự cần.
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c4-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:

@@ -49,6 +49,8 @@ Với mỗi bài:
 
 > 💡 Chạy `lab.sh` bằng **user thường**, không dùng `sudo`. Lab sẽ tự hỏi mật khẩu ở bước nào thật sự cần (Course 1 không cần sudo).
 
+📄 **Tra nhanh khi làm lab:** [CHEATSHEET.md](CHEATSHEET.md), bảng lệnh và cách ghép từng câu lệnh, kèm lỗi hay gặp.
+
 ## 🧪 Kiểm tra tổng hợp (`c1-kt`, ~2 giờ)
 
 Học xong các bài trên thì làm bài kiểm tra tổng hợp trước khi đánh giá course:
